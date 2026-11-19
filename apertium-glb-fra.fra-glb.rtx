@@ -18,7 +18,9 @@ possessive = pos;
 
 ! French verb forms, and the Globasa tense particle they map to
 tfra = pri pii ifi fti cni prs imp inf pp ger;
-tglb = pres past fut cni imp inf;
+! nar = narrative past: the source imparfait and passé simple (pii, ifi) -> le, which apertium-glb's glb-story.py
+! drops in story mode (AP_SETVAR=story). Perfect constructions keep past.
+tglb = pres past nar fut cni imp inf;
 aspect = impf perf pros imme;
 polarity = neg;
 ! imparfait sense added by the French-side classifier (Phase 4); absent = state/background
@@ -106,7 +108,7 @@ SEQ: _;
 !!!!!!!!!!!!!!!
 
 ! Simple tenses [xw 08 table]: passé simple and imparfait → le; présent and subjonctif → no particle
-tfra > tglb : pri pres, prs pres, pii past, ifi past, fti fut, cni cni, imp imp, inf inf;
+tfra > tglb : pri pres, prs pres, pii nar, ifi nar, fti fut, cni cni, imp imp, inf inf;
 
 !!!!!!!!!!!!!!!
 !! REDUCTION RULES
@@ -309,7 +311,7 @@ VP -> VC { (if (1.tglb = pres and 1.aspect = "")
     | 5: il\ y\ a@vblex { 1 }
     ! il faut V / il faut que … → hay haja (na V / ki …); the infinitive's own VP supplies "na V"
     | 6: il@prn falloir@vbmod { hay@vblex[lemcase=1.lemcase/sl] _ haja@n.nt }
-    | 5: il@prn y@prn avoir@vbhaver { (if (3.tfra = pii or 3.tfra = ifi) [u@vbpr.past[lemcase=1.lemcase/sl] _ hay@vblex]
+    | 5: il@prn y@prn avoir@vbhaver { (if (3.tfra = pii or 3.tfra = ifi) [u@vbpr.nar[lemcase=1.lemcase/sl] _ hay@vblex]
     elif (3.tfra = fti) [u@vbpr.fut[lemcase=1.lemcase/sl] _ hay@vblex]
     elif (3.tfra = cni) [u@vbpr.cni[lemcase=1.lemcase/sl] _ hay@vblex]
     else [hay@vblex[lemcase=1.lemcase/sl]]) }

@@ -92,6 +92,9 @@
         <file name="fra-glb.revautoseq.bin"/>
       </program>
 
+      <program name="python3 -I" debug-suff="story">
+        <file name="glb-story.py"/>
+      </program>
       <program name="lt-proc $1">
         <file name="fra-glb.autogen.bin"/>
       </program>
@@ -144,6 +147,9 @@
         <file name="fra-glb.revautoseq.bin"/>
       </program>
 
+      <program name="python3 -I" debug-suff="story">
+        <file name="glb-story.py"/>
+      </program>
       <program name="lt-proc $1">
         <file name="fra-glb.autogen.bin"/>
       </program>

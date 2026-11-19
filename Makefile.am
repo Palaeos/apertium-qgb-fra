@@ -45,7 +45,7 @@ UNTRIMMED_TARGETS_DIR2 = \
 	$(PREFIX2).automorf-untrimmed.bin
 
 TARGETS_COMMON = $(TARGETS_DIR1) $(TRIMMED_TARGETS_DIR1) \
-				 $(TARGETS_DIR2) $(TRIMMED_TARGETS_DIR2)
+				 $(TARGETS_DIR2) $(TRIMMED_TARGETS_DIR2) glb-story.py
 
 SOURCES = \
 	$(BASENAME).$(PREFIX1).arx			\
@@ -239,3 +239,7 @@ clean-local:
 
 test: all
 	apertium-regtest test
+
+# Story mode (AP_SETVAR=story): narrative past without le, shared by every X->glb pair.
+glb-story.py: $(AP_SRC1)/glb-story.py
+	cp $< $@
