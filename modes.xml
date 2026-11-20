@@ -97,6 +97,7 @@
 
       <program name="python3 -I" debug-suff="story">
         <file name="glb-story.py"/>
+        <arg name="dashes"/>
       </program>
       <program name="lt-proc $1">
         <file name="fra-glb.autogen.bin"/>
@@ -158,6 +159,7 @@
 
       <program name="python3 -I" debug-suff="story">
         <file name="glb-story.py"/>
+        <arg name="dashes"/>
       </program>
       <program name="lt-proc $1">
         <file name="fra-glb.autogen.bin"/>
