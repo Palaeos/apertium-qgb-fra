@@ -476,6 +476,35 @@
 <e r="RL"><p><l>velosi<s n="adv"/></l><r>vite<s n="adv"/></r></p></e>
 <e r="RL"><p><l>dyer<s n="adv"/></l><r>tard<s n="adv"/></r></p></e>
 <e r="RL"><p><l>intre<s n="pr"/></l><r>parmi<s n="pr"/></r></p></e>
+<!-- French prepositions by sense (Tex's French Grammar, laits.utexas.edu/tex: common prepositions,
+     contractions, place names, depuis/pendant/pour); Globasa side from Xwexi 03; fra-glb.lrx picks -->
+<e r="RL"><p><l>per<s n="pr"/></l><r>sur<s n="pr"/></r></p></e>
+<e r="RL"><p><l>bax<s n="pr"/></l><r>sous<s n="pr"/></r></p></e>
+<e r="RL"><p><l>fe<s n="pr"/></l><r>chez<s n="pr"/></r></p></e>
+<e r="RL"><p><l>cel<s n="pr"/></l><r>chez<s n="pr"/></r></p></e>
+<e r="RL"><p><l>hoy<s n="pr"/></l><r>vers<s n="pr"/></r></p></e>
+<e r="RL"><p><l>xorfe<s n="pr"/></l><r>depuis<s n="pr"/></r></p></e>
+<e r="RL"><p><l>finfe<s n="pr"/></l><r>jusqu'à<s n="pr"/></r></p></e>
+<e r="RL"><p><l>ner<b/>fe<s n="pr"/></l><r>près<b/>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>teli<b/>fe<s n="pr"/></l><r>loin<b/>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>fe<b/>comen<b/>de<s n="pr"/></l><r>à<b/>côté<b/>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>kos<s n="pr"/></l><r>à<b/>cause<b/>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>kos<s n="pr"/></l><r>grâce<b/>à<s n="pr"/></r></p></e>
+<e r="RL"><p><l>fe<b/>tayti<b/>fe<s n="pr"/></l><r>au<b/>lieu<b/>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>fe<b/>muka<b/>de<s n="pr"/></l><r>en<b/>face<b/>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>wey<s n="pr"/></l><r>autour<b/>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>supra<s n="pr"/></l><r>au-dessus<b/>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>bax<s n="pr"/></l><r>au-dessous<b/>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>fe<b/>hataya<b/>fe<s n="pr"/></l><r>malgré<s n="pr"/></r></p></e>
+<e r="RL"><p><l>pas<s n="pr"/></l><r>à<b/>travers<s n="pr"/></r></p></e>
+<e r="RL"><p><l>cel<s n="pr"/></l><r>à<s n="pr"/></r></p></e>
+<e r="RL"><p><l>tas<s n="pr"/></l><r>à<s n="pr"/></r></p></e>
+<e r="RL"><p><l>of<s n="pr"/></l><r>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>tem<s n="pr"/></l><r>de<s n="pr"/></r></p></e>
+<e r="RL"><p><l>dur<s n="pr"/></l><r>pour<s n="pr"/></r></p></e>
+<e r="RL"><p><l>pas<s n="pr"/></l><r>par<s n="pr"/></r></p></e>
+<e r="RL"><p><l>yon<s n="pr"/></l><r>en<s n="pr"/></r></p></e>
+<e r="RL"><p><l>tem<s n="pr"/></l><r>sur<s n="pr"/></r></p></e>
 <e r="RL"><p><l>moyloka<s n="adv"/></l><r>partout<s n="adv"/></r></p></e>
 <e r="RL"><p><l>em<s n="ij"/></l><r>heu<s n="ij"/></r></p></e>
 <!-- question tag: "…, hein ?" → "…, kam?" (unverified: the tag use of kam is attested only in the Globasa P&C, a sibling translation, not in Xwexi) -->

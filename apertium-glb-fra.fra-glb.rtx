@@ -164,8 +164,8 @@ DP -> N1 { 1 }
     ! Possessive / demonstrative / interrogative determiners stay: misu myaw, hin myaw [xw 09:47]
     | 5: det N1 { 1 _ 2 }
     ! Partitive du/de la/des, and de after negation: no Globasa marker [xw 10:393, fr §1]
-    | 3: de@pr le@det N1 { 3 }
-    | 3: de@pr le@det n { 3 }
+    | 3: de@pr le@det N1 (if (1.lem/tl = tem or 1.lem/tl = of) { 1 _ 3 } else { 3 })
+    | 3: de@pr le@det n (if (1.lem/tl = tem or 1.lem/tl = of) { 1 _ 3 } else { 3 })
     | 1: de@pr n { 2 }
     ! le mien → misu to: an NP must end in a noun or pronoun [xw 05:127, 09:96]
     | 4: le@det prn.tn.pos { 2(det_pos) _ prpers@prn.p3.nt.sg }
@@ -181,12 +181,15 @@ NOM -> DP { 1 }
      | 8: NOM de@pr DP { 1 _ 2 _ 3 }
      | 8: NOM de@pr le@det N1 { 1 _ 2 _ 4 }
      ! à + recipient → tas; à + thing (Globasa nt) → fe [xw 10:231-247, 04:61]
-     | 6: à@pr le@det n { (if (3.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 3 }
-     | 6: à@pr un@det n { (if (3.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 3 }
-     | 6: à@pr det.pos n { (if (3.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 2 _ 3 }
-     | 6: à@pr np { (if (2.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 2 }
-     ! Partitive after a verb or negation (the article was already absorbed into DP)
-     | 2: de@pr DP { 2 }
+     ! (the lrx's cel after verbs of motion - aller à la ville - wins: Tex's French Grammar)
+     | 6: à@pr le@det n { (if (1.lem/tl = cel) [cel@pr] elif (3.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 3 }
+     | 6: à@pr un@det n { (if (1.lem/tl = cel) [cel@pr] elif (3.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 3 }
+     | 6: à@pr det.pos n { (if (1.lem/tl = cel) [cel@pr] elif (3.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 2 _ 3 }
+     | 6: à@pr np { (if (1.lem/tl = cel) [cel@pr] elif (2.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 2 }
+     ! de that the lrx chose as a real preposition (parler de -> tem, venir de -> of; Tex's
+     ! French Grammar, Xwexi 03) keeps it; otherwise it is the partitive after a verb or
+     ! negation (the article was already absorbed into DP)
+     | 2: de@pr DP (if (1.lem/tl = tem or 1.lem/tl = of) { 1 _ 2 } else { 2 })
      ;
 
 !---------------------------------------------------------------------------------------------

@@ -28,3 +28,7 @@ SELECT:glb_tout_predet (predet) IF (0 ("tout")) (1 (det def) OR (det pos) OR (de
 # adverb (daydenmo), not the conjunction "if" (eger). An adjective that is also a noun (jeune)
 # still counts: "si" + noun is not French.
 SELECT:glb_si_degree (preadv) IF (0 ("si")) (1 (adj) OR (adv));
+
+# "Le chat est sous le lit": sous before a determiner or noun is the preposition, not the
+# plural of the noun sou (Tex's French Grammar, common prepositions).
+SELECT:glb_sous_pr (pr) IF (0 ("sous")) (1 Det OR N OR (np) OR (prn)) ;
