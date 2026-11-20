@@ -40,6 +40,11 @@ subj_clitics = je tu il nous vous on;
 ! Comparative adverbs: plus/moins/aussi ADJ que → maxmo/minmo/denmo ADJ kom [xw 04:258]
 comp_adv = plus moins aussi;
 rel_contracted = auquel duquel;
+! Truly reflexive verbs (the subject acts on itself): the clitic stays as the object
+! [xw darsu 09, Spanish edition: "El hombre se baña" → "Manixu banyo se"]; other pronominal
+! verbs drop it (intransitive in Globasa) [xw 03:354-403]. Ported from spa-glb.
+reflexive = laver baigner doucher peigner habiller raser maquiller sécher regarder couper blesser
+            défendre préparer soigner;
 
 !!!!!!!!!!!!!!!
 !! OUTPUT PATTERNS
@@ -84,6 +89,7 @@ det: (if (1.possessive = pos and 1.person = p3 and 1.gen_GLB/ref = nt)
          1(det_bare));
 det_pos: _.<pos>.person.gen_GLB.number;
 det_bare: _;
+predet: _;
 
 ! Nonterminals
 AJ: _;
@@ -147,6 +153,14 @@ DP -> N1 { 1 }
     | 7: le@det n adj { 3[lemcase=1.lemcase/sl] _ 2 }
     | 7: un@det adj n { 2[lemcase=1.lemcase/sl] _ 3 }
     | 7: un@det n adj { 3[lemcase=1.lemcase/sl] _ 2 }
+    ! tout le N / tous les N → moy N [ported from spa-glb: todo el N]
+    | 6: tout@predet le@det N1 { moy@det[lemcase=1.lemcase/sl] _ 3 }
+    ! terminal variants: le@det n (weight 6) reduces first and the parser does not fork
+    | 7: tout@predet le@det n { moy@det[lemcase=1.lemcase/sl] _ 3 }
+    | 8: tout@predet le@det adj n { moy@det[lemcase=1.lemcase/sl] _ 3 _ 4 }
+    | 8: tout@predet le@det n adj { moy@det[lemcase=1.lemcase/sl] _ 4 _ 3 }
+    | 6: tout@predet det.pos N1 { moy@det[lemcase=1.lemcase/sl] _ 2 _ 3 }
+    | 6: tout@predet det.dem N1 { moy@det[lemcase=1.lemcase/sl] _ 3 }
     ! Possessive / demonstrative / interrogative determiners stay: misu myaw, hin myaw [xw 09:47]
     | 5: det N1 { 1 _ 2 }
     ! Partitive du/de la/des, and de after negation: no Globasa marker [xw 10:393, fr §1]
@@ -160,6 +174,9 @@ DP -> N1 { 1 }
 
 NOM -> DP { 1 }
      | prn.tn { 1 }
+     ! lone pronouns and numerals (Quoi ? → Keto?; quatre → car) [ported from spa-glb]
+     | prn.itg { 1 }
+     | num { 1 }
      ! Possession N de N stays [xw 04:39]; outranks the partitive reading of "de le N"
      | 8: NOM de@pr DP { 1 _ 2 _ 3 }
      | 8: NOM de@pr le@det N1 { 1 _ 2 _ 4 }
@@ -222,7 +239,18 @@ AUXP -> avoir@vbhaver.$tfra vblex.pp [$polarity=""] { 2 }
       | ne@adv avoir@vbhaver.$tfra plus@adv vblex.pp [$polarity=""] { no@adv _ haji@adv _ 4 }
       | 6: être@vbser.$tfra [etre_verbs]@vblex.pp [$polarity=""] { 2 }
       | 6: ne@adv être@vbser.$tfra pas@adv [etre_verbs]@vblex.pp [$polarity=neg] { 4 }
+      | 6: [drop_clitics]@prn être@vbser.$tfra [reflexive]@vblex.pp [$polarity=""] { 3 _ 1 }
       | 6: [drop_clitics]@prn être@vbser.$tfra vblex.pp [$polarity=""] { 3 }
+      ! Pronominal passé composé, 1st/2nd person: je me suis couchée → mi le letagi;
+      ! tu t'es lavé → yu le woxa yu (reflexive verbs keep the object) [ported from spa-glb]
+      | 6: prn.pro.p1 être@vbser.$tfra vblex.pp [$polarity=""] { (if (3.lem/sl in reflexive) [3 _ 1] else [3]) }
+      | 6: prn.pro.p2 être@vbser.$tfra vblex.pp [$polarity=""] { (if (3.lem/sl in reflexive) [3 _ 1] else [3]) }
+      | 7: ne@adv prn.pro.p1 être@vbser.$tfra pas@adv vblex.pp [$polarity=neg] { (if (5.lem/sl in reflexive) [5 _ 2] else [5]) }
+      | 7: ne@adv prn.pro.p2 être@vbser.$tfra pas@adv vblex.pp [$polarity=neg] { (if (5.lem/sl in reflexive) [5 _ 2] else [5]) }
+      ! Modal participle + infinitive: j'ai dû partir → mi le musi na awidi (pouvoir, vouloir, devoir)
+      ! (terminal infinitive, as in the aller + inf rules: the parser does not reach an INF here)
+      | 5: avoir@vbhaver.$tfra vbmod.pp vblex.inf [$polarity=""] { 2 _ u@vbpr.inf _ 3 }
+      | 6: ne@adv avoir@vbhaver.$tfra pas@adv vbmod.pp vblex.inf [$polarity=neg] { 4 _ u@vbpr.inf _ 5 }
       ! Compound passive: a été mangé (par) → le be-yam
       | 5: avoir@vbhaver.$tfra être@vbser.pp vblex.pp [$polarity=""] { be@pfx 3 }
       | 6: avoir@vbhaver.$tfra être@vbser.pp vblex.pp par@pr [$polarity=""] { be@pfx 3 }
@@ -326,8 +354,15 @@ VP -> VC { (if (1.tglb = pres and 1.aspect = "")
 !---------------------------------------------------------------------------------------------
 Q -> 3: VP [subj_clitics]@prn.tn { kam@cnjcoo[lemcase=$%vc] _ 2 _ 1 }
    | 4: adv.itg VP [subj_clitics]@prn.tn { 3[lemcase=1.lemcase/sl] _ 2 _ 1[lemcase=aa] }
+   ! Optative que + subjunctive at the start: Que le concours commence ! → Konkurexey am xoru!
+   ! (P&C ep. 6) [xw 08: am = imperative/hortative]. pri is accepted because the tagger
+   ! cannot tell commence (prs) from commence (pri).
+   | 5: que@prn.itg NOM VX.prs { 2[lemcase=1.lemcase/sl] _ u@vbpr.imp _ 3 }
+   | 5: que@prn.itg NOM VX.pri { 2[lemcase=1.lemcase/sl] _ u@vbpr.imp _ 3 }
    ! est-ce que is one analyser unit; its French tags must not reach the generator
    | 2: est-ce\ que@prn { kam@cnjcoo[lemcase=1.lemcase/sl] }
+   ! Que + inversion: Que fais-tu ? → Yu fale keto? (wh in situ) [xw 06:251-268]
+   | 4: que@prn.itg VP [subj_clitics]@prn.tn { 3[lemcase=1.lemcase/sl] _ 2 _ ke@prn.nt.sg }
    ! qu'est-ce que S V → S V keto (wh in situ) [xw 01:739]
    | 4: qu'est-ce\ que@prn NOM VP { 2 _ 3 _ ke@prn.nt.sg }
    ;
@@ -366,6 +401,22 @@ CJ -> quand@cnjadv { denwatu@adv[lemcase=1.lemcase/sl] _ hu@cnjsub }
 !---------------------------------------------------------------------------------------------
 SEQ -> NOM { 1 }
      | VP { 1 }
+     ! Leftovers. A token no rule consumes reaches the generator with its French tags (#), so
+     ! every part of speech has a home here; a lone article (before an unknown word) is
+     ! dropped, as articles are everywhere else [xw 01:267]. Ported from spa-glb, where
+     ! catch-alls at SEQ level did not break longer parses (unlike X -> adv).
+     | cnjsub { 1 }
+     | cnjcoo { 1 }
+     | ij { 1 }
+     | adv { 1 }
+     | det { (if (1.lem/sl = le or 1.lem/sl = un) [] else [1]) }
+     | rel { 1 }
+     | SEQ cnjsub { 1 _ 2 }
+     | SEQ cnjcoo { 1 _ 2 }
+     | SEQ ij { 1 _ 2 }
+     | SEQ adv { 1 _ 2 }
+     | SEQ det { (if (2.lem/sl = le or 2.lem/sl = un) [1] else [1 _ 2]) }
+     | SEQ rel { 1 _ 2 }
      | REL { 1 }
      | AJ { 1 }
      | Q { 1 }

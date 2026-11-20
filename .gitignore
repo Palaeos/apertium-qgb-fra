@@ -39,4 +39,5 @@
 /dev/imparfait/data
 /dev/imparfait/.venv
 /__pycache__
+/*.combined.rlx
 /glb-story.py

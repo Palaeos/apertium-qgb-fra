@@ -74,6 +74,9 @@
         <file name="fra-glb.autoseq.bin"/>
       </program>
       <program name="apertium-pretransfer"/>
+      <program name="python3 -I" debug-suff="sentcase">
+        <file name="fra-glb-sentcase.py"/>
+      </program>
       <program name="lt-proc -b">
         <file name="fra-glb.autobil.bin"/>
       </program>
@@ -100,6 +103,9 @@
       </program>
       <program name="lt-proc -p">
         <file name="fra-glb.autopgen.bin"/>
+      </program>
+      <program name="python3 -I" debug-suff="postformat">
+        <file name="fra-glb-postformat.py"/>
       </program>
     </pipeline>
   </mode>
@@ -129,6 +135,9 @@
         <file name="fra-glb.autoseq.bin"/>
       </program>
       <program name="apertium-pretransfer"/>
+      <program name="python3 -I" debug-suff="sentcase">
+        <file name="fra-glb-sentcase.py"/>
+      </program>
       <program name="lt-proc -b">
         <file name="fra-glb.autobil.bin"/>
       </program>
@@ -155,6 +164,9 @@
       </program>
       <program name="lt-proc -p">
         <file name="fra-glb.autopgen.bin"/>
+      </program>
+      <program name="python3 -I" debug-suff="postformat">
+        <file name="fra-glb-postformat.py"/>
       </program>
     </pipeline>
   </mode>
