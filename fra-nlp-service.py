@@ -16,6 +16,8 @@ Models (openly licensed; large files live outside the repo disk, see the paths b
                  size). Needs spacy-curated-transformers 0.3.1, curated-transformers 0.1.1,
                  curated-tokenizers 0.0.10 and sentencepiece, installed with --no-deps (the
                  model's protobuf<3.21 pin is not needed; downgrading protobuf breaks stanza).
+  names          stanza fr ner wikinergold_charlm (WikiNER, CC BY 4.0): PER entities count
+                 as person antecedents (te) in fra-glb-neural.py coref.
   coreference    stanza fr udcoref_xlm-roberta-lora (CorefUD French) + combined tokenize/mwt/
                  pos/lemma/depparse (UD French treebanks).
 
@@ -23,12 +25,16 @@ POST /analyze  {"text": "..."}  ->
   {"words": [{"i", "sent", "start", "end", "text", "lemma", "upos", "feats", "head",
               "deprel", "mwt"}],                    stanza words; head = global index, -1 root
    "coref": [[{"start", "end", "head"}, ...], ...],  word indices (end exclusive)
-   "nouns": [{"start", "end", "text", "pos", "gender"}]}  spaCy NOUN/PROPN tokens
-Paragraphs ("\\n\\n") are sentence breaks. Results are cached by text, so the gender and coref
+   "nouns": [{"start", "end", "text", "pos", "gender"}],  spaCy NOUN/PROPN tokens
+   "entities": [{"start", "end", "type", "text"}]}  stanza NER (WikiNER: PER LOC ORG MISC),
+                                                   word indices; FRA_NLP_NER=0 leaves it out
+Paragraphs ("\\n\\n") are sentence breaks. Texts longer than GLB_NLP_MAX_CHARS (4000) are
+analysed in pieces cut at paragraph/sentence ends (bounded memory; coreference within a piece). Results are cached by text, so the gender and coref
 steps of one translation share one analysis.
 """
 import json
 import os
+import re
 import sys
 import threading
 from collections import OrderedDict
@@ -59,6 +65,8 @@ if INT8:
 PROC = {"tokenize": "combined", "mwt": "combined", "pos": "combined_charlm",
         "lemma": "combined_nocharlm", "depparse": "combined_charlm",
         "coref": "udcoref_xlm-roberta-lora"}
+if os.environ.get("FRA_NLP_NER", "1") != "0":       # person names for coref (WikiNER, CC BY)
+    PROC["ner"] = "wikinergold_charlm"
 stanza.download("fr", processors=PROC, package=None, verbose=False)
 nlp_st = stanza.Pipeline("fr", processors=PROC, package=None, use_gpu=False, verbose=False)
 
@@ -67,7 +75,7 @@ CACHE = OrderedDict()
 CACHE_SIZE = 64
 
 
-def analyze(text):
+def analyze_piece(text):
     doc = nlp_st(text)
     words, offset = [], []
     for si, sent in enumerate(doc.sentences):
@@ -95,7 +103,72 @@ def analyze(text):
     nouns = [{"start": t.idx, "end": t.idx + len(t.text), "text": t.text, "pos": t.pos_,
               "gender": ",".join(t.morph.get("Gender"))}
              for t in nlp_sp(text) if t.pos_ in ("NOUN", "PROPN")]
-    return {"words": words, "coref": chains, "nouns": nouns}
+    entities = []
+    for ent in getattr(doc, "ents", None) or []:
+        inside = [w["i"] for w in words if ent.start_char <= w["start"] < ent.end_char]
+        if inside:
+            entities.append({"start": inside[0], "end": inside[-1] + 1, "type": ent.type,
+                             "text": ent.text, "start_char": ent.start_char,
+                             "end_char": ent.end_char})
+    return {"words": words, "coref": chains, "nouns": nouns, "entities": entities}
+
+
+MAX_CHARS = int(os.environ.get("GLB_NLP_MAX_CHARS", "4000"))
+_SPLIT = re.compile(r"(?<=\n\n)|(?<=[.!?…»”\"])\s+(?=[A-ZÀÂÇÉÈÊËÎÏÔÙÛÜŒ«“\"(—–-])")
+
+
+def chunks(text):
+    """(offset, piece) pieces of at most MAX_CHARS, cut at paragraph breaks, else at sentence
+    ends (as in apertium-glb/glb-nlp-service.py). Coreference memory grows with the document
+    length (a 483-line file as one document took 13.7 GB), so long inputs are analysed
+    piecewise; coreference stays within a piece."""
+    if len(text) <= MAX_CHARS:
+        return [(0, text)]
+    cuts, start = [], 0
+    bounds = [m.end() for m in _SPLIT.finditer(text)] + [len(text)]
+    last = 0
+    for b in bounds:
+        if b - start > MAX_CHARS and last > start:
+            cuts.append((start, last))
+            start = last
+        last = b
+    cuts.append((start, len(text)))
+    return [(a, text[a:b]) for a, b in cuts if text[a:b].strip()]
+
+
+def analyze(text):
+    """Both the stanza and the spaCy analyses run piecewise; offsets are merged."""
+    out = {"words": [], "coref": [], "nouns": [], "entities": []}
+    sent_base = 0
+    for base, piece in chunks(text):
+        part = analyze_piece(piece)
+        wb = len(out["words"])
+        for w in part["words"]:
+            w["i"] += wb
+            w["sent"] += sent_base
+            w["start"] += base
+            w["end"] += base
+            if w["head"] >= 0:
+                w["head"] += wb
+            out["words"].append(w)
+        for chain in part["coref"]:
+            for m in chain:
+                m["start"] += wb
+                m["end"] += wb
+                m["head"] += wb
+            out["coref"].append(chain)
+        for n in part["nouns"]:
+            n["start"] += base
+            n["end"] += base
+            out["nouns"].append(n)
+        for e in part["entities"]:
+            e["start"] += wb
+            e["end"] += wb
+            e["start_char"] += base
+            e["end_char"] += base
+            out["entities"].append(e)
+        sent_base = (out["words"][-1]["sent"] + 1) if out["words"] else sent_base
+    return out
 
 
 class Handler(BaseHTTPRequestHandler):

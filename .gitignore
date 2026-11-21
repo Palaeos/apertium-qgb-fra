@@ -41,3 +41,5 @@
 /__pycache__
 /*.combined.rlx
 /glb-story.py
+/glb-neural.py
+/glb-kam.py

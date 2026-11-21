@@ -71,6 +71,12 @@
         <file name="fra-glb-neural.py"/>
         <arg name="coref"/>
       </program>
+      <!-- parse-based annotation (glb-neural.py: questions ...); pass-through without the service -->
+      <program name="python3 -I" debug-suff="neuralparse">
+        <file name="glb-neural.py"/>
+        <arg name="fra"/>
+        <arg name="parse"/>
+      </program>
       <program name="apertium-tagger -g $2">
         <file name="fra-glb.prob"/>
       </program>
@@ -115,6 +121,10 @@
       <program name="lt-proc -p">
         <file name="fra-glb.autopgen.bin"/>
       </program>
+      <!-- [KAM] marker -> kam (yes/no questions) -->
+      <program name="python3 -I" debug-suff="kam">
+        <file name="glb-kam.py"/>
+      </program>
       <program name="python3 -I" debug-suff="postformat">
         <file name="fra-glb-postformat.py"/>
       </program>
@@ -142,6 +152,12 @@
       <program name="python3 -I" debug-suff="coref">
         <file name="fra-glb-neural.py"/>
         <arg name="coref"/>
+      </program>
+      <!-- parse-based annotation (glb-neural.py: questions ...); pass-through without the service -->
+      <program name="python3 -I" debug-suff="neuralparse">
+        <file name="glb-neural.py"/>
+        <arg name="fra"/>
+        <arg name="parse"/>
       </program>
       <program name="apertium-tagger -g $2">
         <file name="fra-glb.prob"/>
@@ -186,6 +202,10 @@
       </program>
       <program name="lt-proc -p">
         <file name="fra-glb.autopgen.bin"/>
+      </program>
+      <!-- [KAM] marker -> kam (yes/no questions) -->
+      <program name="python3 -I" debug-suff="kam">
+        <file name="glb-kam.py"/>
       </program>
       <program name="python3 -I" debug-suff="postformat">
         <file name="fra-glb-postformat.py"/>

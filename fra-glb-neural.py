@@ -9,6 +9,8 @@
           of il/elle/ils/elles, le/la/les/lui/leur/eux and son/sa/ses/leur(s):
              <crfnt>  every noun antecedent has a Globasa nt (to) translation  -> to / oto / tosu
              <crfut>  every noun antecedent is ut (te), or a person name       -> te / ete / tesu
+                      (person name: Apertium <ant>, or stanza NER PER on this or another
+                      mention of the name, e.g. the unknown word *Pepper)
           The rtx (prn/det) reads the tag before apertium-anaphora's heuristic antecedent,
           which still decides wherever the chain does not (no chain, mixed or unknown classes).
           A possessive coreferent with the subject of its own clause becomes reflexive
@@ -17,6 +19,8 @@
 The models run in fra-nlp-service.py (see there). When it is not reachable, or FRA_GLB_NEURAL=0,
 the stream passes through unchanged; the first case writes a fallback note to stderr.
 FRA_GLB_NEURAL_TRACE=<file> appends one TSV line per decision (stage, word, action, why).
+With a trace, definite NPs (le/la/les) whose referent was mentioned before but not in the
+previous sentence get a "hin? (post-edit)" line (reactivation); the output is unchanged.
 Subject il/elle/ils/elles outside every chain (or in a chain without a noun) become te;
 expletive il and object clitics never do. FRA_GLB_COREF_NOCHAIN=anaphora leaves them to
 apertium-anaphora instead.
@@ -95,7 +99,8 @@ def to_text(blanks, lus):
     pos = 0
     for blank, lu in zip(blanks, lus):
         plain = SUPERBLANK.sub("", blank)
-        sep = "\n\n" if "\n" in plain else (" " if plain else "")
+        # a newline travels inside a superblank ([\n]): it is a sentence break
+        sep = "\n\n" if "\n" in blank else (" " if plain else "")
         if pos == 0:
             sep = ""
         surface = unescape(SLASH.split(lu, 1)[0])
@@ -104,6 +109,26 @@ def to_text(blanks, lus):
         spans.append((pos, pos + len(surface)))
         pos += len(surface)
     return "".join(text), spans
+
+
+def destxt_dot(blanks, lus):
+    """Index of apertium-destxt's extra final "." glued to the final punctuation ("va..": one
+    token for the parser, which spoils the last sentence's parse), or None. The text for the
+    service leaves it out (empty span); the stream keeps it. Same rule as glb-neural-fra.py."""
+    n = len(lus)
+    if n < 2 or blanks[n - 1] != "" or SLASH.split(lus[-1], 1)[0] != ".":
+        return None
+    if not any("<sent>" in r or "<punct>" in r for r in SLASH.split(lus[-2])[1:]):
+        return None
+    return n - 1
+
+
+def service_text(blanks, lus):
+    k = destxt_dot(blanks, lus)
+    if k is None:
+        return to_text(blanks, lus)
+    text, spans = to_text(blanks[:k] + [""], lus[:k])
+    return text, spans + [(len(text), len(text))] * (len(lus) - k)
 
 
 def render(blanks, lus):
@@ -217,6 +242,8 @@ def antecedent_class(h, lu, targets):
         tags = [t for r in readings for t in reading_info(r)[1]]
         if "ant" in tags:
             return "ut", f"{h['text']}: person name"
+        if h["i"] in PERSONS:
+            return "ut", f"{h['text']}: person name ({PERSONS[h['i']]})"
         return None, f"{h['text']}: name (not a person)"
     glb = []                                  # (Globasa lemma, class or None), bidix order
     for r in readings:
@@ -240,6 +267,80 @@ def antecedent_class(h, lu, targets):
     unlabelled = [l for l, c in glb if c is None]
     note = f"; fallback: no pronoun recorded for {'/'.join(unlabelled)}" if unlabelled else ""
     return cls, f"{h['lemma']} -> {names} ({'to' if cls == 'nt' else 'te'}{note})"
+
+
+def feats(w):
+    return dict(kv.split("=", 1) for kv in w["feats"].split("|") if "=" in kv)
+
+
+PERSONS = {}          # word index -> why: a name with evidence of an animate referent (te)
+
+
+def find_persons(words, entities):
+    """Names (PROPN) that refer to someone animate (Globasa te = animate: people and animals):
+      - addressed: the name is a vocative (Pepper, tu fais honte ...);
+      - stanza NER (WikiNER) tags it PER, and no mention of the same name gets another type
+        (comic text is noisy: Komona, a town, was PER 3 times and LOC once -> no verdict).
+    The evidence holds for every mention of the same name in the text."""
+    def name_of(e):
+        toks = [words[i] for i in range(e["start"], e["end"]) if words[i]["upos"] != "PUNCT"]
+        return " ".join(w["text"] for w in toks) if toks and all(w["upos"] == "PROPN" for w in toks) else None
+    per, other = {}, set()
+    for e in entities:
+        name = name_of(e)
+        if name is None:
+            continue
+        if e["type"] == "PER":
+            per.setdefault(name, "NER PER")
+        else:
+            other.add(name)
+    for w in words:
+        if w["upos"] != "PROPN" or w["head"] < 0:
+            continue
+        # stanza often parses "Pepper, tu ..." as dislocated: a dislocated name whose clause
+        # has a 2nd-person subject is the addressee too
+        addressed = (w["deprel"] == "vocative" or (
+            w["deprel"].startswith("dislocated") and any(
+                x["head"] == w["head"] and x["deprel"].startswith("nsubj")
+                and feats(x).get("Person") == "2" for x in words))) \
+            and not any(x["head"] == w["head"] and x["upos"] == "PRON"   # not a topic taken up
+                        and feats(x).get("Person") == "3" for x in words)  # (Komona, tu la connais ?)
+        if addressed:
+            per[w["text"]] = f"addressed ({w['deprel']}, sentence {w['sent'] + 1})"
+            other.discard(w["text"])
+    return {w["i"]: per[w["text"]] for w in words
+            if w["upos"] == "PROPN" and w["text"] in per and w["text"] not in other}
+
+
+def flag_reactivation(words, chains):
+    """Trace-only post-edit flags for definite NPs (le/la/les/l', also inside du/au/des/aux)
+    that may want hin: the referent was mentioned before, but not in the previous sentence
+    (reactivation). The output keeps the bare noun (Globasa ∅); ported from eng-glb-neural.py
+    (on the English Vanege gold: 4 of 4 hin caught, 53 false alarms in 163), so it only flags."""
+    for w in words:
+        if w["lemma"].lower() != "le" or w["upos"] != "DET" or w["deprel"] != "det" or w["head"] < 0 \
+                or "Definite=Def" not in w["feats"]:
+            continue
+        head = words[w["head"]]
+        if head["upos"] not in ("NOUN", "PROPN", "ADJ"):
+            continue
+        k = chain_of(head, chains)
+        if k is None:
+            continue
+        before = [words[m["head"]] for m in chains[k]
+                  if m["start"] < w["i"] and m["head"] != head["i"]]
+        # active referent: mentioned in this or the previous sentence (the English port also
+        # flagged same-sentence mentions: la sorcière in apposition to notre fille)
+        if not before or any(head["sent"] - 1 <= b["sent"] <= head["sent"] for b in before):
+            continue
+        if w["i"] > 0 and words[w["i"] - 1]["lemma"].lower() == "tout":
+            continue                    # tout le monde, tout le village: moy, no hin question
+        last = max(before, key=lambda b: b["i"])
+        np_text = " ".join(x["text"] for x in words[w["i"]:head["i"] + 1])
+        sentence = " ".join(x["text"] for x in words if x["sent"] == head["sent"])
+        trace(np_text, "hin? (post-edit)",
+              f"reactivation: last mentioned {head['sent'] - last['sent']} sentence(s) back"
+              f" as '{last['text']}'; output keeps ∅; sentence {head['sent'] + 1}: {sentence}")
 
 
 def clause_subject(w, words):
@@ -298,7 +399,10 @@ def make_reflexive(readings):
     return out or readings
 
 
-def stage_coref(lus, spans, words, chains):
+def stage_coref(lus, spans, words, chains, entities=()):
+    PERSONS.update(find_persons(words, entities))
+    if TRACE:
+        flag_reactivation(words, chains)
     word_at = by_span(words)
     aligned = {k: ws[0] for k, span in enumerate(spans)
                if len(ws := word_at.get(span, [])) == 1 and not ws[0]["mwt"]}
@@ -364,7 +468,7 @@ if os.environ.get("FRA_GLB_NEURAL", "1") == "0" or "^" not in stream:
     sys.stdout.write(stream)
     sys.exit(0)
 blanks, lus = parse(stream)
-text, spans = to_text(blanks, lus)
+text, spans = service_text(blanks, lus)
 try:
     result = analyze(text)
 except Exception as e:                   # service down: rule-based behaviour, labelled
@@ -375,5 +479,5 @@ except Exception as e:                   # service down: rule-based behaviour, l
 if STAGE == "gender":
     stage_gender(lus, spans, result["nouns"], result["words"])
 else:
-    stage_coref(lus, spans, result["words"], result["coref"])
+    stage_coref(lus, spans, result["words"], result["coref"], result.get("entities", []))
 sys.stdout.write(render(blanks, lus))

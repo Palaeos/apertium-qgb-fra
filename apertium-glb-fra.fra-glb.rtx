@@ -17,6 +17,9 @@ reflex = ref;
 possessive = pos;
 ! referent class from the coreference step (fra-glb-neural.py coref): crfnt → to, crfut → te
 crf = crfnt crfut;
+! se/en from the parse (glb-neural-fra.py): clrfx true reflexive (se stays as object),
+! clpv inherent (dropped; a companion en too), clpass passive se (be- + verb)
+clse = clrfx clpv clpass;
 
 ! French verb forms, and the Globasa tense particle they map to
 tfra = pri pii ifi fti cni prs imp inf pp ger;
@@ -232,11 +235,15 @@ VX -> vblex.$tfra.$sense [$%vc=1.lemcase/sl] { 1[lemcase=aa] }
     | CLS vblex.$tfra.$sense { 2 _ 1 }
     | CLS vbser.$tfra.$sense { 2 _ 1 }
     | CLS vbhaver.$tfra.$sense { 2 _ 1 }
-    | [drop_clitics]@prn vblex.$tfra.$sense { 2 }
+    | [drop_clitics]@prn vblex.$tfra.$sense { (if (1.clse/sl = clrfx) [2 _ 1]
+                                               elif (1.clse/sl = clpass) [be@pfx 2]
+                                               else [2]) }
     | [drop_clitics]@prn vbser.$tfra.$sense { 2 }
     | [drop_clitics]@prn vbhaver.$tfra.$sense { 2 }
     | [drop_clitics]@prn CLS vblex.$tfra.$sense { 3 _ 2 }
     | CLS [drop_clitics]@prn vblex.$tfra.$sense { 3 _ 1 }
+    ! s'en aller: the parse marks the companion en of a pronominal verb (clpv) → dropped
+    | 2: se@prn en@prn.pro vblex.$tfra.$sense { (if (2.clse/sl = clpv) [3] else [3 _ 2]) }
     ! Affirmative imperative: enclitics already follow the verb [fr §3]
     | 2: vblex.imp.$tfra.$sense CLE [$%vc=1.lemcase/sl] { 1[lemcase=aa] _ 2 }
     ;
@@ -258,7 +265,7 @@ AUXP -> avoir@vbhaver.$tfra vblex.pp [$polarity=""] { 2 }
       | 6: être@vbser.$tfra [etre_verbs]@vblex.pp [$polarity=""] { 2 }
       | 6: ne@adv être@vbser.$tfra pas@adv [etre_verbs]@vblex.pp [$polarity=neg] { 4 }
       | 6: [drop_clitics]@prn être@vbser.$tfra [reflexive]@vblex.pp [$polarity=""] { 3 _ 1 }
-      | 6: [drop_clitics]@prn être@vbser.$tfra vblex.pp [$polarity=""] { 3 }
+      | 6: [drop_clitics]@prn être@vbser.$tfra vblex.pp [$polarity=""] { (if (1.clse/sl = clrfx) [3 _ 1] else [3]) }
       ! Pronominal passé composé, 1st/2nd person: je me suis couchée → mi le letagi;
       ! tu t'es lavé → yu le woxa yu (reflexive verbs keep the object) [ported from spa-glb]
       | 6: prn.pro.p1 être@vbser.$tfra vblex.pp [$polarity=""] { (if (3.lem/sl in reflexive) [3 _ 1] else [3]) }

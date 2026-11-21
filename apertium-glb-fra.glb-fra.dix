@@ -34,6 +34,7 @@
 
     <sdef n="pers"            c="Personal pronoun"/>
     <sdef n="ref"             c="Reflexive pronoun"/>
+    <sdef n="vsg"             c="vous/votre with one addressee (glb-neural-fra.py)"/>
     <sdef n="res"             c="Reciprocal pronoun"/>
 
     <sdef n="tn"             c="Tónico"/>
@@ -208,6 +209,13 @@
 <e r="LR"><p><l>prpers<s n="prn"/><s n="p2"/><s n="ut"/><s n="pl"/></l><r>vous<s n="prn"/><s n="tn"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
 <e r="RL"><p><l>prpers<s n="prn"/><s n="p3"/><s n="ut"/><s n="pl"/></l><r>il<s n="prn"/><s n="tn"/><s n="p3"/><s n="m"/><s n="pl"/></r></p></e>
 <e r="RL"><p><l>prpers<s n="prn"/><s n="p3"/><s n="ut"/><s n="pl"/></l><r>il<s n="prn"/><s n="tn"/><s n="p3"/><s n="f"/><s n="pl"/></r></p></e>
+<!-- vous/votre for ONE addressee: glb-neural-fra.py adds <vsg> on evidence (singular vocative,
+     singular agreement) → yu / yusu; plain vous stays uyu -->
+<e r="RL"><p><l>prpers<s n="prn"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>vous<s n="prn"/><s n="tn"/><s n="p2"/><s n="mf"/><s n="pl"/><s n="vsg"/></r></p></e>
+<e r="RL"><p><l>prpers<s n="prn"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>vous<s n="prn"/><s n="pro"/><s n="p2"/><s n="mf"/><s n="pl"/><s n="vsg"/></r></p></e>
+<e r="RL"><p><l>prpers<s n="prn"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>vous<s n="prn"/><s n="enc"/><s n="p2"/><s n="mf"/><s n="pl"/><s n="vsg"/></r></p></e>
+<e r="RL"><p><l>prpers<s n="det"/><s n="pos"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>votre<s n="det"/><s n="pos"/><s n="mf"/><s n="sg"/><s n="vsg"/></r></p></e>
+<e r="RL"><p><l>prpers<s n="det"/><s n="pos"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>votre<s n="det"/><s n="pos"/><s n="mf"/><s n="pl"/><s n="vsg"/></r></p></e>
 <!-- glb→fra keeps the gendered forms -->
 <e r="LR"><p><l>prpers<s n="prn"/><s n="p3"/><s n="m"/><s n="sg"/></l><r>il<s n="prn"/><s n="tn"/><s n="p3"/><s n="m"/><s n="sg"/></r></p></e>
 <e r="LR"><p><l>prpers<s n="prn"/><s n="p3"/><s n="f"/><s n="sg"/></l><r>il<s n="prn"/><s n="tn"/><s n="p3"/><s n="f"/><s n="sg"/></r></p></e>
