@@ -209,7 +209,7 @@ $(PREFIX2).autopgen.bin: $(AP_SRC1)/$(LANG1).autopgen.bin
 ## Distribution
 ###############################################################################
 
-EXTRA_DIST=	$(SOURCES) modes.xml $(BASENAME).$(PREFIX2).rlx fra-glb-sentcase.py fra-glb-postformat.py
+EXTRA_DIST=	$(SOURCES) modes.xml $(BASENAME).$(PREFIX2).rlx fra-glb-sentcase.py fra-glb-postformat.py fra-glb-neural.py fra-nlp-service.py
 
 ###############################################################################
 ## Installation

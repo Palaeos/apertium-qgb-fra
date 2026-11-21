@@ -61,6 +61,16 @@
       <program name="cg-proc -w">
         <file name="fra-glb.rlx.bin"/>
       </program>
+      <!-- noun gender the CG left open, from context (fra-nlp-service.py: spaCy fr_dep_news_trf); pass-through without the service -->
+      <program name="python3 -I" debug-suff="neuralgender">
+        <file name="fra-glb-neural.py"/>
+        <arg name="gender"/>
+      </program>
+      <!-- pronoun referents from a stanza coreference chain (crfnt/crfut tags, sesu); pass-through without the service -->
+      <program name="python3 -I" debug-suff="coref">
+        <file name="fra-glb-neural.py"/>
+        <arg name="coref"/>
+      </program>
       <program name="apertium-tagger -g $2">
         <file name="fra-glb.prob"/>
       </program>
@@ -122,6 +132,16 @@
 
       <program name="cg-proc -w">
         <file name="fra-glb.rlx.bin"/>
+      </program>
+      <!-- noun gender the CG left open, from context (fra-nlp-service.py: spaCy fr_dep_news_trf); pass-through without the service -->
+      <program name="python3 -I" debug-suff="neuralgender">
+        <file name="fra-glb-neural.py"/>
+        <arg name="gender"/>
+      </program>
+      <!-- pronoun referents from a stanza coreference chain (crfnt/crfut tags, sesu); pass-through without the service -->
+      <program name="python3 -I" debug-suff="coref">
+        <file name="fra-glb-neural.py"/>
+        <arg name="coref"/>
       </program>
       <program name="apertium-tagger -g $2">
         <file name="fra-glb.prob"/>

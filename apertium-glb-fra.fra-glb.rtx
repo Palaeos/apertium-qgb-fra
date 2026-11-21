@@ -15,6 +15,8 @@ number = sg pl;
 person = p1 p2 p3;
 reflex = ref;
 possessive = pos;
+! referent class from the coreference step (fra-glb-neural.py coref): crfnt → to, crfut → te
+crf = crfnt crfut;
 
 ! French verb forms, and the Globasa tense particle they map to
 tfra = pri pii ifi fti cni prs imp inf pp ger;
@@ -75,13 +77,26 @@ vbpr: _.tglb.aspect.polarity;
 ! prpers<prn><p3><ut><sg> → te; ke<prn><nt><sg> → keto; se<prn><ref>…; da<prn>
 ! te or to follows the referent's Globasa gender: apertium-anaphora attaches the antecedent noun,
 ! and an nt antecedent turns te/ete into to/oto (user decision; xw 05:50, 01:227).
-prn: (if (1.lem/sl in_caseless p3_anaphors and 1.person = p3 and 1.gen_GLB/ref = nt)
+! A coreference chain (crf tag from fra-glb-neural.py) decides first; the heuristic antecedent
+! only where the chain gave no verdict.
+prn: (if (1.lem/sl in_caseless p3_anaphors and 1.person = p3 and 1.crf/sl = crfnt)
+         1(prn_out)[gen_GLB=nt]
+      elif (1.lem/sl in_caseless p3_anaphors and 1.person = p3 and 1.crf/sl = crfut)
+         1(prn_out)
+      elif (1.lem/sl in_caseless p3_anaphors and 1.person = p3 and 1.gen_GLB/ref = nt)
          1(prn_out)[gen_GLB=nt]
       else
          1(prn_out));
 prn_out: _.reflex.person.gen_GLB.number;
 ! Possessive determiners need person/gender/number (misu, tesu, imisu); others are bare (hin, ke, nil, moy)
-det: (if (1.possessive = pos and 1.person = p3 and 1.gen_GLB/ref = nt)
+! sesu (son<det><pos><ref>, coreferent with the clause subject) does not inflect
+det: (if (1.reflex/sl = ref)
+         1(det_pos)
+      elif (1.possessive = pos and 1.person = p3 and 1.crf/sl = crfnt)
+         1(det_pos)[gen_GLB=nt]
+      elif (1.possessive = pos and 1.person = p3 and 1.crf/sl = crfut)
+         1(det_pos)
+      elif (1.possessive = pos and 1.person = p3 and 1.gen_GLB/ref = nt)
          1(det_pos)[gen_GLB=nt]
       elif (1.possessive = pos)
          1(det_pos)

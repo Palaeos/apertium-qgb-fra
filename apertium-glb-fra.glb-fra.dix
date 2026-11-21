@@ -260,6 +260,10 @@
 <e r="LR"><p><l>prpers<s n="det"/><s n="pos"/><s n="p1"/></l><r>mon<s n="det"/><s n="pos"/></r></p></e>
 <e r="LR"><p><l>prpers<s n="det"/><s n="pos"/><s n="p2"/></l><r>ton<s n="det"/><s n="pos"/></r></p></e>
 <e r="LR"><p><l>prpers<s n="det"/><s n="pos"/><s n="p3"/></l><r>son<s n="det"/><s n="pos"/></r></p></e>
+<!-- son/sa/ses/leur coreferent with the subject of their own clause: the coref step
+     (fra-glb-neural.py) adds <ref> -> sesu ("Le garçon a perdu son chien" -> ... sesu bwaw). -->
+<e r="RL"><p><l>se<s n="det"/><s n="pos"/><s n="p3"/><s n="ut"/><s n="sg"/></l><r>son<s n="det"/><s n="pos"/><s n="ref"/></r></p></e>
+<e r="RL"><p><l>se<s n="det"/><s n="pos"/><s n="p3"/><s n="ut"/><s n="sg"/></l><r>leur<s n="det"/><s n="pos"/><s n="ref"/></r></p></e>
 <!-- Possessive pronouns le mien … : the rtx closes the NP with te/to (misu to, xwexi 05:127). -->
 <e r="RL"><p><l>prpers<s n="det"/><s n="pos"/><s n="p1"/><s n="ut"/><s n="sg"/></l><r>le<b/>mien<s n="prn"/></r></p></e>
 <e r="RL"><p><l>prpers<s n="det"/><s n="pos"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>le<b/>tien<s n="prn"/></r></p></e>
