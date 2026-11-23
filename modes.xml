@@ -103,6 +103,12 @@
       <program name="lt-proc -b">
         <file name="fra-glb.autobil.bin"/>
       </program>
+      <!-- man-/fem- choice (glb-neural.py manfem): keeps the translations the focus step marked -->
+      <program name="python3 -I" debug-suff="manfem">
+        <file name="glb-neural.py"/>
+        <arg name="fra"/>
+        <arg name="manfem"/>
+      </program>
       <program name="lrx-proc -m">
         <file name="fra-glb.autolex.bin"/>
       </program>
@@ -191,6 +197,12 @@
       </program>
       <program name="lt-proc -b">
         <file name="fra-glb.autobil.bin"/>
+      </program>
+      <!-- man-/fem- choice (glb-neural.py manfem): keeps the translations the focus step marked -->
+      <program name="python3 -I" debug-suff="manfem">
+        <file name="glb-neural.py"/>
+        <arg name="fra"/>
+        <arg name="manfem"/>
       </program>
       <program name="lrx-proc -m">
         <file name="fra-glb.autolex.bin"/>
