@@ -134,6 +134,12 @@
       <program name="lt-proc -p">
         <file name="fra-glb.autopgen.bin"/>
       </program>
+      <!-- the cast list's Globasa lemmas (*⟦lemma⟧ from glb-neural.py focus, AP_SETVAR=cast=PATH) -->
+      <program name="python3 -I" debug-suff="render">
+        <file name="glb-neural.py"/>
+        <arg name="fra"/>
+        <arg name="render"/>
+      </program>
       <!-- [KAM] marker -> kam (yes/no questions) -->
       <program name="python3 -I" debug-suff="kam">
         <file name="glb-kam.py"/>
@@ -228,6 +234,12 @@
       </program>
       <program name="lt-proc -p">
         <file name="fra-glb.autopgen.bin"/>
+      </program>
+      <!-- the cast list's Globasa lemmas (*⟦lemma⟧ from glb-neural.py focus, AP_SETVAR=cast=PATH) -->
+      <program name="python3 -I" debug-suff="render">
+        <file name="glb-neural.py"/>
+        <arg name="fra"/>
+        <arg name="render"/>
       </program>
       <!-- [KAM] marker -> kam (yes/no questions) -->
       <program name="python3 -I" debug-suff="kam">
