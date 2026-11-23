@@ -17,6 +17,8 @@ reflex = ref;
 possessive = pos;
 ! referent class from the coreference step (fra-glb-neural.py coref): crfnt → to, crfut → te
 crf = crfnt crfut;
+! focus tracking (glb-neural.py focus): den -> dente/densu, hin -> hinte
+focus = den hin;
 ! se/en from the parse (glb-neural-fra.py): clrfx true reflexive (se stays as object),
 ! clpv inherent (dropped; a companion en too), clpass passive se (be- + verb)
 clse = clrfx clpv clpass;
@@ -90,7 +92,7 @@ prn: (if (1.lem/sl in_caseless p3_anaphors and 1.person = p3 and 1.crf/sl = crfn
          1(prn_out)[gen_GLB=nt]
       else
          1(prn_out));
-prn_out: _.reflex.person.gen_GLB.number;
+prn_out: _.reflex.person.gen_GLB.number.focus;
 ! Possessive determiners need person/gender/number (misu, tesu, imisu); others are bare (hin, ke, nil, moy)
 ! sesu (son<det><pos><ref>, coreferent with the clause subject) does not inflect
 det: (if (1.reflex/sl = ref)
@@ -105,7 +107,7 @@ det: (if (1.reflex/sl = ref)
          1(det_pos)
       else
          1(det_bare));
-det_pos: _.<pos>.person.gen_GLB.number;
+det_pos: _.<pos>.person.gen_GLB.number.focus;
 det_bare: _;
 predet: _;
 

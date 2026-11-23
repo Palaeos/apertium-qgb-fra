@@ -77,6 +77,13 @@
         <arg name="fra"/>
         <arg name="parse"/>
       </program>
+      <!-- focus tracking (glb-neural.py focus): dente/hinte/densu, a noun for a third
+           character; AP_SETVAR=nofocus switches it off -->
+      <program name="python3 -I" debug-suff="focus">
+        <file name="glb-neural.py"/>
+        <arg name="fra"/>
+        <arg name="focus"/>
+      </program>
       <program name="apertium-tagger -g $2">
         <file name="fra-glb.prob"/>
       </program>
@@ -158,6 +165,13 @@
         <file name="glb-neural.py"/>
         <arg name="fra"/>
         <arg name="parse"/>
+      </program>
+      <!-- focus tracking (glb-neural.py focus): dente/hinte/densu, a noun for a third
+           character; AP_SETVAR=nofocus switches it off -->
+      <program name="python3 -I" debug-suff="focus">
+        <file name="glb-neural.py"/>
+        <arg name="fra"/>
+        <arg name="focus"/>
       </program>
       <program name="apertium-tagger -g $2">
         <file name="fra-glb.prob"/>
