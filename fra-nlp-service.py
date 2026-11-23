@@ -29,7 +29,8 @@ POST /analyze  {"text": "..."}  ->
    "entities": [{"start", "end", "type", "text"}]}  stanza NER (WikiNER: PER LOC ORG MISC),
                                                    word indices; FRA_NLP_NER=0 leaves it out
 Paragraphs ("\\n\\n") are sentence breaks. Texts longer than GLB_NLP_MAX_CHARS (4000) are
-analysed in pieces cut at paragraph/sentence ends (bounded memory; coreference within a piece). Results are cached by text, so the gender and coref
+analysed in pieces cut at paragraph/sentence ends (bounded memory), each with the last sentences
+of the previous piece, so chains continue across the cuts (apertium-glb/glb_chunks.py). Results are cached by text, so the gender and coref
 steps of one translation share one analysis.
 """
 import json
@@ -114,61 +115,16 @@ def analyze_piece(text):
 
 
 MAX_CHARS = int(os.environ.get("GLB_NLP_MAX_CHARS", "4000"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "apertium-glb"))
+import glb_chunks  # noqa: E402
 _SPLIT = re.compile(r"(?<=\n\n)|(?<=[.!?…»”\"])\s+(?=[A-ZÀÂÇÉÈÊËÎÏÔÙÛÜŒ«“\"(—–-])")
 
 
-def chunks(text):
-    """(offset, piece) pieces of at most MAX_CHARS, cut at paragraph breaks, else at sentence
-    ends (as in apertium-glb/glb-nlp-service.py). Coreference memory grows with the document
-    length (a 483-line file as one document took 13.7 GB), so long inputs are analysed
-    piecewise; coreference stays within a piece."""
-    if len(text) <= MAX_CHARS:
-        return [(0, text)]
-    cuts, start = [], 0
-    bounds = [m.end() for m in _SPLIT.finditer(text)] + [len(text)]
-    last = 0
-    for b in bounds:
-        if b - start > MAX_CHARS and last > start:
-            cuts.append((start, last))
-            start = last
-        last = b
-    cuts.append((start, len(text)))
-    return [(a, text[a:b]) for a, b in cuts if text[a:b].strip()]
-
-
-def analyze(text):
-    """Both the stanza and the spaCy analyses run piecewise; offsets are merged."""
-    out = {"words": [], "coref": [], "nouns": [], "entities": []}
-    sent_base = 0
-    for base, piece in chunks(text):
-        part = analyze_piece(piece)
-        wb = len(out["words"])
-        for w in part["words"]:
-            w["i"] += wb
-            w["sent"] += sent_base
-            w["start"] += base
-            w["end"] += base
-            if w["head"] >= 0:
-                w["head"] += wb
-            out["words"].append(w)
-        for chain in part["coref"]:
-            for m in chain:
-                m["start"] += wb
-                m["end"] += wb
-                m["head"] += wb
-            out["coref"].append(chain)
-        for n in part["nouns"]:
-            n["start"] += base
-            n["end"] += base
-            out["nouns"].append(n)
-        for e in part["entities"]:
-            e["start"] += wb
-            e["end"] += wb
-            e["start_char"] += base
-            e["end_char"] += base
-            out["entities"].append(e)
-        sent_base = (out["words"][-1]["sent"] + 1) if out["words"] else sent_base
-    return out
+def analyze(text, max_chars=None, overlap=True):
+    """stanza + spaCy piecewise with overlapping context (apertium-glb/glb_chunks.py): nouns
+    carry character offsets, entities word indices; chains continue across the cuts."""
+    return glb_chunks.analyze_long(text, analyze_piece, max_chars or MAX_CHARS, overlap,
+                                   char_lists=("nouns",), word_lists=("entities",), split=_SPLIT)
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -176,14 +132,17 @@ class Handler(BaseHTTPRequestHandler):
         if self.path != "/analyze":
             self.send_error(404)
             return
-        text = json.loads(self.rfile.read(int(self.headers["Content-Length"])))["text"]
+        body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+        text = body["text"]
+        # optional: max_chars / overlap (evaluation of the piecewise analysis)
+        key = (text, body.get("max_chars"), body.get("overlap", True))
         with LOCK:
-            if text in CACHE:
-                CACHE.move_to_end(text)
-                result = CACHE[text]
+            if key in CACHE:
+                CACHE.move_to_end(key)
+                result = CACHE[key]
             else:
-                result = analyze(text)
-                CACHE[text] = result
+                result = analyze(text, body.get("max_chars"), body.get("overlap", True))
+                CACHE[key] = result
                 if len(CACHE) > CACHE_SIZE:
                     CACHE.popitem(last=False)
         data = json.dumps(result).encode()
