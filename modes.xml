@@ -128,6 +128,10 @@
         <file name="glb-story.py"/>
         <arg name="dashes"/>
       </program>
+      <program name="python3 -I" debug-suff="pregen">
+        <file name="glb-pregen.py"/>
+        <file name="fra-glb.autogen.bin"/>
+      </program>
       <program name="lt-proc $1">
         <file name="fra-glb.autogen.bin"/>
       </program>
@@ -228,6 +232,10 @@
       <program name="python3 -I" debug-suff="story">
         <file name="glb-story.py"/>
         <arg name="dashes"/>
+      </program>
+      <program name="python3 -I" debug-suff="pregen">
+        <file name="glb-pregen.py"/>
+        <file name="fra-glb.autogen.bin"/>
       </program>
       <program name="lt-proc $1">
         <file name="fra-glb.autogen.bin"/>

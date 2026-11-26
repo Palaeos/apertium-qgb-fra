@@ -45,7 +45,7 @@ UNTRIMMED_TARGETS_DIR2 = \
 	$(PREFIX2).automorf-untrimmed.bin
 
 TARGETS_COMMON = $(TARGETS_DIR1) $(TRIMMED_TARGETS_DIR1) \
-				 $(TARGETS_DIR2) $(TRIMMED_TARGETS_DIR2) glb-story.py glb-neural.py glb-kam.py
+				 $(TARGETS_DIR2) $(TRIMMED_TARGETS_DIR2) glb-story.py glb-pregen.py glb-neural.py glb-kam.py
 
 SOURCES = \
 	$(BASENAME).$(PREFIX1).arx			\
@@ -244,6 +244,10 @@ test: all
 
 # Story mode (AP_SETVAR=story): narrative past without le, shared by every X->glb pair.
 glb-story.py: $(AP_SRC1)/glb-story.py
+	cp $< $@
+
+# Before generation (glb-pregen.py: -mo only before adjectives/adverbs, names as written), shared by every X->glb pair.
+glb-pregen.py: $(AP_SRC1)/glb-pregen.py
 	cp $< $@
 
 # Neural annotation (parse/coref via the per-language NLP service) and kam for yes/no
