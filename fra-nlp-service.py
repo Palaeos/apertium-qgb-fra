@@ -54,6 +54,11 @@ import stanza                            # noqa: E402
 import torch                             # noqa: E402
 
 torch.set_num_threads(int(os.environ.get("FRA_NLP_THREADS", "4")))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "apertium-glb"))
+import glb_stanza                       # noqa: E402
+
+USE_GPU = glb_stanza.use_gpu("FRA_NLP_CPU")   # stanza only; spaCy stays on CPU (int8)
+glb_stanza.fast_depparse()
 
 nlp_sp = spacy.load(SPACY_MODEL, exclude=["parser", "lemmatizer"])
 if INT8:
@@ -69,7 +74,7 @@ PROC = {"tokenize": "combined", "mwt": "combined", "pos": "combined_charlm",
 if os.environ.get("FRA_NLP_NER", "1") != "0":       # person names for coref (WikiNER, CC BY)
     PROC["ner"] = "wikinergold_charlm"
 stanza.download("fr", processors=PROC, package=None, verbose=False)
-nlp_st = stanza.Pipeline("fr", processors=PROC, package=None, use_gpu=False, verbose=False)
+nlp_st = stanza.Pipeline("fr", processors=PROC, package=None, use_gpu=USE_GPU, verbose=False)
 
 LOCK = threading.Lock()
 CACHE = OrderedDict()
@@ -156,5 +161,7 @@ class Handler(BaseHTTPRequestHandler):
         pass
 
 
-print(f"fra-nlp-service on http://127.0.0.1:{PORT} (spaCy int8={INT8})", file=sys.stderr, flush=True)
+analyze_piece("La maison est grande.")    # warm-up before serving (on GPU ~6 s)
+print(f"fra-nlp-service on http://127.0.0.1:{PORT} (spaCy int8={INT8}) {glb_stanza.vram()}",
+      file=sys.stderr, flush=True)
 HTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
