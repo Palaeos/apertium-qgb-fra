@@ -3015,7 +3015,6 @@
 <e><p><l>macete<s n="n"/><s n="nt"/></l>   <r>machette<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>macwiente<s n="n"/><s n="nt"/></l>   <r>anesthésique<s n="n"/><s n="m"/></r></p></e>
 <e w="3"><p><l>maderi<s n="n"/><s n="nt"/></l>   <r>matière<s n="n"/><s n="f"/></r></p></e>
-<e><p><l>maderiismo<s n="n"/><s n="nt"/></l>   <r>matérialisme<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>maderiista<s n="n"/><s n="ut"/></l>   <r>matérialiste<s n="n"/><s n="mf"/></r></p></e>
 <e><p><l>maderixey<s n="n"/><s n="nt"/></l>   <r>substance<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>magika<s n="n"/><s n="nt"/></l>   <r>magie<s n="n"/><s n="f"/></r></p></e>
@@ -3480,7 +3479,7 @@
 <e><p><l>nikotin<s n="n"/><s n="GD"/></l>   <r>nicotine<s n="n"/><s n="f"/></r></p></e>
 <e w="3.5"><p><l>nimatu<s n="n"/><s n="GD"/></l>   <r>grâce<s n="n"/><s n="f"/></r></p></e>
 <e w="3"><p><l>ninfa<s n="n"/><s n="GD"/></l>   <r>nymphe<s n="n"/><s n="f"/></r></p></e>
-<e><p><l>nini<s n="n"/><s n="GD"/></l>   <r>enfant<s n="n"/><s n="mf"/></r></p></e>
+<e><p><l>nini<s n="n"/><s n="ut"/></l>   <r>enfant<s n="n"/><s n="mf"/></r></p></e>
 <e><p><l>ninijarden<s n="n"/><s n="nt"/></l>   <r>école<b/>maternelle<s n="n"/><s n="f"/></r></p></e>
 <e w="1.5"><p><l>ninikamer<s n="n"/><s n="nt"/></l>   <r>crèche<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>ninimedis<s n="n"/><s n="nt"/></l>   <r>pédiatrie<s n="n"/><s n="f"/></r></p></e>
@@ -3692,7 +3691,6 @@
 <e w="3"><p><l>pavilyon<s n="n"/><s n="nt"/></l>   <r>pavillon<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>pawbuyen<s n="n"/><s n="ut"/></l>   <r>coureur<s n="n"/><s n="m"/></r></p></e>
 <e w="3"><p><l>pawndu<s n="n"/><s n="nt"/></l>   <r>livre<s n="n"/><s n="f"/></r></p></e>
-<e w="3"><p><l>pawndu<s n="n"/><s n="nt"/></l>   <r>livre<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>pay<s n="n"/><s n="nt"/></l>   <r>tarte<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>payaco<s n="n"/><s n="ut"/></l>   <r>clown<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>payayen<s n="n"/><s n="ut"/></l>   <r>payeur<s n="n"/><s n="m"/></r></p></e>
@@ -3884,6 +3882,7 @@
 <e w="1"><p><l>profesi<s n="n"/><s n="GD"/></l>   <r>profession<s n="n"/><s n="f"/></r></p></e>
 <e w="2"><p><l>profesi<s n="n"/><s n="GD"/></l>   <r>carrière<s n="n"/><s n="f"/></r></p></e>
 <e w="3"><p><l>profesi<s n="n"/><s n="GD"/></l>   <r>métier<s n="n"/><s n="m"/></r></p></e>
+<e><p><l>programayen<s n="n"/><s n="GD"/></l>   <r>programmeur<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>projeto<s n="n"/><s n="GD"/></l>   <r>projet<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>prometyum<s n="n"/><s n="nt"/></l>   <r>prométhium<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>propan<s n="n"/><s n="nt"/></l>   <r>propane<s n="n"/><s n="m"/></r></p></e>
@@ -3892,6 +3891,7 @@
 <e><p><l>protein<s n="n"/><s n="GD"/></l>   <r>protéine<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>protokol<s n="n"/><s n="GD"/></l>   <r>protocole<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>proton<s n="n"/><s n="GD"/></l>   <r>proton<s n="n"/><s n="m"/></r></p></e>
+<e><p><l>proyeksitora<s n="n"/><s n="GD"/></l>   <r>projecteur<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>prumu<s n="n"/><s n="nt"/></l>   <r>prune<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>prumu<s n="n"/><s n="ut"/></l>   <r>prune<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>pudra<s n="n"/><s n="GD"/></l>   <r>poudre<s n="n"/><s n="f"/></r></p></e>
@@ -4103,6 +4103,7 @@
 <e><p><l>seleri<s n="n"/><s n="nt"/></l>   <r>céleri<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>seleri<s n="n"/><s n="ut"/></l>   <r>céleri<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>semidayra<s n="n"/><s n="nt"/></l>   <r>demi-cercle<s n="n"/><s n="m"/></r></p></e>
+<e><p><l>semiesfer<s n="n"/><s n="GD"/></l>   <r>hémisphère<s n="n"/><s n="m"/></r></p></e>
 <e w="0.5"><p><l>semiisula<s n="n"/><s n="nt"/></l>   <r>péninsule<s n="n"/><s n="f"/></r></p></e>
 <e w="1.5"><p><l>semiisula<s n="n"/><s n="nt"/></l>   <r>presqu'île<s n="n"/><s n="f"/></r></p></e>
 <e w="3"><p><l>seminyan<s n="n"/><s n="nt"/></l>   <r>semestre<s n="n"/><s n="m"/></r></p></e>
@@ -4113,11 +4114,16 @@
 <e><p><l>senato<s n="n"/><s n="GD"/></l>   <r>sénat<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>senatoyen<s n="n"/><s n="ut"/></l>   <r>sénateur<s n="n"/><s n="m"/></r></p></e>
 <e w="3"><p><l>sentay<s n="n"/><s n="ut"/></l>   <r>mousse<s n="n"/><s n="f"/></r></p></e>
+<e w="1"><p><l>senti<s n="n"/><s n="GD"/></l>   <r>cent<s n="n"/><s n="m"/></r></p></e>
+<e w="2"><p><l>senti<s n="n"/><s n="GD"/></l>   <r>centime<s n="n"/><s n="m"/></r></p></e>
+<e w="3"><p><l>senti<s n="n"/><s n="GD"/></l>   <r>sou<s n="n"/><s n="m"/></r></p></e>
 <e w="1"><p><l>senyor<s n="n"/><s n="GD"/></l>   <r>monsieur<s n="n"/><s n="m"/></r></p></e>
 <e w="2"><p><l>senyor<s n="n"/><s n="GD"/></l>   <r>madame<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>serotonin<s n="n"/><s n="nt"/></l>   <r>sérotonine<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>serum<s n="n"/><s n="GD"/></l>   <r>sérum<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>serval<s n="n"/><s n="ut"/></l>   <r>serval<s n="n"/><s n="m"/></r></p></e>
+<e w="0.5"><p><l>servimesa<s n="n"/><s n="GD"/></l>   <r>guichet<s n="n"/><s n="m"/></r></p></e>
+<e w="1.5"><p><l>servimesa<s n="n"/><s n="GD"/></l>   <r>comptoir<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>servimusiya<s n="n"/><s n="nt"/></l>   <r>servitude<s n="n"/><s n="f"/></r></p></e>
 <e w="0.5"><p><l>servimusiyen<s n="n"/><s n="ut"/></l>   <r>serviteur<s n="n"/><s n="m"/></r></p></e>
 <e w="1.5"><p><l>servimusiyen<s n="n"/><s n="ut"/></l>   <r>domestique<s n="n"/><s n="mf"/></r></p></e>
@@ -4171,6 +4177,7 @@
 <e><p><l>sintoma<s n="n"/><s n="nt"/></l>   <r>symptôme<s n="n"/><s n="m"/></r></p></e>
 <e w="3"><p><l>sinus<s n="n"/><s n="nt"/></l>   <r>sinus<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>siri<s n="n"/><s n="GD"/></l>   <r>secret<s n="n"/><s n="m"/></r></p></e>
+<e><p><l>sisadwan<s n="n"/><s n="GD"/></l>   <r>hexagramme<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>sisagon<s n="n"/><s n="nt"/></l>   <r>hexagone<s n="n"/><s n="m"/></r></p></e>
 <e w="3"><p><l>sisamesi<s n="n"/><s n="nt"/></l>   <r>semestre<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>sistema<s n="n"/><s n="GD"/></l>   <r>système<s n="n"/><s n="m"/></r></p></e>
@@ -4306,6 +4313,7 @@
 <e><p><l>tabu<s n="n"/><s n="nt"/></l>   <r>tabou<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>tabutu<s n="n"/><s n="nt"/></l>   <r>cercueil<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>taco<s n="n"/><s n="ut"/></l>   <r>autruche<s n="n"/><s n="f"/></r></p></e>
+<e><p><l>taekwondo<s n="n"/><s n="GD"/></l>   <r>taekwondo<s n="n"/><s n="m"/></r></p></e>
 <e w="3"><p><l>tahal<s n="n"/><s n="nt"/></l>   <r>rate<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>tahta<s n="n"/><s n="nt"/></l>   <r>planche<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>tahtu<s n="n"/><s n="nt"/></l>   <r>trône<s n="n"/><s n="m"/></r></p></e>
@@ -4410,6 +4418,7 @@
 <e><p><l>terbyum<s n="n"/><s n="nt"/></l>   <r>terbium<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>teritori<s n="n"/><s n="nt"/></l>   <r>territoire<s n="n"/><s n="m"/></r></p></e>
 <e w="3"><p><l>terminal<s n="n"/><s n="nt"/></l>   <r>terminal<s n="n"/><s n="m"/></r></p></e>
+<e w="0.5"><p><l>termobalon<s n="n"/><s n="GD"/></l>   <r>montgolfière<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>termoje<s n="n"/><s n="nt"/></l>   <r>température<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>termokrasitul<s n="n"/><s n="nt"/></l>   <r>thermostat<s n="n"/><s n="m"/></r></p></e>
 <e w="3"><p><l>termokumax<s n="n"/><s n="nt"/></l>   <r>couverture<s n="n"/><s n="f"/></r></p></e>
@@ -4633,8 +4642,8 @@
 <e><p><l>volibol<s n="n"/><s n="GD"/></l>   <r>volley-ball<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>volkano<s n="n"/><s n="nt"/></l>   <r>volcan<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>volti<s n="n"/><s n="nt"/></l>   <r>volt<s n="n"/><s n="m"/></r></p></e>
-<e w="0.5"><p><l>voluntiryen<s n="n"/><s n="ut"/></l>   <r>bénévole<s n="n"/><s n="mf"/></r></p></e>
-<e w="1.5"><p><l>voluntiryen<s n="n"/><s n="ut"/></l>   <r>volontaire<s n="n"/><s n="mf"/></r></p></e>
+<e w="0.5"><p><l>duvoluntir<s n="n"/><s n="GD"/></l>   <r>bénévole<s n="n"/><s n="mf"/></r></p></e>
+<e w="1.5"><p><l>duvoluntir<s n="n"/><s n="GD"/></l>   <r>volontaire<s n="n"/><s n="mf"/></r></p></e>
 <e><p><l>vulva<s n="n"/><s n="nt"/></l>   <r>vulve<s n="n"/><s n="f"/></r></p></e>
 <e w="5.5"><p><l>vuvu<s n="n"/><s n="nt"/></l>   <r>vulve<s n="n"/><s n="f"/></r></p></e>
 <e w="6.5"><p><l>vuvu<s n="n"/><s n="nt"/></l>   <r>chatte<s n="n"/><s n="f"/></r></p></e>
@@ -4829,6 +4838,7 @@
 <e w="3"><p><l>yuxixey<s n="n"/><s n="nt"/></l>   <r>jeu<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>yuxiyen<s n="n"/><s n="ut"/></l>   <r>joueur<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>yuxu<s n="n"/><s n="ut"/></l>   <r>belette<s n="n"/><s n="f"/></r></p></e>
+<e><p><l>zafiro<s n="n"/><s n="GD"/></l>   <r>saphir<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>zakereyen<s n="n"/><s n="GD"/></l>   <r>négociateur<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>zangar<s n="n"/><s n="nt"/></l>   <r>rouille<s n="n"/><s n="f"/></r></p></e>
 <e w="0.5"><p><l>zarifya<s n="n"/><s n="GD"/></l>   <r>élégance<s n="n"/><s n="f"/></r></p></e>
@@ -5191,6 +5201,8 @@
 <e><p><l>energi<s n="n"/><s n="nt"/></l>   <r>énergie<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>enfeksi<s n="n"/><s n="nt"/></l>   <r>infection<s n="n"/><s n="f"/></r></p></e>
 <e><p><l>enfeksi<s n="vblex"/></l>   <r>infecter<s n="vblex"/></r></p></e>
+<e><p><l>fuxiku<s n="n"/><s n="GD"/></l>   <r>corrosion<s n="n"/><s n="f"/></r></p></e>
+<e><p><l>fuxiku<s n="vblex"/></l>   <r>corroder<s n="vblex"/></r></p></e>
 <e><p><l>girehe<s n="n"/><s n="nt"/></l>   <r>nœud<s n="n"/><s n="m"/></r></p></e>
 <e><p><l>girehe<s n="vblex"/></l>   <r>nouer<s n="vblex"/></r></p></e>
 <e><p><l>virus<s n="n"/><s n="ut"/></l>   <r>virus<s n="n"/><s n="m"/></r></p></e>
@@ -5962,16 +5974,20 @@
 <e><p><l>yozaypul<s n="adv"/></l>   <r>coupablement<s n="adv"/></r></p></e>
 <e><p><l>yukyopul<s n="adj"/></l>   <r>valide<s n="adj"/></r></p></e>
 <e><p><l>zangarpul<s n="adj"/></l>   <r>rouillé<s n="adj"/></r></p></e>
-<e><p><l>fuxiku<s n="n"/><s n="GD"/></l>   <r>corrosion<s n="n"/><s n="f"/></r></p></e>
-<e><p><l>fuxiku<s n="vblex"/></l>   <r>corroder<s n="vblex"/></r></p></e>
+<e><p><l>sikwe<s n="n"/><s n="GD"/></l>   <r>chaux<s n="n"/><s n="f"/></r></p></e>
+<e><p><l>maderiismo<s n="n"/><s n="nt"/></l>   <r>matérialisme<s n="n"/><s n="m"/></r></p></e>
+<e><p><l>golem<s n="n"/><s n="GD"/></l>   <r>golem<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>ababil<s n="n"/><s n="ut"/></l>   <r>martinet<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>abilya<s n="n"/><s n="nt"/></l>   <r>habileté<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>abilya<s n="n"/><s n="nt"/></l>   <r>pouvoir<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>acidikrimu<s n="n"/><s n="GD"/></l>   <r>fromage<b/>blanc<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>acidiroti<s n="n"/><s n="nt"/></l>   <r>levain<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>adolabalaya<s n="n"/><s n="nt"/></l>   <r>muscle<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>ajabuxey<s n="n"/><s n="nt"/></l>   <r>excentricité<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>ajabuya<s n="n"/><s n="nt"/></l>   <r>bizarrerie<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>ajabuya<s n="n"/><s n="nt"/></l>   <r>singularité<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>ajabuyen<s n="n"/><s n="ut"/></l>   <r>hurluberlu<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>ajabuyen<s n="n"/><s n="ut"/></l>   <r>zinzin<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>aligator<s n="n"/><s n="ut"/></l>   <r>caïman<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>alimxey<s n="n"/><s n="nt"/></l>   <r>doctrine<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>alimyen<s n="n"/><s n="ut"/></l>   <r>instituteur<s n="n"/><s n="m"/></r></p></e>
@@ -6005,14 +6021,18 @@
 <e w="10" r="RL"><p><l>banka<s n="n"/><s n="nt"/></l>   <r>conserve<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>banka<s n="n"/><s n="nt"/></l>   <r>pot<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>bankoyen<s n="n"/><s n="ut"/></l>   <r>banquier<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>banyohoza<s n="n"/><s n="GD"/></l>   <r>bain<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>barbarixey<s n="n"/><s n="nt"/></l>   <r>barbarisme<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>barixje<s n="n"/><s n="GD"/></l>   <r>pluviosité<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>baru<s n="n"/><s n="ut"/></l>   <r>ours<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>basataytiyen<s n="n"/><s n="ut"/></l>   <r>traducteur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>basaxube<s n="n"/><s n="nt"/></l>   <r>patois<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>basibol<s n="n"/><s n="nt"/></l>   <r>base-ball<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>baxoreitis<s n="n"/><s n="nt"/></l>   <r>parotidite<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>baxpresidiyen<s n="n"/><s n="ut"/></l>   <r>vice-président<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>bazar<s n="n"/><s n="nt"/></l>   <r>foire<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>bazu<s n="n"/><s n="ut"/></l>   <r>autour<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>bebe<s n="n"/><s n="ut"/></l>   <r>nourrisson<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>bekiryen<s n="n"/><s n="ut"/></l>   <r>puceau<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>bekiryen<s n="n"/><s n="ut"/></l>   <r>pucelle<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>bekoneyen<s n="n"/><s n="ut"/></l>   <r>fréquentation<s n="n"/><s n="f"/></r></p></e>
@@ -6025,6 +6045,8 @@
 <e w="10" r="RL"><p><l>biologiyen<s n="n"/><s n="ut"/></l>   <r>biologue<s n="n"/><s n="mf"/></r></p></e>
 <e w="10" r="RL"><p><l>bioyen<s n="n"/><s n="ut"/></l>   <r>être<b/>vivant<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>bisagra<s n="n"/><s n="nt"/></l>   <r>gond<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>biskiti<s n="n"/><s n="nt"/></l>   <r>craquelin<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>bisnes<s n="n"/><s n="nt"/></l>   <r>négoce<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>bisnesyen<s n="n"/><s n="ut"/></l>   <r>businessman<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>bistar<s n="n"/><s n="nt"/></l>   <r>couche<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>bitu<s n="n"/><s n="nt"/></l>   <r>bette<s n="n"/><s n="f"/></r></p></e>
@@ -6041,6 +6063,7 @@
 <e w="10" r="RL"><p><l>bol<s n="n"/><s n="nt"/></l>   <r>boule<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>bol<s n="n"/><s n="nt"/></l>   <r>couille<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>bol<s n="n"/><s n="nt"/></l>   <r>testicule<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>bongooko<s n="n"/><s n="GD"/></l>   <r>rondelle<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>bota<s n="n"/><s n="nt"/></l>   <r>bottine<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>boya<s n="n"/><s n="nt"/></l>   <r>balise<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>boya<s n="n"/><s n="nt"/></l>   <r>flotteur<s n="n"/><s n="m"/></r></p></e>
@@ -6082,6 +6105,7 @@
 <e w="10" r="RL"><p><l>cuyoatoyen<s n="n"/><s n="ut"/></l>   <r>héros<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>cuyoatoyen<s n="n"/><s n="ut"/></l>   <r>héroïne<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>cuyodolo<s n="n"/><s n="nt"/></l>   <r>grand-rue<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>cuyotyan<s n="n"/><s n="nt"/></l>   <r>objet<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>daoxey<s n="n"/><s n="GD"/></l>   <r>balade<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>daoxey<s n="n"/><s n="GD"/></l>   <r>tour<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>daoya<s n="n"/><s n="nt"/></l>   <r>balade<s n="n"/><s n="f"/></r></p></e>
@@ -6108,8 +6132,6 @@
 <e w="10" r="RL"><p><l>daysoti<s n="n"/><s n="nt"/></l>   <r>détonation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>dayvento<s n="n"/><s n="nt"/></l>   <r>souffle<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>daywatumon<s n="n"/><s n="nt"/></l>   <r>période<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>delezacalyo<s n="n"/><s n="GD"/></l>   <r>luge<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>delezacalyo<s n="n"/><s n="GD"/></l>   <r>traîneau<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>dexa<s n="n"/><s n="nt"/></l>   <r>contrée<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>dexakef<s n="n"/><s n="ut"/></l>   <r>premier<b/>ministre<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>dexakef<s n="n"/><s n="ut"/></l>   <r>premier<b/>ministre<s n="n"/><s n="f"/></r></p></e>
@@ -6141,6 +6163,7 @@
 <e w="10" r="RL"><p><l>dwan<s n="n"/><s n="nt"/></l>   <r>bout<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>dwer<s n="n"/><s n="nt"/></l>   <r>huis<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>dyabol<s n="n"/><s n="ut"/></l>   <r>diable<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>ebanus<s n="n"/><s n="ut"/></l>   <r>ébénier<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>ejakulaxey<s n="n"/><s n="nt"/></l>   <r>semence<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>elefan<s n="n"/><s n="ut"/></l>   <r>éléphant<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>elfu<s n="n"/><s n="ut"/></l>   <r>farfadet<s n="n"/><s n="m"/></r></p></e>
@@ -6161,11 +6184,14 @@
 <e w="10" r="RL"><p><l>eskriyen<s n="n"/><s n="ut"/></l>   <r>écrivain<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>eskulturyen<s n="n"/><s n="ut"/></l>   <r>sculpteur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>eskunku<s n="n"/><s n="ut"/></l>   <r>putois<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>espetrum<s n="n"/><s n="nt"/></l>   <r>palette<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>estare<s n="n"/><s n="nt"/></l>   <r>astre<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>estatokef<s n="n"/><s n="ut"/></l>   <r>gouverneur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>estatomon<s n="n"/><s n="nt"/></l>   <r>département<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>estilo<s n="n"/><s n="nt"/></l>   <r>modèle<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>estovu<s n="n"/><s n="nt"/></l>   <r>poêle<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>estroberi<s n="n"/><s n="nt"/></l>   <r>fraisier<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>estroberi<s n="n"/><s n="ut"/></l>   <r>fraisier<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>ewkalitus<s n="n"/><s n="ut"/></l>   <r>eucalypte<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>exdunyayen<s n="n"/><s n="ut"/></l>   <r>alien<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>exkudoste<s n="n"/><s n="ut"/></l>   <r>amoureux<s n="n"/><s n="m"/></r></p></e>
@@ -6183,6 +6209,17 @@
 <e w="10" r="RL"><p><l>fan<s n="n"/><s n="ut"/></l>   <r>supporteur<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>fanko<s n="n"/><s n="nt"/></l>   <r>fange<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>fato<s n="n"/><s n="nt"/></l>   <r>vérité<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>fekabete<s n="n"/><s n="GD"/></l>   <r>con<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>fekabete<s n="n"/><s n="GD"/></l>   <r>connard<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>fekabete<s n="n"/><s n="GD"/></l>   <r>crétin<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>fekabete<s n="n"/><s n="GD"/></l>   <r>fumier<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>fekabete<s n="n"/><s n="GD"/></l>   <r>merde<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>fekahongu<s n="n"/><s n="GD"/></l>   <r>rondelle<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>fekayen<s n="n"/><s n="GD"/></l>   <r>con<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>fekayen<s n="n"/><s n="GD"/></l>   <r>connard<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>fekayen<s n="n"/><s n="GD"/></l>   <r>crétin<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>fekayen<s n="n"/><s n="GD"/></l>   <r>enfoiré<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>fekayen<s n="n"/><s n="GD"/></l>   <r>merdeux<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>fembwaw<s n="n"/><s n="f"/></l>   <r>louve<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>fembwaw<s n="n"/><s n="f"/></l>   <r>renard<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>femgeyyen<s n="n"/><s n="GD"/></l>   <r>gouine<s n="n"/><s n="f"/></r></p></e>
@@ -6212,13 +6249,13 @@
 <e w="10" r="RL"><p><l>gaoeskol<s n="n"/><s n="nt"/></l>   <r>collège<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>gardan<s n="n"/><s n="nt"/></l>   <r>nuque<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>gardankumax<s n="n"/><s n="GD"/></l>   <r>cache-nez<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>gardanvaso<s n="n"/><s n="GD"/></l>   <r>carafe<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>gardanvaso<s n="n"/><s n="GD"/></l>   <r>pichet<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>gardiyen<s n="n"/><s n="ut"/></l>   <r>garde<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>gardiyen<s n="n"/><s n="ut"/></l>   <r>garde<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>garebi<s n="n"/><s n="nt"/></l>   <r>occident<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>garebi<s n="n"/><s n="nt"/></l>   <r>ponant<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>genu<s n="n"/><s n="nt"/></l>   <r>radical<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>glasu<s n="n"/><s n="nt"/></l>   <r>coupe<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>glasu<s n="n"/><s n="nt"/></l>   <r>tasse<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>gluxey<s n="n"/><s n="nt"/></l>   <r>breuvage<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>gluxey<s n="n"/><s n="nt"/></l>   <r>verre<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>goyonyen<s n="n"/><s n="ut"/></l>   <r>employeur<s n="n"/><s n="f"/></r></p></e>
@@ -6227,15 +6264,21 @@
 <e w="10" r="RL"><p><l>gucam<s n="n"/><s n="nt"/></l>   <r>botte<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>gucam<s n="n"/><s n="nt"/></l>   <r>groupe<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>gulam<s n="n"/><s n="ut"/></l>   <r>serf<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>gwaba<s n="n"/><s n="nt"/></l>   <r>goyavier<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>gwaba<s n="n"/><s n="ut"/></l>   <r>goyavier<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>gwancan<s n="n"/><s n="nt"/></l>   <r>square<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>hakeyen<s n="n"/><s n="ut"/></l>   <r>fouineur<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>hakeyen<s n="n"/><s n="ut"/></l>   <r>fouineur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>hakeyen<s n="n"/><s n="ut"/></l>   <r>hacker<s n="n"/><s n="mf"/></r></p></e>
 <e w="10" r="RL"><p><l>hakeyen<s n="n"/><s n="ut"/></l>   <r>hackeur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>hakeyen<s n="n"/><s n="ut"/></l>   <r>pirate<s n="n"/><s n="mf"/></r></p></e>
 <e w="10" r="RL"><p><l>halazun<s n="n"/><s n="ut"/></l>   <r>limaçon<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>halke<s n="n"/><s n="nt"/></l>   <r>bague<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>hamburger<s n="n"/><s n="nt"/></l>   <r>burger<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>hamileya<s n="n"/><s n="nt"/></l>   <r>gestation<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>hantatwala<s n="n"/><s n="nt"/></l>   <r>essuie-main<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>hao<s n="n"/><s n="GD"/></l>   <r>huitre<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>hawanavi<s n="n"/><s n="nt"/></l>   <r>avion<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>haxtagu<s n="n"/><s n="nt"/></l>   <r>mot-clic<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>hayfen<s n="n"/><s n="GD"/></l>   <r>tiret<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>hazuniya<s n="n"/><s n="nt"/></l>   <r>chagrin<s n="n"/><s n="m"/></r></p></e>
@@ -6310,6 +6353,7 @@
 <e w="10" r="RL"><p><l>kaxa<s n="n"/><s n="nt"/></l>   <r>écrin<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>kaxoke<s n="n"/><s n="nt"/></l>   <r>cuiller<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kebabu<s n="n"/><s n="nt"/></l>   <r>kébab<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>kef<s n="n"/><s n="ut"/></l>   <r>chef<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>keke<s n="n"/><s n="nt"/></l>   <r>pâtisserie<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kendi<s n="n"/><s n="nt"/></l>   <r>dragée<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kendi<s n="n"/><s n="nt"/></l>   <r>friandise<s n="n"/><s n="f"/></r></p></e>
@@ -6340,6 +6384,7 @@
 <e w="10" r="RL"><p><l>kostum<s n="n"/><s n="nt"/></l>   <r>tenue<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kotormarka<s n="n"/><s n="GD"/></l>   <r>imperfection<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kotu<s n="n"/><s n="nt"/></l>   <r>paletot<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>krabe<s n="n"/><s n="ut"/></l>   <r>tourteau<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>krasiyen<s n="n"/><s n="ut"/></l>   <r>chef<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>kraw<s n="n"/><s n="ut"/></l>   <r>corneille<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>krema<s n="n"/><s n="nt"/></l>   <r>onguent<s n="n"/><s n="m"/></r></p></e>
@@ -6397,6 +6442,7 @@
 <e w="10" r="RL"><p><l>mahara<s n="n"/><s n="nt"/></l>   <r>capacité<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>mahara<s n="n"/><s n="nt"/></l>   <r>don<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>majnuniyen<s n="n"/><s n="ut"/></l>   <r>insensé<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>maku<s n="n"/><s n="nt"/></l>   <r>veine<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>mamo<s n="n"/><s n="nt"/></l>   <r>poitrine<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>maner<s n="n"/><s n="nt"/></l>   <r>mode<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>mansenyor<s n="n"/><s n="m"/></l>   <r>M.<s n="n"/><s n="m"/></r></p></e>
@@ -6406,6 +6452,7 @@
 <e w="10" r="RL"><p><l>mantie<s n="n"/><s n="m"/></l>   <r>tonton<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>manyen<s n="n"/><s n="m"/></l>   <r>gars<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>manyen<s n="n"/><s n="m"/></l>   <r>mec<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>manyen<s n="n"/><s n="m"/></l>   <r>type<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>marsupi<s n="n"/><s n="nt"/></l>   <r>marsupium<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>marsupi<s n="n"/><s n="nt"/></l>   <r>poche<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>masajiyen<s n="n"/><s n="ut"/></l>   <r>masseur<s n="n"/><s n="f"/></r></p></e>
@@ -6422,14 +6469,19 @@
 <e w="10" r="RL"><p><l>medisyen<s n="n"/><s n="ut"/></l>   <r>doctoresse<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>mehmandom<s n="n"/><s n="nt"/></l>   <r>pension<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>mehmangiyen<s n="n"/><s n="ut"/></l>   <r>amphitryon<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>mekukunavi<s n="n"/><s n="GD"/></l>   <r>bac<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>mekukunavi<s n="n"/><s n="GD"/></l>   <r>ferry<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>mekukunavi<s n="n"/><s n="GD"/></l>   <r>transbordeur<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>memeyen<s n="n"/><s n="ut"/></l>   <r>berger<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>memeyen<s n="n"/><s n="ut"/></l>   <r>pasteur<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>memeyen<s n="n"/><s n="ut"/></l>   <r>pâtre<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>menalari<s n="n"/><s n="nt"/></l>   <r>dico<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>mesajeyen<s n="n"/><s n="ut"/></l>   <r>coursier<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>metode<s n="n"/><s n="GD"/></l>   <r>manière<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>meydeyvan<s n="n"/><s n="GD"/></l>   <r>ambulance<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>midieskol<s n="n"/><s n="GD"/></l>   <r>cycle<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>midiyam<s n="n"/><s n="nt"/></l>   <r>lunch<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>mikromoja<s n="n"/><s n="GD"/></l>   <r>micro-ondes<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>mila<s n="n"/><s n="nt"/></l>   <r>mille<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>mitin<s n="n"/><s n="GD"/></l>   <r>rencontre<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>mobe<s n="n"/><s n="ut"/></l>   <r>mauve<s n="n"/><s n="f"/></r></p></e>
@@ -6448,6 +6500,8 @@
 <e w="10" r="RL"><p><l>morgiyen<s n="n"/><s n="ut"/></l>   <r>meurtrière<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>morjismu<s n="n"/><s n="GD"/></l>   <r>corps<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>morya<s n="n"/><s n="nt"/></l>   <r>décès<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>motorcalun<s n="n"/><s n="GD"/></l>   <r>moto<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>motorcalun<s n="n"/><s n="GD"/></l>   <r>motocyclette<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>motsukawcu<s n="n"/><s n="nt"/></l>   <r>effaceur<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>mubilelari<s n="n"/><s n="GD"/></l>   <r>meubles<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>mumu<s n="n"/><s n="ut"/></l>   <r>bétail<s n="n"/><s n="m"/></r></p></e>
@@ -6464,6 +6518,7 @@
 <e w="10" r="RL"><p><l>nafikuyen<s n="n"/><s n="ut"/></l>   <r>tartufe<s n="n"/><s n="mf"/></r></p></e>
 <e w="10" r="RL"><p><l>nafikuyen<s n="n"/><s n="ut"/></l>   <r>tartuffe<s n="n"/><s n="mf"/></r></p></e>
 <e w="10" r="RL"><p><l>napi<s n="n"/><s n="nt"/></l>   <r>couche-culotte<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>nasihamon<s n="n"/><s n="GD"/></l>   <r>astuce<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>navidom<s n="n"/><s n="GD"/></l>   <r>port<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>naviyen<s n="n"/><s n="ut"/></l>   <r>matelot<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>naviyen<s n="n"/><s n="ut"/></l>   <r>matelot<s n="n"/><s n="f"/></r></p></e>
@@ -6475,14 +6530,14 @@
 <e w="10" r="RL"><p><l>netodom<s n="n"/><s n="nt"/></l>   <r>site<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>netoposta<s n="n"/><s n="GD"/></l>   <r>email<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>nimatu<s n="n"/><s n="GD"/></l>   <r>miséricorde<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>nini<s n="n"/><s n="GD"/></l>   <r>bambin<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>nini<s n="n"/><s n="GD"/></l>   <r>fille<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>nini<s n="n"/><s n="GD"/></l>   <r>fillette<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>nini<s n="n"/><s n="GD"/></l>   <r>gamin<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>nini<s n="n"/><s n="GD"/></l>   <r>garçon<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>nini<s n="n"/><s n="GD"/></l>   <r>gosse<s n="n"/><s n="mf"/></r></p></e>
-<e w="10" r="RL"><p><l>nini<s n="n"/><s n="GD"/></l>   <r>jeune<b/>fille<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>nini<s n="n"/><s n="GD"/></l>   <r>môme<s n="n"/><s n="mf"/></r></p></e>
+<e w="10" r="RL"><p><l>nini<s n="n"/><s n="ut"/></l>   <r>bambin<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>nini<s n="n"/><s n="ut"/></l>   <r>fille<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>nini<s n="n"/><s n="ut"/></l>   <r>fillette<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>nini<s n="n"/><s n="ut"/></l>   <r>gamin<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>nini<s n="n"/><s n="ut"/></l>   <r>garçon<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>nini<s n="n"/><s n="ut"/></l>   <r>gosse<s n="n"/><s n="mf"/></r></p></e>
+<e w="10" r="RL"><p><l>nini<s n="n"/><s n="ut"/></l>   <r>jeune<b/>fille<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>nini<s n="n"/><s n="ut"/></l>   <r>môme<s n="n"/><s n="mf"/></r></p></e>
 <e w="10" r="RL"><p><l>ninijarden<s n="n"/><s n="nt"/></l>   <r>maternelle<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>nomune<s n="n"/><s n="GD"/></l>   <r>exemple<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>nomune<s n="n"/><s n="GD"/></l>   <r>extrait<s n="n"/><s n="m"/></r></p></e>
@@ -6505,6 +6560,8 @@
 <e w="10" r="RL"><p><l>palalogi<s n="n"/><s n="nt"/></l>   <r>discours<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>palayen<s n="n"/><s n="ut"/></l>   <r>locuteur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>palayen<s n="n"/><s n="ut"/></l>   <r>parleur<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>palobija<s n="n"/><s n="GD"/></l>   <r>gousse<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>palobija<s n="n"/><s n="GD"/></l>   <r>légume<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>pampudra<s n="n"/><s n="GD"/></l>   <r>poudre<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>pamtul<s n="n"/><s n="nt"/></l>   <r>pistolet<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>paralelkosmo<s n="n"/><s n="nt"/></l>   <r>dimension<s n="n"/><s n="f"/></r></p></e>
@@ -6551,11 +6608,15 @@
 <e w="10" r="RL"><p><l>rahim<s n="n"/><s n="nt"/></l>   <r>matrice<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>rahim<s n="n"/><s n="nt"/></l>   <r>sein<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>rahim<s n="n"/><s n="nt"/></l>   <r>ventre<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>rapuyen<s n="n"/><s n="ut"/></l>   <r>rappeur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>rasamuyen<s n="n"/><s n="ut"/></l>   <r>dessinateur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>rasamuyen<s n="n"/><s n="ut"/></l>   <r>illustrateur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>rato<s n="n"/><s n="ut"/></l>   <r>souris<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>rato<s n="n"/><s n="ut"/></l>   <r>surmulot<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>recitu<s n="n"/><s n="GD"/></l>   <r>récépissé<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>recitu<s n="n"/><s n="GD"/></l>   <r>ticket<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>reputasi<s n="n"/><s n="GD"/></l>   <r>renommée<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>rukebao<s n="n"/><s n="nt"/></l>   <r>cabas<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>rukesutun<s n="n"/><s n="nt"/></l>   <r>rachis<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>rukesutun<s n="n"/><s n="nt"/></l>   <r>échine<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sadafamahi<s n="n"/><s n="ut"/></l>   <r>coquillage<s n="n"/><s n="m"/></r></p></e>
@@ -6564,16 +6625,20 @@
 <e w="10" r="RL"><p><l>sahayli<b/>falelexi<s n="n"/><s n="nt"/></l>   <r>auxiliaire<s n="n"/><s n="mf"/></r></p></e>
 <e w="10" r="RL"><p><l>sahnidom<s n="n"/><s n="nt"/></l>   <r>scène<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sakfuarko<s n="n"/><s n="GD"/></l>   <r>voute<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>salun<s n="n"/><s n="GD"/></l>   <r>hall<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>salun<s n="n"/><s n="GD"/></l>   <r>salle<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sandan<s n="n"/><s n="GD"/></l>   <r>chevrotine<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sandan<s n="n"/><s n="GD"/></l>   <r>plomb<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>sangudom<s n="n"/><s n="nt"/></l>   <r>planque<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sangudom<s n="n"/><s n="nt"/></l>   <r>refuge<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>Santo<b/>Papa<s n="n"/><s n="GD"/></l>   <r>papesse<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sapatu<s n="n"/><s n="nt"/></l>   <r>soulier<s n="n"/><s n="m"/></r></p></e>
 <e r="RL"><p><l>sari<s n="n"/><s n="GD"/></l>   <r>étourneau<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>satari<s n="n"/><s n="GD"/></l>   <r>ligne<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sefidebalena<s n="n"/><s n="ut"/></l>   <r>bélouga<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>sefideya<s n="n"/><s n="nt"/></l>   <r>blancheur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sefideya<s n="n"/><s n="nt"/></l>   <r>blanchité<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>seminyan<s n="n"/><s n="nt"/></l>   <r>trimestre<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>senaryo<s n="n"/><s n="GD"/></l>   <r>script<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>senatoyen<s n="n"/><s n="ut"/></l>   <r>sénateur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>senyor<s n="n"/><s n="GD"/></l>   <r>dame<s n="n"/><s n="f"/></r></p></e>
@@ -6586,6 +6651,8 @@
 <e w="10" r="RL"><p><l>siuyen<s n="n"/><s n="ut"/></l>   <r>tailleur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>soda<s n="n"/><s n="nt"/></l>   <r>liqueur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>soksu<s n="n"/><s n="nt"/></l>   <r>bas<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>somuroti<s n="n"/><s n="nt"/></l>   <r>chapon<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>soseji<s n="n"/><s n="nt"/></l>   <r>saucisson<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>sude<s n="n"/><s n="nt"/></l>   <r>midi<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>sugu<s n="n"/><s n="nt"/></l>   <r>idiome<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>sugu<s n="n"/><s n="nt"/></l>   <r>locution<b/>figée<s n="n"/><s n="f"/></r></p></e>
@@ -6598,8 +6665,16 @@
 <e w="10" r="RL"><p><l>swinimaso<s n="n"/><s n="nt"/></l>   <r>cochon<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>syensiyen<s n="n"/><s n="ut"/></l>   <r>savant<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>tair<s n="n"/><s n="nt"/></l>   <r>pneumatique<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>tamarin<s n="n"/><s n="nt"/></l>   <r>tamarinier<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>tamipatato<s n="n"/><s n="nt"/></l>   <r>patate<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>tamipatato<s n="n"/><s n="ut"/></l>   <r>patate<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>tamixey<s n="n"/><s n="nt"/></l>   <r>bonbon<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>tanke<s n="n"/><s n="nt"/></l>   <r>blindé<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>tanku<s n="n"/><s n="GD"/></l>   <r>bonbonne<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>tanku<s n="n"/><s n="GD"/></l>   <r>bouteille<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>tanku<s n="n"/><s n="GD"/></l>   <r>citerne<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>tanku<s n="n"/><s n="GD"/></l>   <r>réservoir<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>tanku<s n="n"/><s n="GD"/></l>   <r>tank<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>taraf<s n="n"/><s n="GD"/></l>   <r>faction<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>taraf<s n="n"/><s n="GD"/></l>   <r>équipe<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>tarhaxkun<s n="n"/><s n="ut"/></l>   <r>dent-de-lion<s n="n"/><s n="f"/></r></p></e>
@@ -6610,6 +6685,8 @@
 <e w="10" r="RL"><p><l>teo<s n="n"/><s n="ut"/></l>   <r>déité<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>teokalista<s n="n"/><s n="ut"/></l>   <r>athéiste<s n="n"/><s n="mf"/></r></p></e>
 <e w="10" r="RL"><p><l>teologiyen<s n="n"/><s n="ut"/></l>   <r>théologien<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>tevi<s n="n"/><s n="GD"/></l>   <r>poste<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>tevi<s n="n"/><s n="GD"/></l>   <r>télé<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>tie<s n="n"/><s n="ut"/></l>   <r>tatie<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>tie<s n="n"/><s n="ut"/></l>   <r>tonton<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>tipo<s n="n"/><s n="GD"/></l>   <r>acabit<s n="n"/><s n="m"/></r></p></e>
@@ -6638,6 +6715,7 @@
 <e w="10" r="RL"><p><l>tungesten<s n="n"/><s n="nt"/></l>   <r>wolfram<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>tute<s n="n"/><s n="nt"/></l>   <r>mure<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>tute<s n="n"/><s n="ut"/></l>   <r>mure<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>tyan<s n="n"/><s n="nt"/></l>   <r>tache<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>ukungu<s n="n"/><s n="nt"/></l>   <r>poudroiement<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>uma<s n="n"/><s n="ut"/></l>   <r>jument<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>uma<s n="n"/><s n="ut"/></l>   <r>poulain<s n="n"/><s n="m"/></r></p></e>
@@ -6649,11 +6727,15 @@
 <e w="10" r="RL"><p><l>utara<s n="n"/><s n="nt"/></l>   <r>septentrion<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>van<s n="n"/><s n="nt"/></l>   <r>fourgon<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>velosije<s n="n"/><s n="nt"/></l>   <r>vélocité<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>ventonavi<s n="n"/><s n="GD"/></l>   <r>cotre<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>ventonavi<s n="n"/><s n="GD"/></l>   <r>voilier<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>ventotul<s n="n"/><s n="nt"/></l>   <r>éventail<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>vinildisko<s n="n"/><s n="nt"/></l>   <r>disque<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>vyayamadom<s n="n"/><s n="nt"/></l>   <r>gym<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>vyayamadom<s n="n"/><s n="nt"/></l>   <r>salle<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>wadi<s n="n"/><s n="nt"/></l>   <r>val<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>wagon<s n="n"/><s n="nt"/></l>   <r>charrette<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>wagon<s n="n"/><s n="nt"/></l>   <r>coche<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>wakilyen<s n="n"/><s n="ut"/></l>   <r>délégué<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>wakilyen<s n="n"/><s n="ut"/></l>   <r>mandataire<s n="n"/><s n="mf"/></r></p></e>
 <e w="10" r="RL"><p><l>wakilyen<s n="n"/><s n="ut"/></l>   <r>représentant<s n="n"/><s n="f"/></r></p></e>
@@ -6673,6 +6755,7 @@
 <e w="10" r="RL"><p><l>xalaf<s n="n"/><s n="ut"/></l>   <r>cocotte<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xalaf<s n="n"/><s n="ut"/></l>   <r>garce<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xalaf<s n="n"/><s n="ut"/></l>   <r>morue<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>xalaf<s n="n"/><s n="ut"/></l>   <r>prostituée<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xaman<s n="n"/><s n="ut"/></l>   <r>chaman<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xamxir<s n="n"/><s n="nt"/></l>   <r>glaive<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>xanse<s n="n"/><s n="nt"/></l>   <r>bol<s n="n"/><s n="m"/></r></p></e>
@@ -6682,8 +6765,11 @@
 <e w="10" r="RL"><p><l>xarke<s n="n"/><s n="ut"/></l>   <r>squale<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>xarti<s n="n"/><s n="nt"/></l>   <r>clause<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xencudin<s n="n"/><s n="nt"/></l>   <r>fête<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>xetocuente<s n="n"/><s n="GD"/></l>   <r>arôme<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>xetocuente<s n="n"/><s n="GD"/></l>   <r>condiment<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>xey<s n="n"/><s n="nt"/></l>   <r>article<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>xey<s n="n"/><s n="nt"/></l>   <r>machin<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>xeylari<s n="n"/><s n="nt"/></l>   <r>truc<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>xikudo<s n="n"/><s n="nt"/></l>   <r>gosier<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>xinyon<s n="n"/><s n="nt"/></l>   <r>abysse<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>xinyon<s n="n"/><s n="nt"/></l>   <r>crevasse<s n="n"/><s n="f"/></r></p></e>
@@ -6706,7 +6792,6 @@
 <e w="10" r="RL"><p><l>yobu<s n="n"/><s n="nt"/></l>   <r>cambrure<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>yonguyen<s n="n"/><s n="ut"/></l>   <r>consommateur<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>yumawlari<s n="n"/><s n="nt"/></l>   <r>pennage<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>yumawlari<s n="n"/><s n="nt"/></l>   <r>plume<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>yumawlari<s n="n"/><s n="nt"/></l>   <r>plumée<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>yuxixey<s n="n"/><s n="nt"/></l>   <r>match<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>yuxixey<s n="n"/><s n="nt"/></l>   <r>partie<s n="n"/><s n="f"/></r></p></e>
@@ -6752,6 +6837,7 @@
 <e w="10" r="RL"><p><l>discu<s n="vblex"/></l>   <r>disperser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>discu<s n="vblex"/></l>   <r>répandre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>discu<s n="vblex"/></l>   <r>éparpiller<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>donmen<s n="n"/><s n="nt"/></l>   <r>ligue<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>dure<s n="vblex"/></l>   <r>continuer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>dure<s n="vblex"/></l>   <r>durer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>estrayki<s n="n"/><s n="nt"/></l>   <r>grève<s n="n"/><s n="f"/></r></p></e>
@@ -6762,6 +6848,7 @@
 <e w="10" r="RL"><p><l>exergocu<s n="n"/><s n="nt"/></l>   <r>démission<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>exergocu<s n="vblex"/></l>   <r>abdiquer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>exergocu<s n="vblex"/></l>   <r>démissionner<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>fatujon<s n="n"/><s n="GD"/></l>   <r>chaleur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>finfley<s n="n"/><s n="nt"/></l>   <r>atterrissage<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>fluores<s n="n"/><s n="nt"/></l>   <r>fluorescence<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>flura<s n="n"/><s n="ut"/></l>   <r>fleur<s n="n"/><s n="f"/></r></p></e>
@@ -6779,7 +6866,6 @@
 <e w="10" r="RL"><p><l>jamecu<s n="vblex"/></l>   <r>glacer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>janu<s n="n"/><s n="nt"/></l>   <r>genou<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>junluku<s n="n"/><s n="nt"/></l>   <r>gravité<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>junluku<s n="n"/><s n="nt"/></l>   <r>pesanteur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kampi<s n="vblex"/></l>   <r>camper<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>katru<s n="n"/><s n="nt"/></l>   <r>goutte<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>katru<s n="n"/><s n="nt"/></l>   <r>larme<s n="n"/><s n="f"/></r></p></e>
@@ -6808,9 +6894,11 @@
 <e w="10" r="RL"><p><l>okur<s n="n"/><s n="GD"/></l>   <r>occurrence<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>okur<s n="vblex"/></l>   <r>advenir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>okur<s n="vblex"/></l>   <r>arriver<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>osmosi<s n="n"/><s n="GD"/></l>   <r>osmose<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>paracutu<s n="n"/><s n="nt"/></l>   <r>parachute<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>parti<s n="n"/><s n="GD"/></l>   <r>fête<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>parti<s n="n"/><s n="GD"/></l>   <r>teuf<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>preata<s n="n"/><s n="GD"/></l>   <r>arrivée<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>precu<s n="n"/><s n="nt"/></l>   <r>apparition<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>precu<s n="vblex"/></l>   <r>apparaître<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>precu<s n="vblex"/></l>   <r>paraître<s n="vblex"/></r></p></e>
@@ -6833,6 +6921,7 @@
 <e w="10" r="RL"><p><l>tupyo<s n="n"/><s n="nt"/></l>   <r>votation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>tupyo<s n="n"/><s n="nt"/></l>   <r>vote<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>tupyo<s n="vblex"/></l>   <r>voter<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>turno<s n="n"/><s n="nt"/></l>   <r>tour<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>xencu<s n="n"/><s n="nt"/></l>   <r>naissance<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xencu<s n="vblex"/></l>   <r>naître<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xorata<s n="n"/><s n="nt"/></l>   <r>arrivée<s n="n"/><s n="f"/></r></p></e>
@@ -6841,6 +6930,7 @@
 <e w="10" r="RL"><p><l>xornavi<s n="vblex"/></l>   <r>appareiller<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xunjan<s n="vblex"/></l>   <r>croître<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xunjan<s n="vblex"/></l>   <r>grandir<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>zyaratu<s n="n"/><s n="GD"/></l>   <r>pèlerinage<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>bonata<s n="n"/><s n="nt"/></l>   <r>bienvenue<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>bonglu<s n="n"/><s n="nt"/></l>   <r>toast<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>bum<s n="n"/><s n="nt"/></l>   <r>explosion<s n="n"/><s n="f"/></r></p></e>
@@ -6876,6 +6966,8 @@
 <e w="10" r="RL"><p><l>aresto<s n="n"/><s n="nt"/></l>   <r>arrestation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>aresto<s n="vblex"/></l>   <r>appréhender<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>aresto<s n="vblex"/></l>   <r>arrêter<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>asuransu<s n="n"/><s n="nt"/></l>   <r>assurance<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>asuransu<s n="vblex"/></l>   <r>assurer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>atake<s n="n"/><s n="nt"/></l>   <r>attaque<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>atake<s n="vblex"/></l>   <r>attaquer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>ativogi<s n="n"/><s n="nt"/></l>   <r>activation<s n="n"/><s n="f"/></r></p></e>
@@ -6891,13 +6983,25 @@
 <e w="10" r="RL"><p><l>awjeti<s n="vblex"/></l>   <r>supprimer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>awjeti<s n="vblex"/></l>   <r>écarter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>awrestagi<s n="vblex"/></l>   <r>abandonner<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>awyongu<s n="vblex"/></l>   <r>passer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>axamyam<s n="n"/><s n="nt"/></l>   <r>dîner<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>bage<s n="n"/><s n="nt"/></l>   <r>bout<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>bage<s n="n"/><s n="nt"/></l>   <r>morceau<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>bage<s n="n"/><s n="nt"/></l>   <r>part<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>bage<s n="n"/><s n="nt"/></l>   <r>pièce<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>bakxixi<s n="n"/><s n="nt"/></l>   <r>pourboire<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>balagi<s n="vblex"/></l>   <r>affermir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>balagi<s n="vblex"/></l>   <r>fortifier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>balagi<s n="vblex"/></l>   <r>raffermir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>balagi<s n="vblex"/></l>   <r>renforcer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>banyo<s n="n"/><s n="nt"/></l>   <r>bain<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>banyo<s n="vblex"/></l>   <r>baigner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>bao<s n="n"/><s n="nt"/></l>   <r>cornet<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>bao<s n="n"/><s n="nt"/></l>   <r>poche<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>baraka<s n="vblex"/></l>   <r>bénir<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>barbekyu<s n="n"/><s n="nt"/></l>   <r>barbecue<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>barbekyu<s n="n"/><s n="nt"/></l>   <r>gril<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>barbekyu<s n="vblex"/></l>   <r>griller<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>basatayti<s n="n"/><s n="nt"/></l>   <r>traduction<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>basatayti<s n="vblex"/></l>   <r>traduire<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>bawe<s n="n"/><s n="nt"/></l>   <r>défense<s n="n"/><s n="f"/></r></p></e>
@@ -6937,6 +7041,7 @@
 <e w="10" r="RL"><p><l>cele<s n="vblex"/></l>   <r>cibler<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>cele<s n="vblex"/></l>   <r>viser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>cihe<s n="n"/><s n="nt"/></l>   <r>cri<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>cihe<s n="vblex"/></l>   <r>crier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>cori<s n="n"/><s n="nt"/></l>   <r>larcin<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>cori<s n="n"/><s n="nt"/></l>   <r>vol<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>coxo<s n="vblex"/></l>   <r>ridiculiser<s n="vblex"/></r></p></e>
@@ -6945,12 +7050,9 @@
 <e w="10" r="RL"><p><l>cudu<s n="vblex"/></l>   <r>gagner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>cudu<s n="vblex"/></l>   <r>obtenir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>cudu<s n="vblex"/></l>   <r>prendre<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>cudu<s n="vblex"/></l>   <r>saisir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>dadal<s n="n"/><s n="nt"/></l>   <r>accomplissement<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>dadal<s n="n"/><s n="nt"/></l>   <r>réalisation<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>dadal<s n="vblex"/></l>   <r>accomplir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>dadal<s n="vblex"/></l>   <r>atteindre<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>dadal<s n="vblex"/></l>   <r>réaliser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>dakwa<s n="n"/><s n="nt"/></l>   <r>poursuite<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>dakwa<s n="n"/><s n="nt"/></l>   <r>procès<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>dalu<s n="n"/><s n="nt"/></l>   <r>bouclier<s n="n"/><s n="m"/></r></p></e>
@@ -6962,10 +7064,13 @@
 <e w="10" r="RL"><p><l>darbe<s n="n"/><s n="nt"/></l>   <r>frappe<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>darbe<s n="vblex"/></l>   <r>battre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>darbe<s n="vblex"/></l>   <r>frapper<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>daynefra<s n="vblex"/></l>   <r>dédaigner<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>daynefra<s n="vblex"/></l>   <r>mépriser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>daypala<s n="n"/><s n="nt"/></l>   <r>cri<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>daypeti<s n="vblex"/></l>   <r>implorer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>daypeti<s n="vblex"/></l>   <r>prier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>daypeti<s n="vblex"/></l>   <r>supplier<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>debatemon<s n="n"/><s n="nt"/></l>   <r>argument<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>detale<s n="n"/><s n="nt"/></l>   <r>détail<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>disbija<s n="n"/><s n="nt"/></l>   <r>dissémination<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>disbija<s n="vblex"/></l>   <r>disséminer<s n="vblex"/></r></p></e>
@@ -6976,6 +7081,8 @@
 <e w="10" r="RL"><p><l>disgibe<s n="n"/><s n="nt"/></l>   <r>distribution<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>disgibe<s n="vblex"/></l>   <r>distribuer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>dokujem<s n="n"/><s n="nt"/></l>   <r>monopole<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>dokujem<s n="vblex"/></l>   <r>accaparer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>dokujem<s n="vblex"/></l>   <r>monopoliser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>dokya<s n="n"/><s n="nt"/></l>   <r>poison<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>dokya<s n="n"/><s n="nt"/></l>   <r>venin<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>dokya<s n="vblex"/></l>   <r>empoisonner<s n="vblex"/></r></p></e>
@@ -7018,9 +7125,14 @@
 <e w="10" r="RL"><p><l>exku<s n="n"/><s n="nt"/></l>   <r>idylle<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>exku<s n="n"/><s n="nt"/></l>   <r>romance<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>exnafasu<s n="vblex"/></l>   <r>expirer<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>faksi<s n="n"/><s n="nt"/></l>   <r>fax<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>faksi<s n="n"/><s n="nt"/></l>   <r>télécopie<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>expesa<s n="vblex"/></l>   <r>dépenser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>faksi<s n="vblex"/></l>   <r>faxer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>faku<s n="vblex"/></l>   <r>baiser<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>faku<s n="vblex"/></l>   <r>enculer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>faku<s n="vblex"/></l>   <r>fourrer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>faku<s n="vblex"/></l>   <r>foutre<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>faku<s n="vblex"/></l>   <r>niquer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>faku<s n="vblex"/></l>   <r>sauter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>fale<s n="n"/><s n="nt"/></l>   <r>acte<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>fale<s n="n"/><s n="nt"/></l>   <r>action<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>fale<s n="n"/><s n="nt"/></l>   <r>œuvre<s n="n"/><s n="f"/></r></p></e>
@@ -7044,6 +7156,8 @@
 <e w="10" r="RL"><p><l>foto<s n="n"/><s n="nt"/></l>   <r>photographie<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>foto<s n="vblex"/></l>   <r>photographier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>fukuzagi<s n="vblex"/></l>   <r>compliquer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>furno<s n="n"/><s n="nt"/></l>   <r>four<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>furno<s n="vblex"/></l>   <r>cuire<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>gaga<s n="n"/><s n="nt"/></l>   <r>bégaiement<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>gaga<s n="vblex"/></l>   <r>balbutier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>gaga<s n="vblex"/></l>   <r>bégayer<s n="vblex"/></r></p></e>
@@ -7065,6 +7179,7 @@
 <e w="10" r="RL"><p><l>gongin<s n="n"/><s n="nt"/></l>   <r>provision<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>gongin<s n="vblex"/></l>   <r>approvisionner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>gongin<s n="vblex"/></l>   <r>fournir<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>goyon<s n="n"/><s n="nt"/></l>   <r>emploi<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>goyon<s n="vblex"/></l>   <r>embaucher<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>goyon<s n="vblex"/></l>   <r>employer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>goyon<s n="vblex"/></l>   <r>engager<s n="vblex"/></r></p></e>
@@ -7088,6 +7203,7 @@
 <e w="10" r="RL"><p><l>hala<s n="vblex"/></l>   <r>solutionner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>hamilegi<s n="n"/><s n="nt"/></l>   <r>fécondation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>hamilegi<s n="n"/><s n="nt"/></l>   <r>imprégnation<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>hamilegi<s n="vblex"/></l>   <r>couvrir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>hanjer<s n="vblex"/></l>   <r>poignarder<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>hanta<s n="n"/><s n="nt"/></l>   <r>main<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>hanta<s n="n"/><s n="nt"/></l>   <r>menotte<s n="n"/><s n="f"/></r></p></e>
@@ -7108,24 +7224,28 @@
 <e w="10" r="RL"><p><l>hikaye<s n="vblex"/></l>   <r>conter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>hikaye<s n="vblex"/></l>   <r>narrer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>hikaye<s n="vblex"/></l>   <r>raconter<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>hoyo<s n="n"/><s n="nt"/></l>   <r>direction<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>hongu<s n="n"/><s n="nt"/></l>   <r>trou<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>hotuba<s n="n"/><s n="nt"/></l>   <r>discours<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>hotuba<s n="vblex"/></l>   <r>prêcher<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>hyanatu<s n="vblex"/></l>   <r>livrer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>iblegi<s n="vblex"/></l>   <r>permettre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>ihtilas<s n="vblex"/></l>   <r>divertir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>ijen<s n="n"/><s n="nt"/></l>   <r>avis<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>ijen<s n="n"/><s n="nt"/></l>   <r>opinion<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>ijen<s n="n"/><s n="nt"/></l>   <r>position<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>ijen<s n="vblex"/></l>   <r>opiner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>ikaw<s n="n"/><s n="nt"/></l>   <r>dépendance<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>imaje<s n="n"/><s n="nt"/></l>   <r>image<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>imaje<s n="vblex"/></l>   <r>imaginer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>imajekrea<s n="vblex"/></l>   <r>décrire<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>imajekrea<s n="vblex"/></l>   <r>rendre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>imajekrea<s n="vblex"/></l>   <r>représenter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>imanu<s n="vblex"/></l>   <r>croire<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>infragi<s n="vblex"/></l>   <r>opprimer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>inkilabu<s n="vblex"/></l>   <r>révolutionner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>inlabasgi<s n="vblex"/></l>   <r>habiller<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>innafasu<s n="n"/><s n="nt"/></l>   <r>inhalation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>innafasu<s n="vblex"/></l>   <r>inspirer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>inpesa<s n="vblex"/></l>   <r>gagner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>interviu<s n="vblex"/></l>   <r>interroger<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>inya<s n="n"/><s n="nt"/></l>   <r>intérieur<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>inyo<s n="vblex"/></l>   <r>citer<s n="vblex"/></r></p></e>
@@ -7138,7 +7258,6 @@
 <e w="10" r="RL"><p><l>ixgalu<s n="n"/><s n="nt"/></l>   <r>occupation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>ixgalu<s n="n"/><s n="nt"/></l>   <r>profession<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>izin<s n="vblex"/></l>   <r>laisser<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>izin<s n="vblex"/></l>   <r>permettre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>jaci<s n="n"/><s n="nt"/></l>   <r>valeur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>jagegi<s n="vblex"/></l>   <r>réveiller<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>jandangi<s n="vblex"/></l>   <r>simplifier<s n="vblex"/></r></p></e>
@@ -7155,6 +7274,7 @@
 <e w="10" r="RL"><p><l>jawabu<s n="vblex"/></l>   <r>répondre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>jawgu<s n="n"/><s n="nt"/></l>   <r>soin<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>jawgu<s n="n"/><s n="nt"/></l>   <r>souci<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>jawgu<s n="vblex"/></l>   <r>soigner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>jenfuku<s n="vblex"/></l>   <r>conquérir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>jenmin<s n="vblex"/></l>   <r>prouver<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>jeruhi<s n="n"/><s n="nt"/></l>   <r>chirurgie<s n="n"/><s n="f"/></r></p></e>
@@ -7187,16 +7307,25 @@
 <e w="10" r="RL"><p><l>juyuen<s n="vblex"/></l>   <r>délivrer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>juyuen<s n="vblex"/></l>   <r>sauver<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>juyuen<s n="vblex"/></l>   <r>secourir<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>kadya<s n="n"/><s n="GD"/></l>   <r>tâche<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kafare<s n="n"/><s n="nt"/></l>   <r>expiation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kafare<s n="n"/><s n="nt"/></l>   <r>rédemption<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kafare<s n="vblex"/></l>   <r>libérer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kafare<s n="vblex"/></l>   <r>soulager<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>kalapa<s n="vblex"/></l>   <r>battre<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>kalapa<s n="vblex"/></l>   <r>fouetter<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>kalapa<s n="vblex"/></l>   <r>remuer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>kalapa<s n="vblex"/></l>   <r>touiller<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kalgi<s n="vblex"/></l>   <r>vider<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>kangyo<s n="n"/><s n="nt"/></l>   <r>exploitation<b/>minière<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kangyo<s n="vblex"/></l>   <r>extraire<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kapi<s n="n"/><s n="nt"/></l>   <r>dessus<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>kapi<s n="n"/><s n="nt"/></l>   <r>sommet<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>karar<s n="vblex"/></l>   <r>décider<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>kardu<s n="n"/><s n="nt"/></l>   <r>crédit<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>kardu<s n="n"/><s n="nt"/></l>   <r>emprunt<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>kardu<s n="n"/><s n="nt"/></l>   <r>prêt<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>kari<s n="n"/><s n="nt"/></l>   <r>achat<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>kari<s n="n"/><s n="nt"/></l>   <r>acquisition<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kari<s n="vblex"/></l>   <r>acheter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kari<s n="vblex"/></l>   <r>magasiner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kata<s n="n"/><s n="nt"/></l>   <r>coupe<s n="n"/><s n="f"/></r></p></e>
@@ -7206,11 +7335,11 @@
 <e w="10" r="RL"><p><l>kefuku<s n="vblex"/></l>   <r>admirer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kentan<s n="n"/><s n="nt"/></l>   <r>exploration<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kentan<s n="vblex"/></l>   <r>explorer<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>kexru<s n="n"/><s n="nt"/></l>   <r>croûte<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kexru<s n="n"/><s n="nt"/></l>   <r>pelure<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kexru<s n="n"/><s n="nt"/></l>   <r>épluchure<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>kima<s n="n"/><s n="nt"/></l>   <r>coût<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>kima<s n="n"/><s n="nt"/></l>   <r>frais<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>kido<s n="n"/><s n="nt"/></l>   <r>prière<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>kido<s n="vblex"/></l>   <r>prier<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>kikil<s n="n"/><s n="nt"/></l>   <r>lime<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kima<s n="n"/><s n="nt"/></l>   <r>prix<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>kima<s n="vblex"/></l>   <r>couter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kima<s n="vblex"/></l>   <r>coûter<s n="vblex"/></r></p></e>
@@ -7219,14 +7348,14 @@
 <e w="10" r="RL"><p><l>kinmyetu<s n="n"/><s n="nt"/></l>   <r>mépris<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>kinmyetu<s n="vblex"/></l>   <r>dédaigner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kinmyetu<s n="vblex"/></l>   <r>mépriser<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>kiray<s n="n"/><s n="nt"/></l>   <r>loyer<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>klase<s n="n"/><s n="nt"/></l>   <r>catégorie<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>klase<s n="n"/><s n="nt"/></l>   <r>classe<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>klase<s n="vblex"/></l>   <r>classifier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>koberi<s n="vblex"/></l>   <r>couvrir<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>koki<s n="vblex"/></l>   <r>cuire<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>koki<s n="n"/><s n="nt"/></l>   <r>cuisine<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>koki<s n="vblex"/></l>   <r>cuisiner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kolonigi<s n="n"/><s n="nt"/></l>   <r>colonisation<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>kolonigi<s n="vblex"/></l>   <r>coloniser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kolyo<s n="vblex"/></l>   <r>considérer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kolyo<s n="vblex"/></l>   <r>examiner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kolyo<s n="vblex"/></l>   <r>réfléchir<s n="vblex"/></r></p></e>
@@ -7251,6 +7380,8 @@
 <e w="10" r="RL"><p><l>kone<s n="n"/><s n="nt"/></l>   <r>relation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kopi<s n="n"/><s n="nt"/></l>   <r>copie<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kopi<s n="vblex"/></l>   <r>copier<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>koro<s n="n"/><s n="GD"/></l>   <r>chorale<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>koro<s n="n"/><s n="GD"/></l>   <r>chœur<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>kosa<s n="n"/><s n="nt"/></l>   <r>cause<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>kosa<s n="vblex"/></l>   <r>causer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kostrui<s n="n"/><s n="nt"/></l>   <r>construction<s n="n"/><s n="f"/></r></p></e>
@@ -7260,6 +7391,7 @@
 <e w="10" r="RL"><p><l>kostrui<s n="vblex"/></l>   <r>ériger<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>krasi<s n="n"/><s n="nt"/></l>   <r>contrôle<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>krasi<s n="n"/><s n="nt"/></l>   <r>maîtrise<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>krasi<s n="n"/><s n="nt"/></l>   <r>règne<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>krasi<s n="vblex"/></l>   <r>gouverner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>krasi<s n="vblex"/></l>   <r>régler<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>krea<s n="n"/><s n="nt"/></l>   <r>création<s n="n"/><s n="f"/></r></p></e>
@@ -7273,10 +7405,14 @@
 <e w="10" r="RL"><p><l>kuflu<s n="vblex"/></l>   <r>verrouiller<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>kumari<s n="n"/><s n="nt"/></l>   <r>pari<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>kumari<s n="vblex"/></l>   <r>parier<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>kurtogi<s n="vblex"/></l>   <r>raccourcir<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>kurtogi<s n="vblex"/></l>   <r>écourter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>labas<s n="vblex"/></l>   <r>porter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>label<s n="vblex"/></l>   <r>catégoriser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>label<s n="vblex"/></l>   <r>classer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>label<s n="vblex"/></l>   <r>étiqueter<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>lamaje<s n="n"/><s n="nt"/></l>   <r>âge<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>lanetu<s n="n"/><s n="nt"/></l>   <r>damnation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>lanetu<s n="vblex"/></l>   <r>condamner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>lanetu<s n="vblex"/></l>   <r>punir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>laoje<s n="n"/><s n="nt"/></l>   <r>âge<s n="n"/><s n="m"/></r></p></e>
@@ -7286,11 +7422,15 @@
 <e w="10" r="RL"><p><l>letagi<s n="vblex"/></l>   <r>coucher<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>letagi<s n="vblex"/></l>   <r>mettre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>letagi<s n="vblex"/></l>   <r>poser<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>levura<s n="n"/><s n="nt"/></l>   <r>ferment<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>lide<s n="vblex"/></l>   <r>conduire<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>lide<s n="vblex"/></l>   <r>guider<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>lide<s n="vblex"/></l>   <r>mener<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>lijun<s n="n"/><s n="nt"/></l>   <r>bénéfice<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>lilloga<s n="n"/><s n="nt"/></l>   <r>chuchotement<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>lilloga<s n="vblex"/></l>   <r>chuchoter<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>lilloga<s n="vblex"/></l>   <r>murmurer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>lilloga<s n="vblex"/></l>   <r>susurrer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>lilpala<s n="n"/><s n="nt"/></l>   <r>chuchotement<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>lilpala<s n="vblex"/></l>   <r>chuchoter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>lilpala<s n="vblex"/></l>   <r>murmurer<s n="vblex"/></r></p></e>
@@ -7312,7 +7452,10 @@
 <e w="10" r="RL"><p><l>macwi<s n="n"/><s n="nt"/></l>   <r>anesthésie<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>macwi<s n="vblex"/></l>   <r>anesthésier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>magneto<s n="n"/><s n="nt"/></l>   <r>aimant<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>malza<s n="vblex"/></l>   <r>tartiner<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>malza<s n="vblex"/></l>   <r>étaler<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>mansi<s n="n"/><s n="nt"/></l>   <r>divination<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>mansi<s n="vblex"/></l>   <r>prédire<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>marka<s n="n"/><s n="nt"/></l>   <r>note<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>maxamikugi<s n="vblex"/></l>   <r>approfondir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>maxbalagi<s n="vblex"/></l>   <r>affermir<s n="vblex"/></r></p></e>
@@ -7337,6 +7480,7 @@
 <e w="10" r="RL"><p><l>maxusgi<s n="vblex"/></l>   <r>additionner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>maxusgi<s n="vblex"/></l>   <r>ajouter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>maxusgi<s n="vblex"/></l>   <r>sommer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>maxvelosigi<s n="vblex"/></l>   <r>accélérer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>maydo<s n="n"/><s n="nt"/></l>   <r>vente<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>maydo<s n="vblex"/></l>   <r>vendre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>medis<s n="vblex"/></l>   <r>guérir<s n="vblex"/></r></p></e>
@@ -7355,8 +7499,13 @@
 <e w="10" r="RL"><p><l>moni<s n="n"/><s n="GD"/></l>   <r>inspection<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>moni<s n="vblex"/></l>   <r>contrôler<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>moni<s n="vblex"/></l>   <r>vérifier<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>monkrea<s n="vblex"/></l>   <r>composer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>monkrea<s n="vblex"/></l>   <r>constituer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>monkrea<s n="vblex"/></l>   <r>former<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>morgi<s n="n"/><s n="nt"/></l>   <r>homicide<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>morgi<s n="n"/><s n="nt"/></l>   <r>meurtre<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>motsu<s n="n"/><s n="nt"/></l>   <r>friction<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>motsu<s n="n"/><s n="nt"/></l>   <r>frottement<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>muka<s n="n"/><s n="nt"/></l>   <r>face<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>mwa<s n="n"/><s n="GD"/></l>   <r>bec<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>mwa<s n="vblex"/></l>   <r>baiser<s n="vblex"/></r></p></e>
@@ -7380,6 +7529,7 @@
 <e w="10" r="RL"><p><l>nigalu<s n="vblex"/></l>   <r>avaler<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>noya<s n="vblex"/></l>   <r>démentir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>noya<s n="vblex"/></l>   <r>nier<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>nubwa<s n="n"/><s n="GD"/></l>   <r>prophétie<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>numer<s n="n"/><s n="GD"/></l>   <r>nombre<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>numer<s n="n"/><s n="GD"/></l>   <r>numéro<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>onexa<s n="n"/><s n="GD"/></l>   <r>démonstration<s n="n"/><s n="f"/></r></p></e>
@@ -7398,17 +7548,22 @@
 <e w="10" r="RL"><p><l>pala<s n="vblex"/></l>   <r>bavarder<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>pam<s n="n"/><s n="GD"/></l>   <r>tir<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>pam<s n="vblex"/></l>   <r>tirer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>panden<s n="vblex"/></l>   <r>grimper<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>pangugi<s n="vblex"/></l>   <r>aplatir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>parkin<s n="n"/><s n="GD"/></l>   <r>stationnement<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>pasa<s n="vblex"/></l>   <r>passer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>pasivogi<s n="vblex"/></l>   <r>éteindre<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>paslide<s n="n"/><s n="nt"/></l>   <r>conduction<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>patu<s n="n"/><s n="GD"/></l>   <r>match<b/>nul<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>patu<s n="n"/><s n="GD"/></l>   <r>remise<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>patu<s n="n"/><s n="GD"/></l>   <r>égalité<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>paya<s n="vblex"/></l>   <r>payer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>peda<s n="n"/><s n="nt"/></l>   <r>patte<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>peda<s n="n"/><s n="nt"/></l>   <r>pied<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>peda<s n="vblex"/></l>   <r>fouler<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>perfora<s n="n"/><s n="GD"/></l>   <r>trou<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>perya<s n="n"/><s n="nt"/></l>   <r>surface<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>peti<s n="vblex"/></l>   <r>demander<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>pifu<s n="n"/><s n="nt"/></l>   <r>peau<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>plani<s n="n"/><s n="GD"/></l>   <r>plan<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>plani<s n="n"/><s n="GD"/></l>   <r>projet<s n="n"/><s n="m"/></r></p></e>
@@ -7418,21 +7573,26 @@
 <e w="10" r="RL"><p><l>plasi<s n="vblex"/></l>   <r>poser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>plax<s n="vblex"/></l>   <r>asperger<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>plax<s n="vblex"/></l>   <r>éclabousser<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>plugi<s n="vblex"/></l>   <r>multiplier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>porta<s n="vblex"/></l>   <r>emporter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>porta<s n="vblex"/></l>   <r>transporter<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>posawpel<s n="n"/><s n="GD"/></l>   <r>attraction<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>posawpel<s n="vblex"/></l>   <r>attirer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>possukses<s n="n"/><s n="GD"/></l>   <r>échec<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>possukses<s n="vblex"/></l>   <r>rater<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>possukses<s n="vblex"/></l>   <r>échouer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>posyesengi<s n="vblex"/></l>   <r>apprivoiser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>posyesengi<s n="vblex"/></l>   <r>domestiquer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>posyesengi<s n="vblex"/></l>   <r>dompter<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>proya<s n="n"/><s n="nt"/></l>   <r>faveur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>rahatugi<s n="vblex"/></l>   <r>cesser<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>rande<s n="n"/><s n="nt"/></l>   <r>râpe<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>rande<s n="vblex"/></l>   <r>râper<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>randevu<s n="n"/><s n="GD"/></l>   <r>rendez-vous<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>randevu<s n="n"/><s n="GD"/></l>   <r>réunion<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>randevu<s n="vblex"/></l>   <r>rencontrer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>rasamu<s n="n"/><s n="GD"/></l>   <r>dessin<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>rasamu<s n="vblex"/></l>   <r>dessiner<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>rasyon<s n="n"/><s n="GD"/></l>   <r>provision<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>recepe<s n="n"/><s n="nt"/></l>   <r>ordonnance<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>recepe<s n="n"/><s n="nt"/></l>   <r>recette<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>recepe<s n="vblex"/></l>   <r>indiquer<s n="vblex"/></r></p></e>
@@ -7446,18 +7606,23 @@
 <e w="10" r="RL"><p><l>rugibe<s n="vblex"/></l>   <r>rendre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>rugibe<s n="vblex"/></l>   <r>retourner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>rukone<s n="vblex"/></l>   <r>reconnaître<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>sabike<s n="n"/><s n="GD"/></l>   <r>course<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sahay<s n="n"/><s n="GD"/></l>   <r>aide<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sahay<s n="n"/><s n="GD"/></l>   <r>assistance<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sahay<s n="n"/><s n="GD"/></l>   <r>secours<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>sahay<s n="vblex"/></l>   <r>aider<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>sahay<s n="vblex"/></l>   <r>assister<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>sahay<s n="vblex"/></l>   <r>secourir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>sahigi<s n="vblex"/></l>   <r>corriger<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>sangu<s n="vblex"/></l>   <r>cacher<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>sangu<s n="vblex"/></l>   <r>dissimuler<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>sangu<s n="vblex"/></l>   <r>masquer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>sayni<s n="vblex"/></l>   <r>signer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>saypan<s n="n"/><s n="GD"/></l>   <r>procès<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>seleti<s n="n"/><s n="GD"/></l>   <r>choix<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>seleti<s n="n"/><s n="GD"/></l>   <r>sélection<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>seleti<s n="vblex"/></l>   <r>choisir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>seleti<s n="vblex"/></l>   <r>décider<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>seyeku<s n="vblex"/></l>   <r>jurer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>sobayam<s n="n"/><s n="nt"/></l>   <r>déjeuner<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>sobayam<s n="n"/><s n="nt"/></l>   <r>petit<b/>déjeuner<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>sui<s n="vblex"/></l>   <r>irriguer<s n="vblex"/></r></p></e>
@@ -7492,7 +7657,6 @@
 <e w="10" r="RL"><p><l>televisi<s n="n"/><s n="nt"/></l>   <r>télévision<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>televisi<s n="vblex"/></l>   <r>téléviser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>telifikir<s n="n"/><s n="nt"/></l>   <r>télépathie<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>telifon<s n="n"/><s n="nt"/></l>   <r>téléphone<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>telifon<s n="vblex"/></l>   <r>appeler<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>telifon<s n="vblex"/></l>   <r>téléphoner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>tema<s n="n"/><s n="nt"/></l>   <r>sujet<s n="n"/><s n="m"/></r></p></e>
@@ -7500,19 +7664,20 @@
 <e w="10" r="RL"><p><l>temwawa<s n="n"/><s n="nt"/></l>   <r>douleur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>temwawa<s n="n"/><s n="nt"/></l>   <r>peine<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>toka<s n="n"/><s n="nt"/></l>   <r>coup<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>tosta<s n="vblex"/></l>   <r>rôtir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>treyna<s n="vblex"/></l>   <r>entrainer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>treyna<s n="vblex"/></l>   <r>entraîner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>treyna<s n="vblex"/></l>   <r>exercer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>turxi<s n="vblex"/></l>   <r>saler<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>tyojan<s n="vblex"/></l>   <r>défier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>ultrajiwa<s n="n"/><s n="nt"/></l>   <r>survie<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>ultrajiwa<s n="vblex"/></l>   <r>survivre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>ungi<s n="vblex"/></l>   <r>unir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>utu<s n="vblex"/></l>   <r>repasser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>vada<s n="n"/><s n="nt"/></l>   <r>promesse<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>vada<s n="n"/><s n="nt"/></l>   <r>vœu<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>vada<s n="vblex"/></l>   <r>promettre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>velosigi<s n="n"/><s n="nt"/></l>   <r>accélération<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>velosigi<s n="vblex"/></l>   <r>accélérer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>vibaja<s n="vblex"/></l>   <r>diviser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>visita<s n="n"/><s n="nt"/></l>   <r>séjour<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>visita<s n="n"/><s n="nt"/></l>   <r>visite<s n="n"/><s n="f"/></r></p></e>
@@ -7529,12 +7694,14 @@
 <e w="10" r="RL"><p><l>wangu<s n="n"/><s n="ut"/></l>   <r>monarque<s n="n"/><s n="mf"/></r></p></e>
 <e w="10" r="RL"><p><l>wangu<s n="n"/><s n="ut"/></l>   <r>reine<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>wangu<s n="n"/><s n="ut"/></l>   <r>roi<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>wangu<s n="vblex"/></l>   <r>régner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>wanji<s n="n"/><s n="nt"/></l>   <r>oubli<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>wanji<s n="vblex"/></l>   <r>oublier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>warisa<s n="vblex"/></l>   <r>hériter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>watuje<s n="n"/><s n="nt"/></l>   <r>durée<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>wazenje<s n="n"/><s n="nt"/></l>   <r>poids<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>wazenje<s n="vblex"/></l>   <r>peser<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>wazenmeter<s n="vblex"/></l>   <r>peser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>woxa<s n="vblex"/></l>   <r>laver<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xabahu<s n="n"/><s n="ut"/></l>   <r>apparition<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xabahu<s n="n"/><s n="ut"/></l>   <r>esprit<s n="n"/><s n="m"/></r></p></e>
@@ -7549,6 +7716,8 @@
 <e w="10" r="RL"><p><l>xanka<s n="vblex"/></l>   <r>douter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xaya<s n="n"/><s n="nt"/></l>   <r>avenir<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>xaya<s n="n"/><s n="nt"/></l>   <r>futur<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>xekaste<s n="vblex"/></l>   <r>battre<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>xekaste<s n="vblex"/></l>   <r>vaincre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xengi<s n="vblex"/></l>   <r>accoucher<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xengi<s n="vblex"/></l>   <r>engendrer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xengi<s n="vblex"/></l>   <r>pondre<s n="vblex"/></r></p></e>
@@ -7558,7 +7727,6 @@
 <e w="10" r="RL"><p><l>xerafu<s n="vblex"/></l>   <r>honorer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xerca<s n="n"/><s n="nt"/></l>   <r>recherche<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xerca<s n="vblex"/></l>   <r>chercher<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>xerca<s n="vblex"/></l>   <r>rechercher<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xeto<s n="n"/><s n="nt"/></l>   <r>langue<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xeto<s n="vblex"/></l>   <r>goûter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xidu<s n="n"/><s n="nt"/></l>   <r>essai<s n="n"/><s n="m"/></r></p></e>
@@ -7594,7 +7762,6 @@
 <e w="10" r="RL"><p><l>xoroko<s n="vblex"/></l>   <r>apercevoir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xoroko<s n="vblex"/></l>   <r>entrevoir<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xorwala<s n="n"/><s n="nt"/></l>   <r>perte<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>xorwala<s n="vblex"/></l>   <r>perdre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xow<s n="n"/><s n="nt"/></l>   <r>festival<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>xow<s n="n"/><s n="nt"/></l>   <r>prestation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xow<s n="n"/><s n="nt"/></l>   <r>représentation<s n="n"/><s n="f"/></r></p></e>
@@ -7606,6 +7773,7 @@
 <e w="10" r="RL"><p><l>xuli<s n="vblex"/></l>   <r>réparer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xupan<s n="n"/><s n="nt"/></l>   <r>publication<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xupan<s n="vblex"/></l>   <r>publier<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>xupan<s n="vblex"/></l>   <r>éditer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xwexi<s n="vblex"/></l>   <r>étudier<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>yakingi<s n="vblex"/></l>   <r>assurer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>yamvole<s n="n"/><s n="nt"/></l>   <r>appétit<s n="n"/><s n="m"/></r></p></e>
@@ -7618,7 +7786,6 @@
 <e w="10" r="RL"><p><l>yongu<s n="vblex"/></l>   <r>utiliser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>yonidi<s n="n"/><s n="nt"/></l>   <r>course<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>yonidi<s n="n"/><s n="nt"/></l>   <r>tour<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>yunkigi<s n="n"/><s n="nt"/></l>   <r>encouragement<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>yuxi<s n="n"/><s n="nt"/></l>   <r>jeu<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>zabatu<s n="n"/><s n="nt"/></l>   <r>expropriation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>zabatu<s n="vblex"/></l>   <r>confisquer<s n="vblex"/></r></p></e>
@@ -7627,9 +7794,10 @@
 <e w="10" r="RL"><p><l>zekaru<s n="vblex"/></l>   <r>mentionner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>ziper<s n="n"/><s n="nt"/></l>   <r>braguette<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>ziper<s n="n"/><s n="nt"/></l>   <r>tirette<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>ogar<s n="n"/><s n="GD"/></l>   <r>domicile<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>ogar<s n="n"/><s n="GD"/></l>   <r>foyer<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>ogar<s n="n"/><s n="GD"/></l>   <r>habitation<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>zungufolo<s n="vblex"/></l>   <r>pister<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>ogar<s n="n"/><s n="nt"/></l>   <r>domicile<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>ogar<s n="n"/><s n="nt"/></l>   <r>foyer<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>ogar<s n="n"/><s n="nt"/></l>   <r>habitation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>ogar<s n="vblex"/></l>   <r>habiter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>sekso<s n="n"/><s n="GD"/></l>   <r>cul<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>sekso<s n="n"/><s n="GD"/></l>   <r>sexe<s n="n"/><s n="m"/></r></p></e>
@@ -7679,13 +7847,13 @@
 <e w="10" r="RL"><p><l>buzaku<s n="n"/><s n="nt"/></l>   <r>salive<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>buzaku<s n="vblex"/></l>   <r>saliver<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>dao<s n="n"/><s n="nt"/></l>   <r>chemin<s n="n"/><s n="m"/></r></p></e>
-<e w="10" r="RL"><p><l>dao<s n="n"/><s n="nt"/></l>   <r>sentier<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>dao<s n="n"/><s n="nt"/></l>   <r>voie<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>dao<s n="vblex"/></l>   <r>propager<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>dao<s n="vblex"/></l>   <r>transmettre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>daybarix<s n="n"/><s n="nt"/></l>   <r>averse<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>daybarix<s n="n"/><s n="nt"/></l>   <r>trombe<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>dayvi<s n="n"/><s n="nt"/></l>   <r>plongeon<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>doxo<s n="vblex"/></l>   <r>lire<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>ergo<s n="vblex"/></l>   <r>bosser<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>fantasi<s n="n"/><s n="nt"/></l>   <r>fantaisie<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>fantasi<s n="n"/><s n="nt"/></l>   <r>fantasme<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>fantasi<s n="n"/><s n="nt"/></l>   <r>imaginaire<s n="n"/><s n="m"/></r></p></e>
@@ -7747,8 +7915,9 @@
 <e w="10" r="RL"><p><l>yam<s n="n"/><s n="nt"/></l>   <r>nourriture<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>yam<s n="n"/><s n="nt"/></l>   <r>repas<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>yam<s n="vblex"/></l>   <r>bouffer<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>bonjiwa<s n="n"/><s n="nt"/></l>   <r>bien-être<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>rol<s n="n"/><s n="GD"/></l>   <r>rôle<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>feka<s n="n"/><s n="nt"/></l>   <r>crotte<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>feka<s n="n"/><s n="nt"/></l>   <r>excrément<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>feka<s n="n"/><s n="nt"/></l>   <r>merde<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>feka<s n="vblex"/></l>   <r>caguer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>feka<s n="vblex"/></l>   <r>chier<s n="vblex"/></r></p></e>
@@ -7769,9 +7938,12 @@
 <e w="10" r="RL"><p><l>daraki<s n="n"/><s n="nt"/></l>   <r>fente<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>daraki<s n="n"/><s n="nt"/></l>   <r>fissure<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>deylyu<s n="n"/><s n="nt"/></l>   <r>convection<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>dissolusi<s n="vblex"/></l>   <r>dissoudre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>eletri<s n="n"/><s n="nt"/></l>   <r>électricité<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>eletrixoku<s n="n"/><s n="nt"/></l>   <r>électrocution<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>energi<s n="n"/><s n="nt"/></l>   <r>courage<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>estuf<s n="n"/><s n="GD"/></l>   <r>ragoût<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>estuf<s n="vblex"/></l>   <r>mijoter<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>fini<s n="n"/><s n="nt"/></l>   <r>bout<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>fini<s n="n"/><s n="nt"/></l>   <r>conclusion<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>fini<s n="n"/><s n="nt"/></l>   <r>extrémité<s n="n"/><s n="f"/></r></p></e>
@@ -7805,6 +7977,9 @@
 <e w="10" r="RL"><p><l>sela<s n="n"/><s n="nt"/></l>   <r>déluge<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>solusi<s n="n"/><s n="GD"/></l>   <r>solution<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>sonxi<s n="vblex"/></l>   <r>égarer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>uflasi<s n="n"/><s n="nt"/></l>   <r>banqueroute<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>uflasi<s n="n"/><s n="nt"/></l>   <r>faillite<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>uflasi<s n="n"/><s n="nt"/></l>   <r>insolvabilité<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xanhun<s n="n"/><s n="nt"/></l>   <r>balafre<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xanhun<s n="n"/><s n="nt"/></l>   <r>cicatrice<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xoratex<s n="vblex"/></l>   <r>allumer<s n="vblex"/></r></p></e>
@@ -7830,6 +8005,7 @@
 <e w="10" r="RL"><p><l>gotas<s n="n"/><s n="nt"/></l>   <r>plongeon<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>gotas<s n="vblex"/></l>   <r>plonger<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>gotas<s n="vblex"/></l>   <r>submerger<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>harka<s n="n"/><s n="nt"/></l>   <r>mouvement<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>harka<s n="vblex"/></l>   <r>bouger<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>harka<s n="vblex"/></l>   <r>déplacer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>jwan<s n="n"/><s n="nt"/></l>   <r>virage<s n="n"/><s n="m"/></r></p></e>
@@ -7878,13 +8054,12 @@
 <e w="10" r="RL"><p><l>pilo<s n="n"/><s n="GD"/></l>   <r>fatigue<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>pilo<s n="n"/><s n="GD"/></l>   <r>épuisement<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>pilo<s n="vblex"/></l>   <r>fatiguer<s n="vblex"/></r></p></e>
+<e w="10" r="RL"><p><l>posamusa<s n="vblex"/></l>   <r>ennuyer<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>surprisa<s n="vblex"/></l>   <r>surprendre<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>surprisa<s n="vblex"/></l>   <r>étonner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>xagaf<s n="n"/><s n="GD"/></l>   <r>ardeur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xagaf<s n="n"/><s n="GD"/></l>   <r>ferveur<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>xyuci<s n="n"/><s n="nt"/></l>   <r>honte<s n="n"/><s n="f"/></r></p></e>
-<e w="10" r="RL"><p><l>xyuci<s n="vblex"/></l>   <r>embarrasser<s n="vblex"/></r></p></e>
-<e w="10" r="RL"><p><l>xyuci<s n="vblex"/></l>   <r>gêner<s n="vblex"/></r></p></e>
 <e w="10" r="RL"><p><l>yolyu<s n="n"/><s n="nt"/></l>   <r>angoisse<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>yolyu<s n="n"/><s n="nt"/></l>   <r>préoccupation<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>yolyu<s n="n"/><s n="nt"/></l>   <r>soin<s n="n"/><s n="m"/></r></p></e>
@@ -7899,6 +8074,9 @@
 <e w="10" r="RL"><p><l>wao<s n="ij"/></l>   <r>oh<s n="ij"/></r></p></e>
 <e w="10" r="RL"><p><l>bardi<s n="n"/><s n="nt"/></l>   <r>froid<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>bawlu<s n="n"/><s n="nt"/></l>   <r>violence<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>eskorbuto<s n="n"/><s n="nt"/></l>   <r>scorbut<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>fefuitis<s n="n"/><s n="nt"/></l>   <r>pneumonie<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>funjin<s n="n"/><s n="nt"/></l>   <r>rubéole<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>hatari<s n="n"/><s n="nt"/></l>   <r>danger<s n="n"/><s n="m"/></r></p></e>
 <e w="10" r="RL"><p><l>ixi<s n="n"/><s n="nt"/></l>   <r>conscience<s n="n"/><s n="f"/></r></p></e>
 <e w="10" r="RL"><p><l>juzam<s n="n"/><s n="nt"/></l>   <r>lèpre<s n="n"/><s n="f"/></r></p></e>
@@ -7948,6 +8126,7 @@
 <e w="10" r="RL"><p><l>uje<s n="adv"/></l>   <r>déjà<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>xosumo<s n="adv"/></l>   <r>peu<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>Abigail<s n="n"/><s n="ut"/></l>   <r>Abigaïl<s n="np"/></r></p></e>
+<e w="10" r="RL"><p><l>Antoni<s n="n"/><s n="ut"/></l>   <r>Anthony<s n="np"/></r></p></e>
 <e w="10" r="RL"><p><l>Argentinayen<s n="n"/><s n="ut"/></l>   <r>Argentin<s n="np"/></r></p></e>
 <e w="10" r="RL"><p><l>Argentinayen<s n="n"/><s n="ut"/></l>   <r>Argentine<s n="np"/></r></p></e>
 <e w="10" r="RL"><p><l>Arkimede<s n="n"/><s n="ut"/></l>   <r>Archimède<s n="np"/></r></p></e>
@@ -7989,6 +8168,7 @@
 <e w="10" r="RL"><p><l>Platon<s n="n"/><s n="ut"/></l>   <r>Platon<s n="np"/></r></p></e>
 <e w="10" r="RL"><p><l>San<b/>Vinsent<b/>ji<b/>Grenadin<s n="n"/><s n="nt"/></l>   <r>Saint-Vincent-et-les-Grenadines<s n="np"/></r></p></e>
 <e w="10" r="RL"><p><l>Singapura<s n="n"/><s n="nt"/></l>   <r>Singapour<s n="np"/></r></p></e>
+<e w="10" r="RL"><p><l>Sudesudan<s n="n"/><s n="nt"/></l>   <r>Soudan<b/>du<b/>Sud<s n="np"/></r></p></e>
 <e w="10" r="RL"><p><l>Switzeyen<s n="n"/><s n="ut"/></l>   <r>Suisse<s n="np"/></r></p></e>
 <e w="10" r="RL"><p><l>Turki<s n="n"/><s n="nt"/></l>   <r>Turquie<s n="np"/></r></p></e>
 <e w="10" r="RL"><p><l>Vyetnam<s n="n"/><s n="nt"/></l>   <r>Viêtnam<s n="np"/></r></p></e>
@@ -8052,9 +8232,12 @@
 <e w="10" r="RL"><p><l>Osmanli<s n="adj"/></l>   <r>ottoman<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>Ozbekili<s n="adj"/></l>   <r>ouzbek<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>Parsili<s n="adj"/></l>   <r>persan<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>Parsili<s n="adj"/></l>   <r>perse<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>Peruli<s n="adj"/></l>   <r>péruvien<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>Pilipinali<s n="adj"/></l>   <r>philippin<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>Polskali<s n="adj"/></l>   <r>polonais<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>Sawdili<s n="adj"/></l>   <r>saoudien<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>Sawdili<s n="adj"/></l>   <r>saoudite<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>Senegalli<s n="adj"/></l>   <r>sénégalais<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>Sindili<s n="adj"/></l>   <r>sindhi<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>Swerili<s n="adj"/></l>   <r>suédois<s n="adj"/></r></p></e>
@@ -8138,6 +8321,8 @@
 <e w="10" r="RL"><p><l>atomuli<s n="adj"/></l>   <r>nucléaire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>atreli<s n="adj"/></l>   <r>parental<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>awsenli<s n="adj"/></l>   <r>parti<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>awtonom<s n="adj"/></l>   <r>autonome<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>baharili<s n="adj"/></l>   <r>marin<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>baharili<s n="adj"/></l>   <r>maritime<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>baharili<s n="adj"/></l>   <r>océanique<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>bala<s n="adj"/></l>   <r>fort<s n="adj"/></r></p></e>
@@ -8161,9 +8346,7 @@
 <e w="10" r="RL"><p><l>bisu<s n="adj"/></l>   <r>obligatoire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>blue<s n="adj"/></l>   <r>bleu<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>bobo<s n="adj"/></l>   <r>bête<s n="adj"/></r></p></e>
-<e w="10" r="RL"><p><l>bobo<s n="adj"/></l>   <r>débile<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>bobo<s n="adj"/></l>   <r>idiot<s n="adj"/></r></p></e>
-<e w="10" r="RL"><p><l>bobo<s n="adj"/></l>   <r>niais<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>bobo<s n="adj"/></l>   <r>sot<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>bobo<s n="adj"/></l>   <r>stupide<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>bofunpul<s n="adj"/></l>   <r>orageux<s n="adj"/></r></p></e>
@@ -8192,6 +8375,8 @@
 <e w="10" r="RL"><p><l>cibokal<s n="adj"/></l>   <r>mince<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>cibopul<s n="adj"/></l>   <r>gras<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>cibopul<s n="adj"/></l>   <r>gros<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>cinonkal<s n="adj"/></l>   <r>bête<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>cinonkal<s n="adj"/></l>   <r>stupide<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>cisli<s n="adj"/></l>   <r>cisgenre<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>colo<s n="adj"/></l>   <r>laid<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>colo<s n="adj"/></l>   <r>moche<s n="adj"/></r></p></e>
@@ -8200,6 +8385,9 @@
 <e w="10" r="RL"><p><l>cote<s n="adj"/></l>   <r>bref<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>cuyo<s n="adj"/></l>   <r>principal<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>cuyo<s n="adv"/></l>   <r>surtout<s n="adv"/></r></p></e>
+<e w="10" r="RL"><p><l>cweydo<s n="adj"/></l>   <r>bourré<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>cweydo<s n="adj"/></l>   <r>ivre<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>cweydo<s n="adj"/></l>   <r>soûl<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>dabihuli<s n="adj"/></l>   <r>sacrificiel<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>dahabukolordo<s n="adj"/></l>   <r>doré<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>dahabuli<s n="adj"/></l>   <r>doré<s n="adj"/></r></p></e>
@@ -8209,6 +8397,7 @@
 <e w="10" r="RL"><p><l>daifu<s n="adv"/></l>   <r>faiblement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>dambipul<s n="adj"/></l>   <r>coupable<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>day<s n="adj"/></l>   <r>gros<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>daybardipul<s n="adj"/></l>   <r>polaire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>daybur<s n="adj"/></l>   <r>affreux<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>daybur<s n="adj"/></l>   <r>horrible<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>daybur<s n="adj"/></l>   <r>immonde<s n="adj"/></r></p></e>
@@ -8272,6 +8461,7 @@
 <e w="10" r="RL"><p><l>eletrili<s n="adv"/></l>   <r>électriquement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>estayli<s n="adj"/></l>   <r>vertical<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>estayli<s n="adv"/></l>   <r>verticalement<s n="adv"/></r></p></e>
+<e w="10" r="RL"><p><l>expesanenfil<s n="adj"/></l>   <r>frugal<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>fahex<s n="adj"/></l>   <r>obscène<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>fahex<s n="adj"/></l>   <r>vulgaire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>fahuri<s n="adj"/></l>   <r>fier<s n="adj"/></r></p></e>
@@ -8310,12 +8500,14 @@
 <e w="10" r="RL"><p><l>gimnastili<s n="adj"/></l>   <r>gymnastique<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>gimu<s n="adj"/></l>   <r>obligatoire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>globatotal<s n="adj"/></l>   <r>mondial<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>globatotal<s n="adj"/></l>   <r>planétaire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>gluible<s n="adj"/></l>   <r>buvable<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>gluible<s n="adj"/></l>   <r>potable<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>godo<s n="adj"/></l>   <r>excessif<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>graspul<s n="adj"/></l>   <r>herbeux<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>hajul<s n="adj"/></l>   <r>timide<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>hajul<s n="adv"/></l>   <r>timidement<s n="adv"/></r></p></e>
+<e w="10" r="RL"><p><l>hamile<s n="adj"/></l>   <r>plein<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>hanman<s n="adj"/></l>   <r>lent<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>hanman<s n="adv"/></l>   <r>lentement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>hasaxi<s n="adj"/></l>   <r>tendre<s n="adj"/></r></p></e>
@@ -8371,6 +8563,8 @@
 <e w="10" r="RL"><p><l>jaxali<s n="adv"/></l>   <r>puis<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>jidi<s n="adj"/></l>   <r>grave<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>jidi<s n="adj"/></l>   <r>sérieux<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>jismuli<s n="adj"/></l>   <r>physiologique<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>jismuli<s n="adj"/></l>   <r>physique<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>jiwane<s n="adj"/></l>   <r>vivant<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>jumundo<s n="adj"/></l>   <r>ensorcelé<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>juruhado<s n="adj"/></l>   <r>blessé<s n="adj"/></r></p></e>
@@ -8433,6 +8627,7 @@
 <e w="10" r="RL"><p><l>lubine<s n="adj"/></l>   <r>aimant<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>lubine<s n="adj"/></l>   <r>attentionné<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>lubine<s n="adv"/></l>   <r>amoureusement<s n="adv"/></r></p></e>
+<e w="10" r="RL"><p><l>lubine<s n="adv"/></l>   <r>tendrement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>luminkal<s n="adj"/></l>   <r>obscur<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>luminkal<s n="adj"/></l>   <r>sombre<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>luminlil<s n="adj"/></l>   <r>faible<s n="adj"/></r></p></e>
@@ -8483,6 +8678,8 @@
 <e w="10" r="RL"><p><l>mididay<s n="adj"/></l>   <r>moyen<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>mingu<s n="adj"/></l>   <r>explicite<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>minxi<s n="adj"/></l>   <r>civil<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>mogekal<s n="adj"/></l>   <r>bête<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>mogekal<s n="adj"/></l>   <r>stupide<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>molekulli<s n="adj"/></l>   <r>moléculaire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>morcuabil<s n="adj"/></l>   <r>mortel<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>morgine<s n="adj"/></l>   <r>fatal<s n="adj"/></r></p></e>
@@ -8497,11 +8694,14 @@
 <e w="10" r="RL"><p><l>naive<s n="adj"/></l>   <r>ingénu<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>naive<s n="adj"/></l>   <r>naïf<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>naive<s n="adj"/></l>   <r>simple<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>namakepul<s n="adj"/></l>   <r>saumâtre<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>namekal<s n="adj"/></l>   <r>anonyme<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>narcisosim<s n="adj"/></l>   <r>vaniteux<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>narem<s n="adj"/></l>   <r>doux<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>narem<s n="adj"/></l>   <r>mou<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>narem<s n="adj"/></l>   <r>tendre<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>narem<s n="adv"/></l>   <r>doucement<s n="adv"/></r></p></e>
+<e w="10" r="RL"><p><l>naremkogeli<s n="adj"/></l>   <r>vélaire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>nasibune<s n="adj"/></l>   <r>adéquat<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>nasibune<s n="adj"/></l>   <r>approprié<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>nasibune<s n="adj"/></l>   <r>convenable<s n="adj"/></r></p></e>
@@ -8535,7 +8735,6 @@
 <e w="10" r="RL"><p><l>opsyonli<s n="adj"/></l>   <r>facultatif<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>opsyonli<s n="adj"/></l>   <r>optionnel<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>orto<s n="adj"/></l>   <r>dressé<s n="adj"/></r></p></e>
-<e w="10" r="RL"><p><l>orto<s n="adj"/></l>   <r>droit<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>ortogonali<s n="adj"/></l>   <r>orthogonal<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>ortogonali<s n="adj"/></l>   <r>perpendiculaire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>ortogonali<s n="adv"/></l>   <r>perpendiculairement<s n="adv"/></r></p></e>
@@ -8552,12 +8751,12 @@
 <e w="10" r="RL"><p><l>pilopul<s n="adj"/></l>   <r>fatigué<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>pimpan<s n="adj"/></l>   <r>commun<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>pimpan<s n="adj"/></l>   <r>fréquent<s n="adj"/></r></p></e>
-<e w="10" r="RL"><p><l>pimpan<s n="adv"/></l>   <r>comme<b/>d'habitude<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>pimpan<s n="adv"/></l>   <r>fréquemment<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>pingun<s n="adj"/></l>   <r>moyen<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>pinku<s n="adj"/></l>   <r>rose<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>posadil<s n="adj"/></l>   <r>déloyal<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>posadil<s n="adj"/></l>   <r>injuste<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>posasan<s n="adj"/></l>   <r>difficile<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>preciso<s n="adj"/></l>   <r>précis<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>pul<s n="adj"/></l>   <r>plein<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>purpuro<s n="adj"/></l>   <r>pourpre<s n="adj"/></r></p></e>
@@ -8577,10 +8776,12 @@
 <e w="10" r="RL"><p><l>sahi<s n="adj"/></l>   <r>précis<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>sahi<s n="adv"/></l>   <r>correctement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>sahigili<s n="adj"/></l>   <r>correcteur<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>sahte<s n="adj"/></l>   <r>dur<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>sati<s n="adj"/></l>   <r>vrai<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>sati<s n="adv"/></l>   <r>certainement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>sati<s n="adv"/></l>   <r>en<b/>effet<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>sati<s n="adv"/></l>   <r>vraiment<s n="adv"/></r></p></e>
+<e w="10" r="RL"><p><l>sefide<s n="adj"/></l>   <r>blanc<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>sekrasine<s n="adj"/></l>   <r>autonome<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>sikoli<s n="adj"/></l>   <r>mental<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>sili<s n="adj"/></l>   <r>affirmatif<s n="adj"/></r></p></e>
@@ -8589,6 +8790,10 @@
 <e w="10" r="RL"><p><l>sim<s n="adj"/></l>   <r>semblable<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>sim<s n="adj"/></l>   <r>similaire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>sirili<s n="adj"/></l>   <r>secret<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>sofikal<s n="adj"/></l>   <r>bête<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>sofikal<s n="adj"/></l>   <r>idiot<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>sofikal<s n="adj"/></l>   <r>sot<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>sofikal<s n="adj"/></l>   <r>stupide<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>sofipul<s n="adj"/></l>   <r>sage<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>sofipul<s n="adv"/></l>   <r>sagement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>sofipul<s n="adv"/></l>   <r>savamment<s n="adv"/></r></p></e>
@@ -8600,6 +8805,7 @@
 <e w="10" r="RL"><p><l>syahe<s n="adj"/></l>   <r>noir<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>syensili<s n="adj"/></l>   <r>scientifique<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>syensili<s n="adv"/></l>   <r>scientifiquement<s n="adv"/></r></p></e>
+<e w="10" r="RL"><p><l>syensipul<s n="adv"/></l>   <r>scientifiquement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>tarafkal<s n="adj"/></l>   <r>impartial<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>tejam<s n="adj"/></l>   <r>acéré<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>tejam<s n="adj"/></l>   <r>aigu<s n="adj"/></r></p></e>
@@ -8612,9 +8818,13 @@
 <e w="10" r="RL"><p><l>teli<s n="adj"/></l>   <r>reculé<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>teli<s n="adj"/></l>   <r>éloigné<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>termoday<s n="adj"/></l>   <r>chaud<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>termolil<s n="adj"/></l>   <r>tiède<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>termopul<s n="adj"/></l>   <r>chaud<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>tigabasali<s n="adj"/></l>   <r>trilingue<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>tigaple<s n="adj"/></l>   <r>triple<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>tigayum<s n="adj"/></l>   <r>troisième<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>totalglobali<s n="adj"/></l>   <r>mondial<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>totalglobali<s n="adj"/></l>   <r>planétaire<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>trankwilo<s n="adj"/></l>   <r>calme<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>trankwilo<s n="adv"/></l>   <r>paisiblement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>ultranaturali<s n="adj"/></l>   <r>surnaturel<s n="adj"/></r></p></e>
@@ -8659,12 +8869,14 @@
 <e w="10" r="RL"><p><l>xetoyukwe<s n="adj"/></l>   <r>délicieux<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>xetoyukwe<s n="adj"/></l>   <r>gouteux<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>xetoyukwe<s n="adj"/></l>   <r>savoureux<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>ximbipul<s n="adv"/></l>   <r>mystérieusement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>xohrapul<s n="adj"/></l>   <r>connu<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>xohrapul<s n="adj"/></l>   <r>célèbre<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>xohrapul<s n="adj"/></l>   <r>fameux<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>xorjuiible<s n="adj"/></l>   <r>détectable<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>xorjuiible<s n="adj"/></l>   <r>remarquable<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>xorjuiible<s n="adj"/></l>   <r>repérable<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>xugwanpul<s n="adv"/></l>   <r>habituellement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>xukrafil<s n="adj"/></l>   <r>reconnaissant<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>yakin<s n="adj"/></l>   <r>certain<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>yakin<s n="adj"/></l>   <r>sûr<s n="adj"/></r></p></e>
@@ -8674,6 +8886,7 @@
 <e w="10" r="RL"><p><l>yakin<s n="adv"/></l>   <r>sûrement<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>yamible<s n="adj"/></l>   <r>comestible<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>yamkal<s n="adj"/></l>   <r>affamé<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>yampeldo<s n="adj"/></l>   <r>affamé<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>yesen<s n="adj"/></l>   <r>sauvage<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>yukwe<s n="adj"/></l>   <r>agréable<s n="adj"/></r></p></e>
 <e w="10" r="RL"><p><l>yukwe<s n="adj"/></l>   <r>gentil<s n="adj"/></r></p></e>
@@ -8696,6 +8909,7 @@
 <e w="10" r="RL"><p><l>denloka<s n="adv"/></l>   <r>là-bas<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>denseba<s n="adv"/></l>   <r>donc<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>denseba<s n="adv"/></l>   <r>en<b/>conséquence<s n="adv"/></r></p></e>
+<e w="10" r="RL"><p><l>denseba<s n="adv"/></l>   <r>par<b/>conséquent<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>denwatu<s n="adv"/></l>   <r>alors<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>hinloka<s n="adv"/></l>   <r>ici<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>hinmaner<s n="adv"/></l>   <r>ainsi<s n="adv"/></r></p></e>
@@ -8703,6 +8917,52 @@
 <e w="10" r="RL"><p><l>hinwatu<s n="adv"/></l>   <r>maintenant<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>nilloka<s n="adv"/></l>   <r>nulle<b/>part<s n="adv"/></r></p></e>
 <e w="10" r="RL"><p><l>alopul<s n="adj"/></l>   <r>différent<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>denpul<s n="adv"/></l>   <r>ainsi<s n="adv"/></r></p></e>
+<e w="10" r="RL"><p><l>jubinkeke<s n="n"/><s n="GD"/></l>   <r>cheesecake<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>segilkroa<s n="n"/><s n="GD"/></l>   <r>crapaud<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>lyudonje<s n="n"/><s n="GD"/></l>   <r>courant<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>suprahero<s n="n"/><s n="GD"/></l>   <r>super-héros<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>tenmunmansi<s n="n"/><s n="GD"/></l>   <r>astrologie<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>patatopure<s n="n"/><s n="GD"/></l>   <r>purée<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>swerixalgam<s n="n"/><s n="GD"/></l>   <r>rutabaga<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>bebewagon<s n="n"/><s n="GD"/></l>   <r>landau<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>gumboroti<s n="n"/><s n="GD"/></l>   <r>baguette<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>xahermon<s n="n"/><s n="GD"/></l>   <r>arrondissement<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>xahermon<s n="n"/><s n="GD"/></l>   <r>quartier<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>moyteoismo<s n="n"/><s n="GD"/></l>   <r>panthéisme<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>femismo<s n="n"/><s n="GD"/></l>   <r>féminisme<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>huruismo<s n="n"/><s n="GD"/></l>   <r>libéralisme<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>altokal<s n="adj"/></l>   <r>grave<s n="adj"/></r></p></e>
+<e w="10" r="RL"><p><l>altoje<s n="n"/><s n="GD"/></l>   <r>hauteur<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>rehenidukan<s n="n"/><s n="GD"/></l>   <r>mont-de-piété<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>katrupetra<s n="n"/><s n="GD"/></l>   <r>stalactite<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>katrupetra<s n="n"/><s n="GD"/></l>   <r>stalagmite<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>katruayse<s n="n"/><s n="GD"/></l>   <r>glaçon<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>masecentro<s n="n"/><s n="GD"/></l>   <r>barycentre<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>kapitaltim<s n="n"/><s n="GD"/></l>   <r>bourgeoisie<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>esponsor<s n="n"/><s n="GD"/></l>   <r>commanditaire<s n="n"/><s n="mf"/></r></p></e>
+<e w="10" r="RL"><p><l>esponsor<s n="n"/><s n="GD"/></l>   <r>mécène<s n="n"/><s n="mf"/></r></p></e>
+<e w="10" r="RL"><p><l>esponsor<s n="n"/><s n="GD"/></l>   <r>sponsor<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>poplar<s n="n"/><s n="GD"/></l>   <r>peuplier<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>mangusten<s n="n"/><s n="GD"/></l>   <r>mangoustan<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>mangusten<s n="n"/><s n="GD"/></l>   <r>mangouste<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>arkea<s n="n"/><s n="GD"/></l>   <r>archée<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>totem<s n="n"/><s n="GD"/></l>   <r>totem<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>kumri<s n="n"/><s n="GD"/></l>   <r>tourterelle<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>majus<s n="n"/><s n="GD"/></l>   <r>mage<s n="n"/><s n="mf"/></r></p></e>
+<e w="10" r="RL"><p><l>absintijiu<s n="n"/><s n="GD"/></l>   <r>absinthe<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>siltu<s n="n"/><s n="GD"/></l>   <r>limon<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>siltu<s n="n"/><s n="GD"/></l>   <r>vase<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>druyda<s n="n"/><s n="GD"/></l>   <r>druide<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>bardo<s n="n"/><s n="GD"/></l>   <r>barde<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>paladin<s n="n"/><s n="GD"/></l>   <r>paladin<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>gobelin<s n="n"/><s n="GD"/></l>   <r>lutin<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>basilisko<s n="n"/><s n="GD"/></l>   <r>basilic<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>boylevaso<s n="n"/><s n="GD"/></l>   <r>chaudron<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>yunhevaso<s n="n"/><s n="GD"/></l>   <r>creuset<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>masoesfer<s n="n"/><s n="GD"/></l>   <r>boulette<s n="n"/><s n="f"/></r></p></e>
+<e w="10" r="RL"><p><l>lyudonxey<s n="n"/><s n="GD"/></l>   <r>fluide<s n="n"/><s n="m"/></r></p></e>
+<e w="10" r="RL"><p><l>milkokafe<s n="n"/><s n="GD"/></l>   <r>latte<s n="n"/><s n="m"/></r></p></e>
   </section>
 </dictionary>
 
