@@ -1,8 +1,8 @@
 """Lowercase the first lemma of each sentence (unless it is a proper noun), so that a
 sentence-initial capital does not travel with a word the transfer moves (clitics,
-deleted articles, inversion, optative que, wh-in-situ). Copied from apertium-qgb-spa. The post-format step capitalises sentence starts
-again; a line that starts in lowercase (a fragment such as "gato limpio") is marked
-[NOCAP] at its very start (the only blank position rtx never reorders).
+deleted articles, inversion, optative que, wh-in-situ). Copied from apertium-qgb-spa. qgb-case.py capitalise (the last step) capitalises sentence starts
+again; qgb-case.py nocap marks a sentence that starts in lower case in the
+source text ([NOCAP]), from the surface form (lemmas are in dictionary case).
 Reads and writes the Apertium stream after apertium-pretransfer."""
 import re
 import sys
@@ -12,21 +12,34 @@ LU = re.compile(r"(\^)((?:\\.|[^$\\])*)(\$)")
 
 def process(text):
     out, pos, start, line_start = [], 0, True, True
-    for m in LU.finditer(text):
+    units = list(LU.finditer(text))
+    # an ellipsis comes as single dots (^.<sent>$^.<sent>$^.<sent>$): three or more adjacent
+    # dots do not end a sentence (as qgb-case.py)
+    dots, run = set(), []
+    for k, u in enumerate(units):
+        if u[2].startswith(".<sent>") and (not run or units[run[-1]].end() == u.start()):
+            run.append(k)
+            continue
+        if len(run) >= 3:
+            dots.update(run)
+        run = [k] if u[2].startswith(".<sent>") else []
+    if len(run) >= 3:
+        dots.update(run)
+    for k, m in enumerate(units):
         blank = text[pos:m.start()]
-        if "\n" in blank.replace("\\n", ""):
+        if "\n" in blank.replace("\\n", "") or any(c in blank for c in "|¦•"):   # a line or a | item
             start = line_start = True
         out.append(blank)
         body = m[2]
         if start and not body.startswith(("<", "*")) and "<sent>" not in body \
                 and "<cm>" not in body:
-            if body[:1].islower() and line_start:
-                out.append("[NOCAP]")
-            elif "<np>" not in body:
+            if "<np>" not in body:
                 body = body[:1].lower() + body[1:]
             start = line_start = False
         if "<sent>" in body:
-            start = True
+            # ! ? or one full stop end a sentence, an ellipsis does not (as qgb-case.py capitalise)
+            lem = body.split("<", 1)[0]
+            start = start or "!" in lem or "?" in lem or (lem == "." and k not in dots)
         out.append("^" + body + "$")
         pos = m.end()
     out.append(text[pos:])

@@ -9,6 +9,11 @@
       <program name="lt-proc -w">
         <file name="qgb-fra.automorf.bin"/>
       </program>
+      <!-- sentence case: [NOCAP] before a sentence that starts in lower case (surface form) -->
+      <program name="python3 -I" debug-suff="nocap">
+        <file name="qgb-case.py"/>
+        <arg name="nocap"/>
+      </program>
 
 
       <program name="cg-proc -w">
@@ -22,6 +27,13 @@
       </program>
       <program name="apertium-pretransfer"/>
       <program name="lt-proc -b">
+        <file name="qgb-fra.autobil.bin"/>
+      </program>
+      <!-- sentence case (qgb-case.py): a capital the bidix only copied is undone on each
+           sentence's first word, a lower-case start gets [NOCAP]; capitalise is the last step -->
+      <program name="python3 -I" debug-suff="casemark">
+        <file name="qgb-case.py"/>
+        <arg name="mark"/>
         <file name="qgb-fra.autobil.bin"/>
       </program>
       <program name="lrx-proc -m">
@@ -55,6 +67,11 @@
       <program name="lt-proc -p">
         <file name="qgb-fra.autopgen.bin"/>
       </program>
+      <!-- sentence case: every sentence starts with a capital, unless [NOCAP] (qgb-case.py) -->
+      <program name="python3 -I" debug-suff="capitalise">
+        <file name="qgb-case.py"/>
+        <arg name="capitalise"/>
+      </program>
     </pipeline>
   </mode>
 
@@ -65,6 +82,11 @@
 
       <program name="lt-proc -w">
         <file name="fra-qgb.automorf.bin"/>
+      </program>
+      <!-- sentence case: [NOCAP] before a sentence that starts in lower case (surface form) -->
+      <program name="python3 -I" debug-suff="nocap">
+        <file name="qgb-case.py"/>
+        <arg name="nocap"/>
       </program>
 
 
@@ -171,6 +193,11 @@
       <program name="python3 -I" debug-suff="postformat">
         <file name="fra-qgb-postformat.py"/>
       </program>
+      <!-- sentence case: every sentence starts with a capital, unless [NOCAP] (qgb-case.py) -->
+      <program name="python3 -I" debug-suff="capitalise">
+        <file name="qgb-case.py"/>
+        <arg name="capitalise"/>
+      </program>
     </pipeline>
   </mode>
 
@@ -180,6 +207,11 @@
 
       <program name="lt-proc -w">
         <file name="fra-qgb.automorf.bin"/>
+      </program>
+      <!-- sentence case: [NOCAP] before a sentence that starts in lower case (surface form) -->
+      <program name="python3 -I" debug-suff="nocap">
+        <file name="qgb-case.py"/>
+        <arg name="nocap"/>
       </program>
 
 
@@ -285,6 +317,11 @@
       </program>
       <program name="python3 -I" debug-suff="postformat">
         <file name="fra-qgb-postformat.py"/>
+      </program>
+      <!-- sentence case: every sentence starts with a capital, unless [NOCAP] (qgb-case.py) -->
+      <program name="python3 -I" debug-suff="capitalise">
+        <file name="qgb-case.py"/>
+        <arg name="capitalise"/>
       </program>
     </pipeline>
   </mode>
