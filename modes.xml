@@ -32,8 +32,18 @@
       </program>
 
 
+      <!-- parse boundaries (qgb-break.py): rtx-proc keeps every parse of a stretch until a token
+           no rule takes, so paragraphs and | separators get one, removed right after -->
+      <program name="python3 -I" debug-suff="break">
+        <file name="qgb-break.py"/>
+        <arg name="mark"/>
+      </program>
       <program name="rtx-proc -a">
         <file name="qgb-fra.rtx.bin"/>
+      </program>
+      <program name="python3 -I" debug-suff="unbreak">
+        <file name="qgb-break.py"/>
+        <arg name="unmark"/>
       </program>
       <program name="lsx-proc" debug-suff="revautoseq">
         <file name="qgb-fra.revautoseq.bin"/>
@@ -117,8 +127,18 @@
       </program>
 
 
+      <!-- parse boundaries (qgb-break.py): rtx-proc keeps every parse of a stretch until a token
+           no rule takes, so paragraphs and | separators get one, removed right after -->
+      <program name="python3 -I" debug-suff="break">
+        <file name="qgb-break.py"/>
+        <arg name="mark"/>
+      </program>
       <program name="rtx-proc -a">
         <file name="fra-qgb.rtx.bin"/>
+      </program>
+      <program name="python3 -I" debug-suff="unbreak">
+        <file name="qgb-break.py"/>
+        <arg name="unmark"/>
       </program>
       <program name="lsx-proc" debug-suff="revautoseq">
         <file name="fra-qgb.revautoseq.bin"/>
@@ -222,8 +242,18 @@
       </program>
 
 
+      <!-- parse boundaries (qgb-break.py): rtx-proc keeps every parse of a stretch until a token
+           no rule takes, so paragraphs and | separators get one, removed right after -->
+      <program name="python3 -I" debug-suff="break">
+        <file name="qgb-break.py"/>
+        <arg name="mark"/>
+      </program>
       <program name="rtx-proc -a">
         <file name="fra-qgb.perf.rtx.bin"/>
+      </program>
+      <program name="python3 -I" debug-suff="unbreak">
+        <file name="qgb-break.py"/>
+        <arg name="unmark"/>
       </program>
       <program name="lsx-proc" debug-suff="revautoseq">
         <file name="fra-qgb.revautoseq.bin"/>

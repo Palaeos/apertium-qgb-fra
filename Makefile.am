@@ -45,7 +45,7 @@ UNTRIMMED_TARGETS_DIR2 = \
 	$(PREFIX2).automorf-untrimmed.bin
 
 TARGETS_COMMON = $(TARGETS_DIR1) $(TRIMMED_TARGETS_DIR1) \
-				 $(TARGETS_DIR2) $(TRIMMED_TARGETS_DIR2) qgb-story.py qgb-pregen.py qgb-neural.py qgb-kam.py
+				 $(TARGETS_DIR2) $(TRIMMED_TARGETS_DIR2) qgb-story.py qgb-break.py qgb-pregen.py qgb-neural.py qgb-kam.py
 
 SOURCES = \
 	$(BASENAME).$(PREFIX1).arx			\
@@ -244,6 +244,10 @@ test: all
 
 # Story mode (AP_SETVAR=story): narrative past without le, shared by every X->qgb pair.
 qgb-story.py: $(AP_SRC1)/qgb-story.py
+	cp $< $@
+
+# Parse boundaries around rtx-proc (qgb-break.py mark|unmark), shared by every pair.
+qgb-break.py: $(AP_SRC1)/qgb-break.py
 	cp $< $@
 
 # Before generation (qgb-pregen.py: -mo only before adjectives/adverbs, names as written), shared by every X->qgb pair.
