@@ -1,7 +1,7 @@
-# Pair-level Constraint Grammar for fra→glb, appended to apertium-fra's apertium-fra.fra.rlx
-# (Makefile.am concatenates the two and compiles the result as fra-glb.rlx.bin; the same
-# arrangement as apertium-glb-spa). Only rules for errors seen on the gold sets
-# (test/fra-glb-gold.tsv, test/fra-glb-pnc.tsv); each is local and conservative.
+# Pair-level Constraint Grammar for fra→qgb, appended to apertium-fra's apertium-fra.fra.rlx
+# (Makefile.am concatenates the two and compiles the result as fra-qgb.rlx.bin; the same
+# arrangement as apertium-qgb-spa). Only rules for errors seen on the gold sets
+# (test/fra-qgb-gold.tsv, test/fra-qgb-pnc.tsv); each is local and conservative.
 
 
 LIST GlbEtreVerbs = "aller" "venir" "arriver" "partir" "rester" "naître" "mourir" "entrer" "sortir"
@@ -12,23 +12,23 @@ SECTION
 
 # "Elle est partie": after être, the participle of a verb conjugated with être is the
 # passé composé (the rtx turns it into le/nun le), not the adjective parti or noun partie.
-SELECT:glb_etre_pp (vblex pp) IF (0 GlbEtreVerbs) (-1 ("être" vbser) OR ("être" vblex));
-SELECT:glb_etre_pp_neg (vblex pp) IF (0 GlbEtreVerbs) (-1 ("pas" adv) OR ("jamais" adv) OR ("déjà" adv)) (-2 ("être" vbser) OR ("être" vblex));
+SELECT:qgb_etre_pp (vblex pp) IF (0 GlbEtreVerbs) (-1 ("être" vbser) OR ("être" vblex));
+SELECT:qgb_etre_pp_neg (vblex pp) IF (0 GlbEtreVerbs) (-1 ("pas" adv) OR ("jamais" adv) OR ("déjà" adv)) (-2 ("être" vbser) OR ("être" vblex));
 
 # "J'ai dû m'endormir", "il doit partir": devoir before an infinitive (directly, or after an
 # object clitic) is the modal (musi), not the full verb "owe" (jaymu).
-SELECT:glb_devoir_modal (vbmod) IF (0 ("devoir")) (1 (vblex inf) OR (vbser inf) OR (vbhaver inf) OR (vbmod inf));
-SELECT:glb_devoir_modal_cl (vbmod) IF (0 ("devoir")) (1 (prn pro) OR (prn ref)) (2 (vblex inf) OR (vbser inf) OR (vbhaver inf));
+SELECT:qgb_devoir_modal (vbmod) IF (0 ("devoir")) (1 (vblex inf) OR (vbser inf) OR (vbhaver inf) OR (vbmod inf));
+SELECT:qgb_devoir_modal_cl (vbmod) IF (0 ("devoir")) (1 (prn pro) OR (prn ref)) (2 (vblex inf) OR (vbser inf) OR (vbhaver inf));
 
 # "Tout le village", "tous mes amis", "toute cette nuit": tout before a determiner is the
 # predeterminer (→ moy), not the noun "le tout" (totalya) or the pronoun.
-SELECT:glb_tout_predet (predet) IF (0 ("tout")) (1 (det def) OR (det pos) OR (det dem));
+SELECT:qgb_tout_predet (predet) IF (0 ("tout")) (1 (det def) OR (det pos) OR (det dem));
 
 # "si jeune", "si désolée", "si vite": si directly before an adjective or adverb is the degree
 # adverb (daydenmo), not the conjunction "if" (eger). An adjective that is also a noun (jeune)
 # still counts: "si" + noun is not French.
-SELECT:glb_si_degree (preadv) IF (0 ("si")) (1 (adj) OR (adv));
+SELECT:qgb_si_degree (preadv) IF (0 ("si")) (1 (adj) OR (adv));
 
 # "Le chat est sous le lit": sous before a determiner or noun is the preposition, not the
 # plural of the noun sou (Tex's French Grammar, common prepositions).
-SELECT:glb_sous_pr (pr) IF (0 ("sous")) (1 Det OR N OR (np) OR (prn)) ;
+SELECT:qgb_sous_pr (pr) IF (0 ("sous")) (1 Det OR N OR (np) OR (prn)) ;

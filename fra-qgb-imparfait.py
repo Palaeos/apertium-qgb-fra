@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""French imparfait sense classifier for the fra→glb pipeline.
+"""French imparfait sense classifier for the fra→qgb pipeline.
 
 Runs after apertium-tagger. For every verb in the imparfait (<pii>) it predicts whether the
 form is habitual ("used to" → Globasa le du-V), progressive ("was V-ing" → le nun V) or a
@@ -9,7 +9,7 @@ tags into the Globasa forms; untagged verbs keep plain le. [xwexi 08:56, 08:114]
 The model is a logistic regression trained by dev/imparfait/train.py on Tatoeba fra–eng pairs,
 weakly labelled from the English translation. Only the standard library is used here.
 
-Usage: fra-glb-imparfait.py MODEL.json [-z]   (Apertium stream on stdin/stdout)
+Usage: fra-qgb-imparfait.py MODEL.json [-z]   (Apertium stream on stdin/stdout)
 """
 import json
 import math

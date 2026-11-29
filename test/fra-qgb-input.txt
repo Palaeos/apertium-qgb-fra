@@ -1,4 +1,4 @@
-# French inputs for apertium-regtest; expected Globasa is in fra-glb-gold.tsv (run test/check-gold.sh)
+# French inputs for apertium-regtest; expected Globasa is in fra-qgb-gold.tsv (run test/check-gold.sh)
 Le chat mange le poisson.
 Les chats mangent.
 Le petit chat dort.

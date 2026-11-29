@@ -1,4 +1,4 @@
-"""Neural annotation of the French stream for fra->glb (stage given as argument).
+"""Neural annotation of the French stream for fra->qgb (stage given as argument).
 
   gender  after cg-proc -w. A noun the CG left with both masculine and feminine analyses
           (la/le tour, une/un livre, le/la poste, mémoire, voile ...) keeps only the gender
@@ -16,13 +16,13 @@
           A possessive coreferent with the subject of its own clause becomes reflexive
           (son<det><pos><ref> -> sesu): "Le garçon a perdu son chien" -> ... sesu bwaw.
 
-The models run in fra-nlp-service.py (see there). When it is not reachable, or FRA_GLB_NEURAL=0,
+The models run in fra-nlp-service.py (see there). When it is not reachable, or FRA_QGB_NEURAL=0,
 the stream passes through unchanged; the first case writes a fallback note to stderr.
-FRA_GLB_NEURAL_TRACE=<file> appends one TSV line per decision (stage, word, action, why).
+FRA_QGB_NEURAL_TRACE=<file> appends one TSV line per decision (stage, word, action, why).
 With a trace, definite NPs (le/la/les) whose referent was mentioned before but not in the
 previous sentence get a "hin? (post-edit)" line (reactivation); the output is unchanged.
 Subject il/elle/ils/elles outside every chain (or in a chain without a noun) become te;
-expletive il and object clitics never do. FRA_GLB_COREF_NOCHAIN=anaphora leaves them to
+expletive il and object clitics never do. FRA_QGB_COREF_NOCHAIN=anaphora leaves them to
 apertium-anaphora instead.
 
 Reads the whole input: coreference needs the context of the preceding lines."""
@@ -36,10 +36,10 @@ import urllib.request
 STAGE = sys.argv[1] if len(sys.argv) > 1 else ""
 HERE = os.path.dirname(os.path.abspath(__file__))
 URL = os.environ.get("FRA_NLP_URL", "http://127.0.0.1:8598") + "/analyze"
-TRACE = os.environ.get("FRA_GLB_NEURAL_TRACE")
+TRACE = os.environ.get("FRA_QGB_NEURAL_TRACE")
 # a subject pronoun outside every chain: "te" (default; P&C pronoun words 28 vs 27 of 53) or
 # "anaphora" (leave it to apertium-anaphora)
-NO_CHAIN = os.environ.get("FRA_GLB_COREF_NOCHAIN", "te")
+NO_CHAIN = os.environ.get("FRA_QGB_COREF_NOCHAIN", "te")
 
 TOKEN = re.compile(r"\^((?:[^$\\]|\\.)*)\$")
 SUPERBLANK = re.compile(r"\[(?:[^\]\\]|\\.)*\]")
@@ -49,21 +49,21 @@ TAG = re.compile(r"<([^>]+)>")
 PRONOUNS = {"il", "le", "lui", "leur", "eux"}      # the rtx's p3_anaphors
 POSSESSIVES = {"son", "leur"}
 SPACY_GENDER = {"Masc": "m", "Fem": "f"}
-GLB_CLASS = {"nt": "nt", "ut": "ut", "m": "ut", "f": "ut"}   # GD: no recorded pronoun
+QGB_CLASS = {"nt": "nt", "ut": "ut", "m": "ut", "f": "ut"}   # GD: no recorded pronoun
 TE_TO = {"te": "ut", "to": "nt"}
 
 
 def load_anaphor():
-    """Globasa word -> {'ut','nt'} from glb-anaphor.tsv (anaphor_to_apertium.py)."""
+    """Globasa word -> {'ut','nt'} from qgb-anaphor.tsv (anaphor_to_apertium.py)."""
     out = {}
     try:
-        with open(os.path.join(HERE, "glb-anaphor.tsv"), encoding="utf-8") as f:
+        with open(os.path.join(HERE, "qgb-anaphor.tsv"), encoding="utf-8") as f:
             for line in f:
                 if not line.startswith("#"):
                     word, cls = line.rstrip("\n").split("\t")
                     out[word] = {TE_TO[c] for c in cls.split(",")}
     except FileNotFoundError:
-        print("fra-glb-neural: (fallback: no glb-anaphor.tsv; bidix gender tags only)", file=sys.stderr)
+        print("fra-qgb-neural: (fallback: no qgb-anaphor.tsv; bidix gender tags only)", file=sys.stderr)
     return out
 
 
@@ -114,7 +114,7 @@ def to_text(blanks, lus):
 def destxt_dot(blanks, lus):
     """Index of apertium-destxt's extra final "." glued to the final punctuation ("va..": one
     token for the parser, which spoils the last sentence's parse), or None. The text for the
-    service leaves it out (empty span); the stream keeps it. Same rule as glb-neural-fra.py."""
+    service leaves it out (empty span); the stream keeps it. Same rule as qgb-neural-fra.py."""
     n = len(lus)
     if n < 2 or blanks[n - 1] != "" or SLASH.split(lus[-1], 1)[0] != ".":
         return None
@@ -155,7 +155,7 @@ def bidix(readings):
     readings = sorted(set(readings))
     if not readings:
         return {}
-    out = subprocess.run(["lt-proc", "-b", os.path.join(HERE, "fra-glb.autobil.bin")],
+    out = subprocess.run(["lt-proc", "-b", os.path.join(HERE, "fra-qgb.autobil.bin")],
                          input="".join(f"^{r}$\n" for r in readings),
                          capture_output=True, text=True).stdout
     return {r: [t for t in SLASH.split(lu)[1:] if t and not t.startswith("@") and not t.startswith("*")]
@@ -245,7 +245,7 @@ def antecedent_class(h, lu, targets):
         if h["i"] in PERSONS:
             return "ut", f"{h['text']}: person name ({PERSONS[h['i']]})"
         return None, f"{h['text']}: name (not a person)"
-    glb = []                                  # (Globasa lemma, class or None), bidix order
+    qgb = []                                  # (Globasa lemma, class or None), bidix order
     for r in readings:
         if reading_info(r)[1][:1] != ["n"]:
             continue
@@ -253,18 +253,18 @@ def antecedent_class(h, lu, targets):
             lemma, tags, _ = reading_info(t)
             labels = ANAPHOR.get(lemma)
             if labels is None:                # no recorded pronoun: the bidix gender tag
-                g = next((x for x in tags if x in GLB_CLASS), None)
-                labels = {GLB_CLASS[g]} if g else None
-            if (lemma, labels) not in glb:
-                glb.append((lemma, labels))
-    names = "/".join(l for l, _ in glb) or "no bidix entry"
-    if not glb or glb[0][1] is None:
+                g = next((x for x in tags if x in QGB_CLASS), None)
+                labels = {QGB_CLASS[g]} if g else None
+            if (lemma, labels) not in qgb:
+                qgb.append((lemma, labels))
+    names = "/".join(l for l, _ in qgb) or "no bidix entry"
+    if not qgb or qgb[0][1] is None:
         return None, f"{h['lemma']} -> {names}: no Globasa pronoun for the default translation"
-    known = set().union(*(c for _, c in glb if c))
+    known = set().union(*(c for _, c in qgb if c))
     if len(known) != 1:
         return None, f"{h['lemma']} -> {names}: te and to senses"
     cls = next(iter(known))
-    unlabelled = [l for l, c in glb if c is None]
+    unlabelled = [l for l, c in qgb if c is None]
     note = f"; fallback: no pronoun recorded for {'/'.join(unlabelled)}" if unlabelled else ""
     return cls, f"{h['lemma']} -> {names} ({'to' if cls == 'nt' else 'te'}{note})"
 
@@ -315,7 +315,7 @@ def find_persons(words, entities):
 def flag_reactivation(words, chains):
     """Trace-only post-edit flags for definite NPs (le/la/les/l', also inside du/au/des/aux)
     that may want hin: the referent was mentioned before, but not in the previous sentence
-    (reactivation). The output keeps the bare noun (Globasa ∅); ported from eng-glb-neural.py
+    (reactivation). The output keeps the bare noun (Globasa ∅); ported from eng-qgb-neural.py
     (on the English Vanege gold: 4 of 4 hin caught, 53 false alarms in 163), so it only flags."""
     for w in words:
         if w["lemma"].lower() != "le" or w["upos"] != "DET" or w["deprel"] != "det" or w["head"] < 0 \
@@ -434,7 +434,7 @@ def stage_coref(lus, spans, words, chains, entities=()):
             subject = any("tn" in reading_info(r)[1] for r in fields[1:]) and w["deprel"].startswith("nsubj")
             if NO_CHAIN == "te" and kind == "prn" and subject:
                 lus[k] = "/".join([surface] + add_tag(fields[1:], kind, "crfut"))
-                trace(surface, "te", f"{why} (FRA_GLB_COREF_NOCHAIN=te)")
+                trace(surface, "te", f"{why} (FRA_QGB_COREF_NOCHAIN=te)")
             else:
                 trace(surface, "keep", f"{why} (apertium-anaphora decides)")
             continue
@@ -463,8 +463,8 @@ def stage_coref(lus, spans, words, chains, entities=()):
 
 stream = sys.stdin.read()
 if STAGE not in ("gender", "coref"):
-    sys.exit("usage: fra-glb-neural.py gender|coref")
-if os.environ.get("FRA_GLB_NEURAL", "1") == "0" or "^" not in stream:
+    sys.exit("usage: fra-qgb-neural.py gender|coref")
+if os.environ.get("FRA_QGB_NEURAL", "1") == "0" or "^" not in stream:
     sys.stdout.write(stream)
     sys.exit(0)
 blanks, lus = parse(stream)
@@ -472,7 +472,7 @@ text, spans = service_text(blanks, lus)
 try:
     result = analyze(text)
 except Exception as e:                   # service down: rule-based behaviour, labelled
-    print(f"fra-glb-neural {STAGE}: (fallback: NLP service unavailable at {URL}: {e};"
+    print(f"fra-qgb-neural {STAGE}: (fallback: NLP service unavailable at {URL}: {e};"
           f" rule-based {'gender' if STAGE == 'gender' else 'anaphora'} only)", file=sys.stderr)
     sys.stdout.write(stream)
     sys.exit(0)

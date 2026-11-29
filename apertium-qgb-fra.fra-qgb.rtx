@@ -10,24 +10,24 @@
 !! ATTRIBUTE CATEGORIES
 !!!!!!!!!!!!!!!
 
-gen_GLB = ut nt m f GD;
+gen_QGB = ut nt m f GD;
 number = sg pl;
 person = p1 p2 p3;
 reflex = ref;
 possessive = pos;
-! referent class from the coreference step (fra-glb-neural.py coref): crfnt → to, crfut → te
+! referent class from the coreference step (fra-qgb-neural.py coref): crfnt → to, crfut → te
 crf = crfnt crfut;
-! focus tracking (glb-neural.py focus): den -> dente/densu, hin -> hinte
+! focus tracking (qgb-neural.py focus): den -> dente/densu, hin -> hinte
 focus = den hin;
-! se/en from the parse (glb-neural-fra.py): clrfx true reflexive (se stays as object),
+! se/en from the parse (qgb-neural-fra.py): clrfx true reflexive (se stays as object),
 ! clpv inherent (dropped; a companion en too), clpass passive se (be- + verb)
 clse = clrfx clpv clpass;
 
 ! French verb forms, and the Globasa tense particle they map to
 tfra = pri pii ifi fti cni prs imp inf pp ger;
-! nar = narrative past: the source imparfait and passé simple (pii, ifi) -> le, which apertium-glb's glb-story.py
+! nar = narrative past: the source imparfait and passé simple (pii, ifi) -> le, which apertium-qgb's qgb-story.py
 ! drops in story mode (AP_SETVAR=story). Perfect constructions keep past.
-tglb = pres past nar fut cni imp inf;
+tqgb = pres past nar fut cni imp inf;
 aspect = impf perf pros imme;
 polarity = neg;
 ! imparfait sense added by the French-side classifier (Phase 4); absent = state/background
@@ -49,7 +49,7 @@ comp_adv = plus moins aussi;
 rel_contracted = auquel duquel;
 ! Truly reflexive verbs (the subject acts on itself): the clitic stays as the object
 ! [xw darsu 09, Spanish edition: "El hombre se baña" → "Manixu banyo se"]; other pronominal
-! verbs drop it (intransitive in Globasa) [xw 03:354-403]. Ported from spa-glb.
+! verbs drop it (intransitive in Globasa) [xw 03:354-403]. Ported from spa-qgb.
 reflexive = laver baigner doucher peigner habiller raser maquiller sécher regarder couper blesser
             défendre préparer soigner;
 
@@ -58,8 +58,8 @@ reflexive = laver baigner doucher peigner habiller raser maquiller sécher regar
 !!!!!!!!!!!!!!!
 
 ! Globasa is isolating: only the generator's required tags are output.
-n: _.gen_GLB;
-np: _.gen_GLB;
+n: _.gen_QGB;
+np: _.gen_QGB;
 adj: _;
 adv: _;
 preadv: _;
@@ -77,37 +77,37 @@ pfx: _;
 rel: _;
 sent: _;
 cm: _;
-vbpr: _.tglb.aspect.polarity;
+vbpr: _.tqgb.aspect.polarity;
 
 ! prpers<prn><p3><ut><sg> → te; ke<prn><nt><sg> → keto; se<prn><ref>…; da<prn>
 ! te or to follows the referent's Globasa gender: apertium-anaphora attaches the antecedent noun,
 ! and an nt antecedent turns te/ete into to/oto (user decision; xw 05:50, 01:227).
-! A coreference chain (crf tag from fra-glb-neural.py) decides first; the heuristic antecedent
+! A coreference chain (crf tag from fra-qgb-neural.py) decides first; the heuristic antecedent
 ! only where the chain gave no verdict.
 prn: (if (1.lem/sl in_caseless p3_anaphors and 1.person = p3 and 1.crf/sl = crfnt)
-         1(prn_out)[gen_GLB=nt]
+         1(prn_out)[gen_QGB=nt]
       elif (1.lem/sl in_caseless p3_anaphors and 1.person = p3 and 1.crf/sl = crfut)
          1(prn_out)
-      elif (1.lem/sl in_caseless p3_anaphors and 1.person = p3 and 1.gen_GLB/ref = nt)
-         1(prn_out)[gen_GLB=nt]
+      elif (1.lem/sl in_caseless p3_anaphors and 1.person = p3 and 1.gen_QGB/ref = nt)
+         1(prn_out)[gen_QGB=nt]
       else
          1(prn_out));
-prn_out: _.reflex.person.gen_GLB.number.focus;
+prn_out: _.reflex.person.gen_QGB.number.focus;
 ! Possessive determiners need person/gender/number (misu, tesu, imisu); others are bare (hin, ke, nil, moy)
 ! sesu (son<det><pos><ref>, coreferent with the clause subject) does not inflect
 det: (if (1.reflex/sl = ref)
          1(det_pos)
       elif (1.possessive = pos and 1.person = p3 and 1.crf/sl = crfnt)
-         1(det_pos)[gen_GLB=nt]
+         1(det_pos)[gen_QGB=nt]
       elif (1.possessive = pos and 1.person = p3 and 1.crf/sl = crfut)
          1(det_pos)
-      elif (1.possessive = pos and 1.person = p3 and 1.gen_GLB/ref = nt)
-         1(det_pos)[gen_GLB=nt]
+      elif (1.possessive = pos and 1.person = p3 and 1.gen_QGB/ref = nt)
+         1(det_pos)[gen_QGB=nt]
       elif (1.possessive = pos)
          1(det_pos)
       else
          1(det_bare));
-det_pos: _.<pos>.person.gen_GLB.number.focus;
+det_pos: _.<pos>.person.gen_QGB.number.focus;
 det_bare: _;
 predet: _;
 
@@ -120,7 +120,7 @@ CL: _;
 CLS: _;
 CLE: _;
 VX: _.tfra.sense;
-VC: _.tglb.aspect.polarity;
+VC: _.tqgb.aspect.polarity;
 VP: _;
 REL: _;
 INF: _;
@@ -134,7 +134,7 @@ SEQ: _;
 !!!!!!!!!!!!!!!
 
 ! Simple tenses [xw 08 table]: passé simple and imparfait → le; présent and subjonctif → no particle
-tfra > tglb : pri pres, prs pres, pii nar, ifi nar, fti fut, cni cni, imp imp, inf inf;
+tfra > tqgb : pri pres, prs pres, pii nar, ifi nar, fti fut, cni cni, imp imp, inf inf;
 
 !!!!!!!!!!!!!!!
 !! REDUCTION RULES
@@ -173,7 +173,7 @@ DP -> N1 { 1 }
     | 7: le@det n adj { 3[lemcase=1.lemcase/sl] _ 2 }
     | 7: un@det adj n { 2[lemcase=1.lemcase/sl] _ 3 }
     | 7: un@det n adj { 3[lemcase=1.lemcase/sl] _ 2 }
-    ! tout le N / tous les N → moy N [ported from spa-glb: todo el N]
+    ! tout le N / tous les N → moy N [ported from spa-qgb: todo el N]
     | 6: tout@predet le@det N1 { moy@det[lemcase=1.lemcase/sl] _ 3 }
     ! terminal variants: le@det n (weight 6) reduces first and the parser does not fork
     | 7: tout@predet le@det n { moy@det[lemcase=1.lemcase/sl] _ 3 }
@@ -194,7 +194,7 @@ DP -> N1 { 1 }
 
 NOM -> DP { 1 }
      | prn.tn { 1 }
-     ! lone pronouns and numerals (Quoi ? → Keto?; quatre → car) [ported from spa-glb]
+     ! lone pronouns and numerals (Quoi ? → Keto?; quatre → car) [ported from spa-qgb]
      | prn.itg { 1 }
      | num { 1 }
      ! Possession N de N stays [xw 04:39]; outranks the partitive reading of "de le N"
@@ -202,10 +202,10 @@ NOM -> DP { 1 }
      | 8: NOM de@pr le@det N1 { 1 _ 2 _ 4 }
      ! à + recipient → tas; à + thing (Globasa nt) → fe [xw 10:231-247, 04:61]
      ! (the lrx's cel after verbs of motion - aller à la ville - wins: Tex's French Grammar)
-     | 6: à@pr le@det n { (if (1.lem/tl = cel) [cel@pr] elif (3.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 3 }
-     | 6: à@pr un@det n { (if (1.lem/tl = cel) [cel@pr] elif (3.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 3 }
-     | 6: à@pr det.pos n { (if (1.lem/tl = cel) [cel@pr] elif (3.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 2 _ 3 }
-     | 6: à@pr np { (if (1.lem/tl = cel) [cel@pr] elif (2.gen_GLB = nt) [fe@pr] else [tas@pr]) _ 2 }
+     | 6: à@pr le@det n { (if (1.lem/tl = cel) [cel@pr] elif (3.gen_QGB = nt) [fe@pr] else [tas@pr]) _ 3 }
+     | 6: à@pr un@det n { (if (1.lem/tl = cel) [cel@pr] elif (3.gen_QGB = nt) [fe@pr] else [tas@pr]) _ 3 }
+     | 6: à@pr det.pos n { (if (1.lem/tl = cel) [cel@pr] elif (3.gen_QGB = nt) [fe@pr] else [tas@pr]) _ 2 _ 3 }
+     | 6: à@pr np { (if (1.lem/tl = cel) [cel@pr] elif (2.gen_QGB = nt) [fe@pr] else [tas@pr]) _ 2 }
      ! de that the lrx chose as a real preposition (parler de -> tem, venir de -> of; Tex's
      ! French Grammar, Xwexi 03) keeps it; otherwise it is the partitive after a verb or
      ! negation (the article was already absorbed into DP)
@@ -269,7 +269,7 @@ AUXP -> avoir@vbhaver.$tfra vblex.pp [$polarity=""] { 2 }
       | 6: [drop_clitics]@prn être@vbser.$tfra [reflexive]@vblex.pp [$polarity=""] { 3 _ 1 }
       | 6: [drop_clitics]@prn être@vbser.$tfra vblex.pp [$polarity=""] { (if (1.clse/sl = clrfx) [3 _ 1] else [3]) }
       ! Pronominal passé composé, 1st/2nd person: je me suis couchée → mi le letagi;
-      ! tu t'es lavé → yu le woxa yu (reflexive verbs keep the object) [ported from spa-glb]
+      ! tu t'es lavé → yu le woxa yu (reflexive verbs keep the object) [ported from spa-qgb]
       | 6: prn.pro.p1 être@vbser.$tfra vblex.pp [$polarity=""] { (if (3.lem/sl in reflexive) [3 _ 1] else [3]) }
       | 6: prn.pro.p2 être@vbser.$tfra vblex.pp [$polarity=""] { (if (3.lem/sl in reflexive) [3 _ 1] else [3]) }
       | 7: ne@adv prn.pro.p1 être@vbser.$tfra pas@adv vblex.pp [$polarity=neg] { (if (5.lem/sl in reflexive) [5 _ 2] else [5]) }
@@ -287,59 +287,59 @@ AUXP: _.tfra.polarity;
 !---------------------------------------------------------------------------------------------
 ! Verb complex: tense/aspect/polarity as chunk attributes, content = (pre-adverb) verb (objects)
 !---------------------------------------------------------------------------------------------
-VC -> VX [$tglb=1.tfra>tglb, $aspect="", $polarity=""] { 1 }
+VC -> VX [$tqgb=1.tfra>tqgb, $aspect="", $polarity=""] { 1 }
     ! imparfait sense from the classifier: habitual → le du-V, progressive → le nun V [xw 08:56,114]
-    | 2: VX.pii.hab [$tglb=past, $aspect="", $polarity=""] { du@pfx 1 }
-    | 2: VX.pii.prog [$tglb=past, $aspect=impf, $polarity=""] { 1 }
+    | 2: VX.pii.hab [$tqgb=past, $aspect="", $polarity=""] { du@pfx 1 }
+    | 2: VX.pii.prog [$tqgb=past, $aspect=impf, $polarity=""] { 1 }
 
     ! Negation: ne … pas → no after the tense particle [xw 01:371]; spoken "pas" alone [fr §5]
-    | 3: ne@adv VX pas@adv [$tglb=2.tfra>tglb, $polarity=neg, $aspect="", $%vc=1.lemcase/sl] { 2 }
-    | 2: VX pas@adv [$tglb=1.tfra>tglb, $polarity=neg, $aspect=""] { 1 }
+    | 3: ne@adv VX pas@adv [$tqgb=2.tfra>tqgb, $polarity=neg, $aspect="", $%vc=1.lemcase/sl] { 2 }
+    | 2: VX pas@adv [$tqgb=1.tfra>tqgb, $polarity=neg, $aspect=""] { 1 }
     ! Negative words replace no [xw 04:292, 01:554-636]
-    | 3: ne@adv VX jamais@adv [$tglb=2.tfra>tglb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 3 _ 2 }
-    | 3: ne@adv VX plus\ jamais@adv [$tglb=2.tfra>tglb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 3 _ 2 }
-    | 3: ne@adv VX rien@prn [$tglb=2.tfra>tglb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 2 _ 3 }
-    | 3: ne@adv VX personne@prn [$tglb=2.tfra>tglb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 2 _ 3 }
+    | 3: ne@adv VX jamais@adv [$tqgb=2.tfra>tqgb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 3 _ 2 }
+    | 3: ne@adv VX plus\ jamais@adv [$tqgb=2.tfra>tqgb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 3 _ 2 }
+    | 3: ne@adv VX rien@prn [$tqgb=2.tfra>tqgb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 2 _ 3 }
+    | 3: ne@adv VX personne@prn [$tqgb=2.tfra>tqgb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 2 _ 3 }
     ! ne … plus = no longer → no haji [xw 04:177]
-    | 3: ne@adv VX plus@adv [$tglb=2.tfra>tglb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { no@adv _ haji@adv _ 2 }
+    | 3: ne@adv VX plus@adv [$tqgb=2.tfra>tqgb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { no@adv _ haji@adv _ 2 }
     ! ne … que = only → sol [xw 09:275, fr §5]
-    | 3: ne@adv VX que@cnjsub [$tglb=2.tfra>tglb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 2 _ sol@adv }
-    | 3: ne@adv VX que@cnjadv [$tglb=2.tfra>tglb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 2 _ sol@adv }
+    | 3: ne@adv VX que@cnjsub [$tqgb=2.tfra>tqgb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 2 _ sol@adv }
+    | 3: ne@adv VX que@cnjadv [$tqgb=2.tfra>tqgb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 2 _ sol@adv }
     ! Expletive ne (craindre que, avant que, comparisons) is not negation [fr §4-5]
-    | 1: ne@adv VX [$tglb=2.tfra>tglb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 2 }
+    | 1: ne@adv VX [$tqgb=2.tfra>tqgb, $aspect="", $polarity="", $%vc=1.lemcase/sl] { 2 }
 
     ! Compound tenses: plus-que-parfait / passé antérieur → le le, futur antérieur → xa le,
     ! conditionnel passé → ger le, subjonctif passé → le.
     ! Passé composé has a build-time switch (Makefile compiles this file twice with rtx-comp -e):
-    !   "pc_past" → le     (simple past; mode fra-glb, the default)        [xw 08:55]
-    !   "pc_perf" → nun le (present perfect; mode fra-glb_perf)            [xw 08:104]
-    | "pc_past" 4: AUXP.pri [$tglb=past, $aspect="", $polarity=1.polarity] { 1 }
-    | "pc_perf" 4: AUXP.pri [$tglb=pres, $aspect=perf, $polarity=1.polarity] { 1 }
-    | 4: AUXP.prs [$tglb=past, $aspect="", $polarity=1.polarity] { 1 }
-    | 4: AUXP.pii [$tglb=past, $aspect=perf, $polarity=1.polarity] { 1 }
-    | 4: AUXP.ifi [$tglb=past, $aspect=perf, $polarity=1.polarity] { 1 }
-    | 4: AUXP.fti [$tglb=fut, $aspect=perf, $polarity=1.polarity] { 1 }
-    | 4: AUXP.cni [$tglb=cni, $aspect=perf, $polarity=1.polarity] { 1 }
+    !   "pc_past" → le     (simple past; mode fra-qgb, the default)        [xw 08:55]
+    !   "pc_perf" → nun le (present perfect; mode fra-qgb_perf)            [xw 08:104]
+    | "pc_past" 4: AUXP.pri [$tqgb=past, $aspect="", $polarity=1.polarity] { 1 }
+    | "pc_perf" 4: AUXP.pri [$tqgb=pres, $aspect=perf, $polarity=1.polarity] { 1 }
+    | 4: AUXP.prs [$tqgb=past, $aspect="", $polarity=1.polarity] { 1 }
+    | 4: AUXP.pii [$tqgb=past, $aspect=perf, $polarity=1.polarity] { 1 }
+    | 4: AUXP.ifi [$tqgb=past, $aspect=perf, $polarity=1.polarity] { 1 }
+    | 4: AUXP.fti [$tqgb=fut, $aspect=perf, $polarity=1.polarity] { 1 }
+    | 4: AUXP.cni [$tqgb=cni, $aspect=perf, $polarity=1.polarity] { 1 }
 
     ! Passive: be- + verb, tense from être, agent par/de dropped → bare object [xw 08:194-199, fr §8]
-    | 3: être@vbser vblex.pp [$tglb=1.tfra>tglb, $aspect="", $polarity=""] { be@pfx 2 }
-    | 4: être@vbser vblex.pp par@pr [$tglb=1.tfra>tglb, $aspect="", $polarity=""] { be@pfx 2 }
-    | 4: ne@adv être@vbser pas@adv vblex.pp [$tglb=2.tfra>tglb, $polarity=neg, $aspect="", $%vc=1.lemcase/sl] { be@pfx 4 }
+    | 3: être@vbser vblex.pp [$tqgb=1.tfra>tqgb, $aspect="", $polarity=""] { be@pfx 2 }
+    | 4: être@vbser vblex.pp par@pr [$tqgb=1.tfra>tqgb, $aspect="", $polarity=""] { be@pfx 2 }
+    | 4: ne@adv être@vbser pas@adv vblex.pp [$tqgb=2.tfra>tqgb, $polarity=neg, $aspect="", $%vc=1.lemcase/sl] { be@pfx 4 }
     ! Periphrastic tenses [xw 08:77-127, fr §4]
     ! aller + inf (futur proche) → nun xa / le xa
-    | 6: aller@vblex.pri vblex.inf [$tglb=pres, $aspect=pros, $polarity=""] { 2 }
-    | 6: aller@vblex.pii vblex.inf [$tglb=past, $aspect=pros, $polarity=""] { 2 }
-    | 7: aller@vblex.pri CLS vblex.inf [$tglb=pres, $aspect=pros, $polarity=""] { 3 _ 2 }
-    | 7: aller@vblex.pii CLS vblex.inf [$tglb=past, $aspect=pros, $polarity=""] { 3 _ 2 }
+    | 6: aller@vblex.pri vblex.inf [$tqgb=pres, $aspect=pros, $polarity=""] { 2 }
+    | 6: aller@vblex.pii vblex.inf [$tqgb=past, $aspect=pros, $polarity=""] { 2 }
+    | 7: aller@vblex.pri CLS vblex.inf [$tqgb=pres, $aspect=pros, $polarity=""] { 3 _ 2 }
+    | 7: aller@vblex.pii CLS vblex.inf [$tqgb=past, $aspect=pros, $polarity=""] { 3 _ 2 }
     ! venir de + inf (passé récent) → jale
-    | 6: venir@vblex.pri de@pr vblex.inf [$tglb=past, $aspect=imme, $polarity=""] { 3 }
+    | 6: venir@vblex.pri de@pr vblex.inf [$tqgb=past, $aspect=imme, $polarity=""] { 3 }
     ! être en train de + inf → nun nun / le nun
-    | 6: être@vbser.pri en\ train\ de@pr vblex.inf [$tglb=pres, $aspect=impf, $polarity=""] { 3 }
-    | 6: être@vbser.pii en\ train\ de@pr vblex.inf [$tglb=past, $aspect=impf, $polarity=""] { 3 }
+    | 6: être@vbser.pri en\ train\ de@pr vblex.inf [$tqgb=pres, $aspect=impf, $polarity=""] { 3 }
+    | 6: être@vbser.pii en\ train\ de@pr vblex.inf [$tqgb=past, $aspect=impf, $polarity=""] { 3 }
 
     ! Verb + infinitive: modals and catenatives take na (optional after abil/musi) [xw 01:452-454, 03:217]
-    | 3: VX INF [$tglb=1.tfra>tglb, $aspect="", $polarity=""] { 1 _ 2 }
-    | 4: ne@adv VX pas@adv INF [$tglb=2.tfra>tglb, $polarity=neg, $aspect="", $%vc=1.lemcase/sl] { 2 _ 4 }
+    | 3: VX INF [$tqgb=1.tfra>tqgb, $aspect="", $polarity=""] { 1 _ 2 }
+    | 4: ne@adv VX pas@adv INF [$tqgb=2.tfra>tqgb, $polarity=neg, $aspect="", $%vc=1.lemcase/sl] { 2 _ 4 }
     ;
 
 ! Infinitive phrases: na V; linking à/de before an infinitive also → na [fr §12]
@@ -357,12 +357,12 @@ INF -> vblex.inf { u@vbpr.inf _ 1 }
 ! Verb phrase: one tense particle before the verb [xw 08].
 ! Present: no particle (nun is optional); present negative: bare no.
 !---------------------------------------------------------------------------------------------
-VP -> VC { (if (1.tglb = pres and 1.aspect = "")
+VP -> VC { (if (1.tqgb = pres and 1.aspect = "")
                 (if (1.polarity = neg) [no@adv[lemcase=$%vc] _ 1] else [1])
-            elif (1.tglb = "")
+            elif (1.tqgb = "")
                 [1]
             else
-                [u@vbpr.[1.tglb].[1.aspect].[1.polarity][lemcase=$%vc] _ 1]) }
+                [u@vbpr.[1.tqgb].[1.aspect].[1.polarity][lemcase=$%vc] _ 1]) }
     | 5: il\ y\ a@vblex { 1 }
     ! il faut V / il faut que … → hay haja (na V / ki …); the infinitive's own VP supplies "na V"
     | 6: il@prn falloir@vbmod { hay@vblex[lemcase=1.lemcase/sl] _ haja@n.nt }
@@ -430,7 +430,7 @@ SEQ -> NOM { 1 }
      | VP { 1 }
      ! Leftovers. A token no rule consumes reaches the generator with its French tags (#), so
      ! every part of speech has a home here; a lone article (before an unknown word) is
-     ! dropped, as articles are everywhere else [xw 01:267]. Ported from spa-glb, where
+     ! dropped, as articles are everywhere else [xw 01:267]. Ported from spa-qgb, where
      ! catch-alls at SEQ level did not break longer parses (unlike X -> adv).
      | cnjsub { 1 }
      | cnjcoo { 1 }

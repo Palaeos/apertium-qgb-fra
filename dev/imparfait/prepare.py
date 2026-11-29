@@ -20,7 +20,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 spec = importlib.util.spec_from_file_location(
-    'imparfait', os.path.join(HERE, '..', '..', 'fra-glb-imparfait.py'))
+    'imparfait', os.path.join(HERE, '..', '..', 'fra-qgb-imparfait.py'))
 imparfait = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(imparfait)
 
@@ -78,7 +78,7 @@ def main(datadir, outpath):
     # Tag with this pair's own French analyser + tagger. Numbered marker words separate the
     # sentences (the tagger does not preserve \0 separators); they come back as ^*QQSEPnQQ$.
     payload = ''.join('%s\nQQSEP%dQQ\n' % (fra[i].replace('\n', ' '), n) for n, i in enumerate(ids))
-    stream = subprocess.run(['apertium', '-d', '.', 'fra-glb-tagger'], input=payload,
+    stream = subprocess.run(['apertium', '-d', '.', 'fra-qgb-tagger'], input=payload,
                             capture_output=True, text=True, check=True).stdout
     tagged = re.split(r'\^\*QQSEP\d+QQ\$', stream)
     assert len(tagged) >= len(ids), (len(tagged), len(ids))

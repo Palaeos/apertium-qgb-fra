@@ -1,260 +1,260 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <modes>
 
-  <!-- glb → fra -->
+  <!-- qgb → fra -->
 
-  <mode name="glb-fra" install="yes" gendebug="yes">
+  <mode name="qgb-fra" install="yes" gendebug="yes">
     <pipeline>
 
       <program name="lt-proc -w">
-        <file name="glb-fra.automorf.bin"/>
+        <file name="qgb-fra.automorf.bin"/>
       </program>
 
 
       <program name="cg-proc -w">
-        <file name="glb-fra.rlx.bin"/>
+        <file name="qgb-fra.rlx.bin"/>
       </program>
       <program name="apertium-tagger -g $2">
-        <file name="glb-fra.prob"/>
+        <file name="qgb-fra.prob"/>
       </program>
       <program name="lsx-proc">
-        <file name="glb-fra.autoseq.bin"/>
+        <file name="qgb-fra.autoseq.bin"/>
       </program>
       <program name="apertium-pretransfer"/>
       <program name="lt-proc -b">
-        <file name="glb-fra.autobil.bin"/>
+        <file name="qgb-fra.autobil.bin"/>
       </program>
       <program name="lrx-proc -m">
-        <file name="glb-fra.autolex.bin"/>
+        <file name="qgb-fra.autolex.bin"/>
       </program>
       <program name="apertium-anaphora">
-        <file name="apertium-glb-fra.glb-fra.arx"/>
+        <file name="apertium-qgb-fra.qgb-fra.arx"/>
       </program>
 
 
       <program name="rtx-proc -a">
-        <file name="glb-fra.rtx.bin"/>
+        <file name="qgb-fra.rtx.bin"/>
       </program>
       <program name="lsx-proc" debug-suff="revautoseq">
-        <file name="glb-fra.revautoseq.bin"/>
+        <file name="qgb-fra.revautoseq.bin"/>
       </program>
 
       <program name="lt-proc $1">
-        <file name="glb-fra.autogen.bin"/>
+        <file name="qgb-fra.autogen.bin"/>
       </program>
       <program name="lt-proc -p">
-        <file name="glb-fra.autopgen.bin"/>
+        <file name="qgb-fra.autopgen.bin"/>
       </program>
     </pipeline>
   </mode>
 
-  <!-- fra → glb -->
+  <!-- fra → qgb -->
 
-  <mode name="fra-glb" install="yes" gendebug="yes">
+  <mode name="fra-qgb" install="yes" gendebug="yes">
     <pipeline>
 
       <program name="lt-proc -w">
-        <file name="fra-glb.automorf.bin"/>
+        <file name="fra-qgb.automorf.bin"/>
       </program>
 
 
       <program name="cg-proc -w">
-        <file name="fra-glb.rlx.bin"/>
+        <file name="fra-qgb.rlx.bin"/>
       </program>
       <!-- noun gender the CG left open, from context (fra-nlp-service.py: spaCy fr_dep_news_trf); pass-through without the service -->
       <program name="python3 -I" debug-suff="neuralgender">
-        <file name="fra-glb-neural.py"/>
+        <file name="fra-qgb-neural.py"/>
         <arg name="gender"/>
       </program>
       <!-- pronoun referents from a stanza coreference chain (crfnt/crfut tags, sesu); pass-through without the service -->
       <program name="python3 -I" debug-suff="coref">
-        <file name="fra-glb-neural.py"/>
+        <file name="fra-qgb-neural.py"/>
         <arg name="coref"/>
       </program>
-      <!-- parse-based annotation (glb-neural.py: questions ...); pass-through without the service -->
+      <!-- parse-based annotation (qgb-neural.py: questions ...); pass-through without the service -->
       <program name="python3 -I" debug-suff="neuralparse">
-        <file name="glb-neural.py"/>
+        <file name="qgb-neural.py"/>
         <arg name="fra"/>
         <arg name="parse"/>
       </program>
-      <!-- focus tracking (glb-neural.py focus): dente/hinte/densu, a noun for a third
+      <!-- focus tracking (qgb-neural.py focus): dente/hinte/densu, a noun for a third
            character; AP_SETVAR=nofocus switches it off -->
       <program name="python3 -I" debug-suff="focus">
-        <file name="glb-neural.py"/>
+        <file name="qgb-neural.py"/>
         <arg name="fra"/>
         <arg name="focus"/>
       </program>
       <program name="apertium-tagger -g $2">
-        <file name="fra-glb.prob"/>
+        <file name="fra-qgb.prob"/>
       </program>
       <!-- imparfait sense: appends <hab>/<prog> (habitual → le du-V, progressive → le nun V) -->
       <program name="python3 -I" debug-suff="imparfait">
-        <file name="fra-glb-imparfait.py"/>
-        <file name="fra-glb.imparfait.json"/>
+        <file name="fra-qgb-imparfait.py"/>
+        <file name="fra-qgb.imparfait.json"/>
       </program>
 
       <program name="lsx-proc">
-        <file name="fra-glb.autoseq.bin"/>
+        <file name="fra-qgb.autoseq.bin"/>
       </program>
       <program name="apertium-pretransfer"/>
       <program name="python3 -I" debug-suff="sentcase">
-        <file name="fra-glb-sentcase.py"/>
+        <file name="fra-qgb-sentcase.py"/>
       </program>
       <program name="lt-proc -b">
-        <file name="fra-glb.autobil.bin"/>
+        <file name="fra-qgb.autobil.bin"/>
       </program>
-      <!-- man-/fem- choice (glb-neural.py manfem): keeps the translations the focus step marked -->
+      <!-- man-/fem- choice (qgb-neural.py manfem): keeps the translations the focus step marked -->
       <program name="python3 -I" debug-suff="manfem">
-        <file name="glb-neural.py"/>
+        <file name="qgb-neural.py"/>
         <arg name="fra"/>
         <arg name="manfem"/>
       </program>
       <program name="lrx-proc -m">
-        <file name="fra-glb.autolex.bin"/>
+        <file name="fra-qgb.autolex.bin"/>
       </program>
       <program name="apertium-anaphora">
-        <file name="apertium-glb-fra.fra-glb.arx"/>
+        <file name="apertium-qgb-fra.fra-qgb.arx"/>
       </program>
 
 
       <program name="rtx-proc -a">
-        <file name="fra-glb.rtx.bin"/>
+        <file name="fra-qgb.rtx.bin"/>
       </program>
       <program name="lsx-proc" debug-suff="revautoseq">
-        <file name="fra-glb.revautoseq.bin"/>
+        <file name="fra-qgb.revautoseq.bin"/>
       </program>
 
       <program name="python3 -I" debug-suff="story">
-        <file name="glb-story.py"/>
+        <file name="qgb-story.py"/>
         <arg name="dashes"/>
       </program>
       <program name="python3 -I" debug-suff="pregen">
-        <file name="glb-pregen.py"/>
-        <file name="fra-glb.autogen.bin"/>
+        <file name="qgb-pregen.py"/>
+        <file name="fra-qgb.autogen.bin"/>
       </program>
       <program name="lt-proc $1">
-        <file name="fra-glb.autogen.bin"/>
+        <file name="fra-qgb.autogen.bin"/>
       </program>
       <program name="lt-proc -p">
-        <file name="fra-glb.autopgen.bin"/>
+        <file name="fra-qgb.autopgen.bin"/>
       </program>
-      <!-- the cast list's Globasa lemmas (*⟦lemma⟧ from glb-neural.py focus, AP_SETVAR=cast=PATH) -->
+      <!-- the cast list's Globasa lemmas (*⟦lemma⟧ from qgb-neural.py focus, AP_SETVAR=cast=PATH) -->
       <program name="python3 -I" debug-suff="render">
-        <file name="glb-neural.py"/>
+        <file name="qgb-neural.py"/>
         <arg name="fra"/>
         <arg name="render"/>
       </program>
       <!-- [KAM] marker -> kam (yes/no questions) -->
       <program name="python3 -I" debug-suff="kam">
-        <file name="glb-kam.py"/>
+        <file name="qgb-kam.py"/>
       </program>
       <program name="python3 -I" debug-suff="postformat">
-        <file name="fra-glb-postformat.py"/>
+        <file name="fra-qgb-postformat.py"/>
       </program>
     </pipeline>
   </mode>
 
-  <!-- fra → glb, passé composé as present perfect (nun le) instead of simple past (le) -->
-  <mode name="fra-glb_perf" install="yes" gendebug="yes">
+  <!-- fra → qgb, passé composé as present perfect (nun le) instead of simple past (le) -->
+  <mode name="fra-qgb_perf" install="yes" gendebug="yes">
     <pipeline>
 
       <program name="lt-proc -w">
-        <file name="fra-glb.automorf.bin"/>
+        <file name="fra-qgb.automorf.bin"/>
       </program>
 
 
       <program name="cg-proc -w">
-        <file name="fra-glb.rlx.bin"/>
+        <file name="fra-qgb.rlx.bin"/>
       </program>
       <!-- noun gender the CG left open, from context (fra-nlp-service.py: spaCy fr_dep_news_trf); pass-through without the service -->
       <program name="python3 -I" debug-suff="neuralgender">
-        <file name="fra-glb-neural.py"/>
+        <file name="fra-qgb-neural.py"/>
         <arg name="gender"/>
       </program>
       <!-- pronoun referents from a stanza coreference chain (crfnt/crfut tags, sesu); pass-through without the service -->
       <program name="python3 -I" debug-suff="coref">
-        <file name="fra-glb-neural.py"/>
+        <file name="fra-qgb-neural.py"/>
         <arg name="coref"/>
       </program>
-      <!-- parse-based annotation (glb-neural.py: questions ...); pass-through without the service -->
+      <!-- parse-based annotation (qgb-neural.py: questions ...); pass-through without the service -->
       <program name="python3 -I" debug-suff="neuralparse">
-        <file name="glb-neural.py"/>
+        <file name="qgb-neural.py"/>
         <arg name="fra"/>
         <arg name="parse"/>
       </program>
-      <!-- focus tracking (glb-neural.py focus): dente/hinte/densu, a noun for a third
+      <!-- focus tracking (qgb-neural.py focus): dente/hinte/densu, a noun for a third
            character; AP_SETVAR=nofocus switches it off -->
       <program name="python3 -I" debug-suff="focus">
-        <file name="glb-neural.py"/>
+        <file name="qgb-neural.py"/>
         <arg name="fra"/>
         <arg name="focus"/>
       </program>
       <program name="apertium-tagger -g $2">
-        <file name="fra-glb.prob"/>
+        <file name="fra-qgb.prob"/>
       </program>
       <!-- imparfait sense: appends <hab>/<prog> (habitual → le du-V, progressive → le nun V) -->
       <program name="python3 -I" debug-suff="imparfait">
-        <file name="fra-glb-imparfait.py"/>
-        <file name="fra-glb.imparfait.json"/>
+        <file name="fra-qgb-imparfait.py"/>
+        <file name="fra-qgb.imparfait.json"/>
       </program>
 
       <program name="lsx-proc">
-        <file name="fra-glb.autoseq.bin"/>
+        <file name="fra-qgb.autoseq.bin"/>
       </program>
       <program name="apertium-pretransfer"/>
       <program name="python3 -I" debug-suff="sentcase">
-        <file name="fra-glb-sentcase.py"/>
+        <file name="fra-qgb-sentcase.py"/>
       </program>
       <program name="lt-proc -b">
-        <file name="fra-glb.autobil.bin"/>
+        <file name="fra-qgb.autobil.bin"/>
       </program>
-      <!-- man-/fem- choice (glb-neural.py manfem): keeps the translations the focus step marked -->
+      <!-- man-/fem- choice (qgb-neural.py manfem): keeps the translations the focus step marked -->
       <program name="python3 -I" debug-suff="manfem">
-        <file name="glb-neural.py"/>
+        <file name="qgb-neural.py"/>
         <arg name="fra"/>
         <arg name="manfem"/>
       </program>
       <program name="lrx-proc -m">
-        <file name="fra-glb.autolex.bin"/>
+        <file name="fra-qgb.autolex.bin"/>
       </program>
       <program name="apertium-anaphora">
-        <file name="apertium-glb-fra.fra-glb.arx"/>
+        <file name="apertium-qgb-fra.fra-qgb.arx"/>
       </program>
 
 
       <program name="rtx-proc -a">
-        <file name="fra-glb.perf.rtx.bin"/>
+        <file name="fra-qgb.perf.rtx.bin"/>
       </program>
       <program name="lsx-proc" debug-suff="revautoseq">
-        <file name="fra-glb.revautoseq.bin"/>
+        <file name="fra-qgb.revautoseq.bin"/>
       </program>
 
       <program name="python3 -I" debug-suff="story">
-        <file name="glb-story.py"/>
+        <file name="qgb-story.py"/>
         <arg name="dashes"/>
       </program>
       <program name="python3 -I" debug-suff="pregen">
-        <file name="glb-pregen.py"/>
-        <file name="fra-glb.autogen.bin"/>
+        <file name="qgb-pregen.py"/>
+        <file name="fra-qgb.autogen.bin"/>
       </program>
       <program name="lt-proc $1">
-        <file name="fra-glb.autogen.bin"/>
+        <file name="fra-qgb.autogen.bin"/>
       </program>
       <program name="lt-proc -p">
-        <file name="fra-glb.autopgen.bin"/>
+        <file name="fra-qgb.autopgen.bin"/>
       </program>
-      <!-- the cast list's Globasa lemmas (*⟦lemma⟧ from glb-neural.py focus, AP_SETVAR=cast=PATH) -->
+      <!-- the cast list's Globasa lemmas (*⟦lemma⟧ from qgb-neural.py focus, AP_SETVAR=cast=PATH) -->
       <program name="python3 -I" debug-suff="render">
-        <file name="glb-neural.py"/>
+        <file name="qgb-neural.py"/>
         <arg name="fra"/>
         <arg name="render"/>
       </program>
       <!-- [KAM] marker -> kam (yes/no questions) -->
       <program name="python3 -I" debug-suff="kam">
-        <file name="glb-kam.py"/>
+        <file name="qgb-kam.py"/>
       </program>
       <program name="python3 -I" debug-suff="postformat">
-        <file name="fra-glb-postformat.py"/>
+        <file name="fra-qgb-postformat.py"/>
       </program>
     </pipeline>
   </mode>

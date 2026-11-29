@@ -40,7 +40,7 @@
 /dev/imparfait/.venv
 /__pycache__
 /*.combined.rlx
-/glb-story.py
-/glb-neural.py
-/glb-kam.py
-/glb-pregen.py
+/qgb-story.py
+/qgb-neural.py
+/qgb-kam.py
+/qgb-pregen.py

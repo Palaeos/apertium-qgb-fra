@@ -1,4 +1,4 @@
-"""Local French NLP service for the fra->glb neural steps (fra-glb-neural.py).
+"""Local French NLP service for the fra->qgb neural steps (fra-qgb-neural.py).
 
 Run it once, from the repo venv, from this directory:
 
@@ -17,7 +17,7 @@ Models (openly licensed; large files live outside the repo disk, see the paths b
                  curated-tokenizers 0.0.10 and sentencepiece, installed with --no-deps (the
                  model's protobuf<3.21 pin is not needed; downgrading protobuf breaks stanza).
   names          stanza fr ner wikinergold_charlm (WikiNER, CC BY 4.0): PER entities count
-                 as person antecedents (te) in fra-glb-neural.py coref.
+                 as person antecedents (te) in fra-qgb-neural.py coref.
   coreference    stanza fr udcoref_xlm-roberta-lora (CorefUD French) + combined tokenize/mwt/
                  pos/lemma/depparse (UD French treebanks).
 
@@ -28,9 +28,9 @@ POST /analyze  {"text": "..."}  ->
    "nouns": [{"start", "end", "text", "pos", "gender"}],  spaCy NOUN/PROPN tokens
    "entities": [{"start", "end", "type", "text"}]}  stanza NER (WikiNER: PER LOC ORG MISC),
                                                    word indices; FRA_NLP_NER=0 leaves it out
-Paragraphs ("\\n\\n") are sentence breaks. Texts longer than GLB_NLP_MAX_CHARS (4000) are
+Paragraphs ("\\n\\n") are sentence breaks. Texts longer than QGB_NLP_MAX_CHARS (4000) are
 analysed in pieces cut at paragraph/sentence ends (bounded memory), each with the last sentences
-of the previous piece, so chains continue across the cuts (apertium-glb/glb_chunks.py). Results are cached by text, so the gender and coref
+of the previous piece, so chains continue across the cuts (apertium-qgb/qgb_chunks.py). Results are cached by text, so the gender and coref
 steps of one translation share one analysis.
 """
 import json
@@ -54,11 +54,11 @@ import stanza                            # noqa: E402
 import torch                             # noqa: E402
 
 torch.set_num_threads(int(os.environ.get("FRA_NLP_THREADS", "4")))
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "apertium-glb"))
-import glb_stanza                       # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "apertium-qgb"))
+import qgb_stanza                       # noqa: E402
 
-USE_GPU = glb_stanza.use_gpu("FRA_NLP_CPU")   # stanza only; spaCy stays on CPU (int8)
-glb_stanza.fast_depparse()
+USE_GPU = qgb_stanza.use_gpu("FRA_NLP_CPU")   # stanza only; spaCy stays on CPU (int8)
+qgb_stanza.fast_depparse()
 
 nlp_sp = spacy.load(SPACY_MODEL, exclude=["parser", "lemmatizer"])
 if INT8:
@@ -119,16 +119,16 @@ def analyze_piece(text):
     return {"words": words, "coref": chains, "nouns": nouns, "entities": entities}
 
 
-MAX_CHARS = int(os.environ.get("GLB_NLP_MAX_CHARS", "4000"))
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "apertium-glb"))
-import glb_chunks  # noqa: E402
+MAX_CHARS = int(os.environ.get("QGB_NLP_MAX_CHARS", "4000"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "apertium-qgb"))
+import qgb_chunks  # noqa: E402
 _SPLIT = re.compile(r"(?<=\n\n)|(?<=[.!?…»”\"])\s+(?=[A-ZÀÂÇÉÈÊËÎÏÔÙÛÜŒ«“\"(—–-])")
 
 
 def analyze(text, max_chars=None, overlap=True):
-    """stanza + spaCy piecewise with overlapping context (apertium-glb/glb_chunks.py): nouns
+    """stanza + spaCy piecewise with overlapping context (apertium-qgb/qgb_chunks.py): nouns
     carry character offsets, entities word indices; chains continue across the cuts."""
-    return glb_chunks.analyze_long(text, analyze_piece, max_chars or MAX_CHARS, overlap,
+    return qgb_chunks.analyze_long(text, analyze_piece, max_chars or MAX_CHARS, overlap,
                                    char_lists=("nouns",), word_lists=("entities",), split=_SPLIT)
 
 
@@ -162,6 +162,6 @@ class Handler(BaseHTTPRequestHandler):
 
 
 analyze_piece("La maison est grande.")    # warm-up before serving (on GPU ~6 s)
-print(f"fra-nlp-service on http://127.0.0.1:{PORT} (spaCy int8={INT8}) {glb_stanza.vram()}",
+print(f"fra-nlp-service on http://127.0.0.1:{PORT} (spaCy int8={INT8}) {qgb_stanza.vram()}",
       file=sys.stderr, flush=True)
 HTTPServer(("127.0.0.1", PORT), Handler).serve_forever()

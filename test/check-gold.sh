@@ -1,12 +1,12 @@
 #!/bin/sh
-# Translate each French line of test/fra-glb-gold.tsv and compare with the expected Globasa.
+# Translate each French line of test/fra-qgb-gold.tsv and compare with the expected Globasa.
 # Usage: test/check-gold.sh [-v] [MODE [GOLD.tsv]]   (-v also prints passing lines)
-#   default: mode fra-glb against test/fra-glb-gold.tsv
-#   test/check-gold.sh fra-glb_perf test/fra-glb_perf-gold.tsv   (passé composé → nun le)
+#   default: mode fra-qgb against test/fra-qgb-gold.tsv
+#   test/check-gold.sh fra-qgb_perf test/fra-qgb_perf-gold.tsv   (passé composé → nun le)
 cd "$(dirname "$0")/.." || exit 1
 verbose=
 [ "$1" = -v ] && { verbose=-v; shift; }
-mode=${1:-fra-glb}
+mode=${1:-fra-qgb}
 goldfile=${2:-test/$mode-gold.tsv}
 pass=0; fail=0
 tab=$(printf '\t')

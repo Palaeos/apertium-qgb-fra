@@ -1,8 +1,8 @@
 ###############################################################################
-## Makefile for glb--French
+## Makefile for qgb--French
 ###############################################################################
 
-LANG1=glb
+LANG1=qgb
 LANG2=fra
 PREFIX1=$(LANG1)-$(LANG2)
 PREFIX2=$(LANG2)-$(LANG1)
@@ -45,7 +45,7 @@ UNTRIMMED_TARGETS_DIR2 = \
 	$(PREFIX2).automorf-untrimmed.bin
 
 TARGETS_COMMON = $(TARGETS_DIR1) $(TRIMMED_TARGETS_DIR1) \
-				 $(TARGETS_DIR2) $(TRIMMED_TARGETS_DIR2) glb-story.py glb-pregen.py glb-neural.py glb-kam.py
+				 $(TARGETS_DIR2) $(TRIMMED_TARGETS_DIR2) qgb-story.py qgb-pregen.py qgb-neural.py qgb-kam.py
 
 SOURCES = \
 	$(BASENAME).$(PREFIX1).arx			\
@@ -60,8 +60,8 @@ SOURCES = \
 	$(PREFIX2)-imparfait.py			\
 	$(PREFIX2).imparfait.json
 
-glb-fra: $(TARGETS_DIR1) $(TRIMMED_TARGETS_DIR1)
-fra-glb: $(TARGETS_DIR2) $(TRIMMED_TARGETS_DIR2)
+qgb-fra: $(TARGETS_DIR1) $(TRIMMED_TARGETS_DIR1)
+fra-qgb: $(TARGETS_DIR2) $(TRIMMED_TARGETS_DIR2)
 untrimmed: $(TARGETS_DIR1) $(UNTRIMMED_TARGETS_DIR1) $(TARGETS_DIR2) $(UNTRIMMED_TARGETS_DIR2)
 
 # This include defines goals for install-modes, .deps/.d, autobil.prefixes and .mode files:
@@ -81,7 +81,7 @@ lint:
 ###############################################################################
 
 # -------------------
-# glb analysis:
+# qgb analysis:
 # -------------------
 
 $(PREFIX1).automorf-untrimmed.bin: $(AP_SRC1)/$(LANG1).automorf.bin
@@ -91,7 +91,7 @@ $(PREFIX1).automorf.bin: $(PREFIX1).automorf-untrimmed.bin $(PREFIX1).autobil.bi
 	lt-trim $^ $@
 
 # -------------------
-# glb generation:
+# qgb generation:
 # ---------------------
 
 
@@ -137,7 +137,7 @@ $(PREFIX1).rlx.bin: $(AP_SRC1)/$(LANG1).rlx.bin
 	cp $< $@
 
 
-# apertium-fra's rules plus this pair's own (apertium-glb-fra.fra-glb.rlx), as in apertium-glb-spa
+# apertium-fra's rules plus this pair's own (apertium-qgb-fra.fra-qgb.rlx), as in apertium-qgb-spa
 $(PREFIX2).rlx.bin: $(AP_SRC2)/apertium-$(LANG2).$(LANG2).rlx $(BASENAME).$(PREFIX2).rlx
 	cat $^ > $(PREFIX2).combined.rlx
 	cg-comp $(PREFIX2).combined.rlx $@
@@ -209,16 +209,16 @@ $(PREFIX2).autopgen.bin: $(AP_SRC1)/$(LANG1).autopgen.bin
 ## Distribution
 ###############################################################################
 
-EXTRA_DIST=	$(SOURCES) modes.xml $(BASENAME).$(PREFIX2).rlx fra-glb-sentcase.py fra-glb-postformat.py fra-glb-neural.py glb-neural-fra.py fra-nlp-service.py
+EXTRA_DIST=	$(SOURCES) modes.xml $(BASENAME).$(PREFIX2).rlx fra-qgb-sentcase.py fra-qgb-postformat.py fra-qgb-neural.py qgb-neural-fra.py fra-nlp-service.py
 
 ###############################################################################
 ## Installation
 ###############################################################################
 
-apertium_glb_fradir=$(prefix)/share/apertium/$(BASENAME)/
+apertium_qgb_fradir=$(prefix)/share/apertium/$(BASENAME)/
 
 # Files which should be installed to $(prefix)/share/apertium/$(BASENAME)/:
-apertium_glb_fra_DATA= $(TARGETS_COMMON) $(SOURCES)
+apertium_qgb_fra_DATA= $(TARGETS_COMMON) $(SOURCES)
 
 
 # All modes are created by the same goal, listing several will just give problems with make -j2
@@ -242,17 +242,17 @@ clean-local:
 test: all
 	apertium-regtest test
 
-# Story mode (AP_SETVAR=story): narrative past without le, shared by every X->glb pair.
-glb-story.py: $(AP_SRC1)/glb-story.py
+# Story mode (AP_SETVAR=story): narrative past without le, shared by every X->qgb pair.
+qgb-story.py: $(AP_SRC1)/qgb-story.py
 	cp $< $@
 
-# Before generation (glb-pregen.py: -mo only before adjectives/adverbs, names as written), shared by every X->glb pair.
-glb-pregen.py: $(AP_SRC1)/glb-pregen.py
+# Before generation (qgb-pregen.py: -mo only before adjectives/adverbs, names as written), shared by every X->qgb pair.
+qgb-pregen.py: $(AP_SRC1)/qgb-pregen.py
 	cp $< $@
 
 # Neural annotation (parse/coref via the per-language NLP service) and kam for yes/no
-# questions, shared by every X->glb pair.
-glb-neural.py: $(AP_SRC1)/glb-neural.py
+# questions, shared by every X->qgb pair.
+qgb-neural.py: $(AP_SRC1)/qgb-neural.py
 	cp $< $@
-glb-kam.py: $(AP_SRC1)/glb-kam.py
+qgb-kam.py: $(AP_SRC1)/qgb-kam.py
 	cp $< $@

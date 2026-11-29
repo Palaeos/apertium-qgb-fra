@@ -1,6 +1,6 @@
 AC_PREREQ(2.52)
 
-AC_INIT([Apertium glb-French], [0.1.0], [https://github.com/apertium/apertium-glb-fra/issues], [apertium-glb-fra], [https://wiki.apertium.org/wiki/Apertium-glb-fra])
+AC_INIT([Apertium qgb-French], [0.1.0], [https://github.com/apertium/apertium-qgb-fra/issues], [apertium-qgb-fra], [https://wiki.apertium.org/wiki/Apertium-qgb-fra])
 AM_INIT_AUTOMAKE
 AC_PROG_AWK
 
@@ -27,7 +27,7 @@ AS_IF([test x$ZCAT = xfalse], [AC_MSG_ERROR([You don't have zcat nor gzcat insta
 m4_ifdef([AP_CHECK_LING],[],[AC_MSG_ERROR([AP_CHECK_LING not defined, is apertium.m4 in ACLOCAL_PATH? See: https://wiki.apertium.org/wiki/Installation_troubleshooting])])
 
 
-AP_CHECK_LING([1], [apertium-glb])
+AP_CHECK_LING([1], [apertium-qgb])
 
 AP_CHECK_LING([2], [apertium-fra])
 

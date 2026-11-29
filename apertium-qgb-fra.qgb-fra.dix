@@ -34,7 +34,7 @@
 
     <sdef n="pers"            c="Personal pronoun"/>
     <sdef n="ref"             c="Reflexive pronoun"/>
-    <sdef n="vsg"             c="vous/votre with one addressee (glb-neural-fra.py)"/>
+    <sdef n="vsg"             c="vous/votre with one addressee (qgb-neural-fra.py)"/>
     <sdef n="res"             c="Reciprocal pronoun"/>
 
     <sdef n="tn"             c="Tónico"/>
@@ -192,7 +192,7 @@
 
 <e r="LR"><p><l>u<s n="vbpr"/></l><r></r></p></e>
 
-<!-- ===== Function words for fra→glb (xwexi Spanish edition vs. French learner grammar) =====
+<!-- ===== Function words for fra→qgb (xwexi Spanish edition vs. French learner grammar) =====
      r="RL" = French→Globasa only, where several French words share one Globasa target. -->
 
 <!-- Subject pronouns. il/elle default to te (ut); anaphora resolution in the rtx switches to to (nt)
@@ -209,14 +209,14 @@
 <e r="LR"><p><l>prpers<s n="prn"/><s n="p2"/><s n="ut"/><s n="pl"/></l><r>vous<s n="prn"/><s n="tn"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
 <e r="RL"><p><l>prpers<s n="prn"/><s n="p3"/><s n="ut"/><s n="pl"/></l><r>il<s n="prn"/><s n="tn"/><s n="p3"/><s n="m"/><s n="pl"/></r></p></e>
 <e r="RL"><p><l>prpers<s n="prn"/><s n="p3"/><s n="ut"/><s n="pl"/></l><r>il<s n="prn"/><s n="tn"/><s n="p3"/><s n="f"/><s n="pl"/></r></p></e>
-<!-- vous/votre for ONE addressee: glb-neural-fra.py adds <vsg> on evidence (singular vocative,
+<!-- vous/votre for ONE addressee: qgb-neural-fra.py adds <vsg> on evidence (singular vocative,
      singular agreement) → yu / yusu; plain vous stays uyu -->
 <e r="RL"><p><l>prpers<s n="prn"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>vous<s n="prn"/><s n="tn"/><s n="p2"/><s n="mf"/><s n="pl"/><s n="vsg"/></r></p></e>
 <e r="RL"><p><l>prpers<s n="prn"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>vous<s n="prn"/><s n="pro"/><s n="p2"/><s n="mf"/><s n="pl"/><s n="vsg"/></r></p></e>
 <e r="RL"><p><l>prpers<s n="prn"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>vous<s n="prn"/><s n="enc"/><s n="p2"/><s n="mf"/><s n="pl"/><s n="vsg"/></r></p></e>
 <e r="RL"><p><l>prpers<s n="det"/><s n="pos"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>votre<s n="det"/><s n="pos"/><s n="mf"/><s n="sg"/><s n="vsg"/></r></p></e>
 <e r="RL"><p><l>prpers<s n="det"/><s n="pos"/><s n="p2"/><s n="ut"/><s n="sg"/></l><r>votre<s n="det"/><s n="pos"/><s n="mf"/><s n="pl"/><s n="vsg"/></r></p></e>
-<!-- glb→fra keeps the gendered forms -->
+<!-- qgb→fra keeps the gendered forms -->
 <e r="LR"><p><l>prpers<s n="prn"/><s n="p3"/><s n="m"/><s n="sg"/></l><r>il<s n="prn"/><s n="tn"/><s n="p3"/><s n="m"/><s n="sg"/></r></p></e>
 <e r="LR"><p><l>prpers<s n="prn"/><s n="p3"/><s n="f"/><s n="sg"/></l><r>il<s n="prn"/><s n="tn"/><s n="p3"/><s n="f"/><s n="sg"/></r></p></e>
 <e r="LR"><p><l>prpers<s n="prn"/><s n="p3"/><s n="m"/><s n="pl"/></l><r>il<s n="prn"/><s n="tn"/><s n="p3"/><s n="m"/><s n="pl"/></r></p></e>
@@ -269,7 +269,7 @@
 <e r="LR"><p><l>prpers<s n="det"/><s n="pos"/><s n="p2"/></l><r>ton<s n="det"/><s n="pos"/></r></p></e>
 <e r="LR"><p><l>prpers<s n="det"/><s n="pos"/><s n="p3"/></l><r>son<s n="det"/><s n="pos"/></r></p></e>
 <!-- son/sa/ses/leur coreferent with the subject of their own clause: the coref step
-     (fra-glb-neural.py) adds <ref> -> sesu ("Le garçon a perdu son chien" -> ... sesu bwaw). -->
+     (fra-qgb-neural.py) adds <ref> -> sesu ("Le garçon a perdu son chien" -> ... sesu bwaw). -->
 <e r="RL"><p><l>se<s n="det"/><s n="pos"/><s n="p3"/><s n="ut"/><s n="sg"/></l><r>son<s n="det"/><s n="pos"/><s n="ref"/></r></p></e>
 <e r="RL"><p><l>se<s n="det"/><s n="pos"/><s n="p3"/><s n="ut"/><s n="sg"/></l><r>leur<s n="det"/><s n="pos"/><s n="ref"/></r></p></e>
 <!-- Possessive pronouns le mien … : the rtx closes the NP with te/to (misu to, xwexi 05:127). -->
@@ -333,7 +333,7 @@
 <e>       <p><l>durki<s n="cnjsub"/></l><r>pendant<b/>que<s n="cnjadv"/></r></p></e>
 <e>       <p><l>denwatu<b/>hu<s n="cnjsub"/></l><r>quand<s n="cnjadv"/></r></p></e>
 
-<!-- Modals and existential. pouvoir → abil only (harizin kept for glb→fra). -->
+<!-- Modals and existential. pouvoir → abil only (harizin kept for qgb→fra). -->
 <e>       <p><l>abil<s n = "vbmod"/></l>   <r>pouvoir<s n = "vbmod"/></r></p></e>
 <e>       <p><l>musi<s n = "vbmod"/></l>   <r>devoir<s n = "vbmod"/></r></p></e>
 <e r="RL"><p><l>musi<s n = "vbmod"/></l>   <r>falloir<s n = "vbmod"/></r></p></e>
@@ -473,10 +473,10 @@
 <e>       <p><l>un<b/>mara<s n = "adv"/></l>   <r>une<b/>fois<s n = "adv"/></r></p></e>
 <e>       <p><l>dua<b/>mara<s n = "adv"/></l>   <r>deux<b/>fois<s n = "adv"/></r></p></e>
 <e>       <p><l>tiga<b/>mara<s n = "adv"/></l>   <r>trois<b/>fois<s n = "adv"/></r></p></e>
-<!-- parfois: was "ban mara", which apertium-glb can neither generate nor analyse (#ban mara); dumarali = adv "at times" (word-list) -->
+<!-- parfois: was "ban mara", which apertium-qgb can neither generate nor analyse (#ban mara); dumarali = adv "at times" (word-list) -->
 <e>       <p><l>dumarali<s n="adv"/></l>   <r>parfois<s n="adv"/></r></p></e>
 
-<!-- fra→glb only: function words and interjections the French Pepper & Carrot text (episodes 6+)
+<!-- fra→qgb only: function words and interjections the French Pepper & Carrot text (episodes 6+)
      showed missing. The Globasa words come from word-list.csv (whose Fra column is empty for
      function words), not from the Globasa P&C, which was probably translated from English. -->
 <e r="RL"><p><l>si<s n="adv"/></l><r>oui<s n="adv"/></r></p></e>
@@ -489,7 +489,7 @@
 <e r="RL"><p><l>dyer<s n="adv"/></l><r>tard<s n="adv"/></r></p></e>
 <e r="RL"><p><l>intre<s n="pr"/></l><r>parmi<s n="pr"/></r></p></e>
 <!-- French prepositions by sense (Tex's French Grammar, laits.utexas.edu/tex: common prepositions,
-     contractions, place names, depuis/pendant/pour); Globasa side from Xwexi 03; fra-glb.lrx picks -->
+     contractions, place names, depuis/pendant/pour); Globasa side from Xwexi 03; fra-qgb.lrx picks -->
 <e r="RL"><p><l>per<s n="pr"/></l><r>sur<s n="pr"/></r></p></e>
 <e r="RL"><p><l>bax<s n="pr"/></l><r>sous<s n="pr"/></r></p></e>
 <e r="RL"><p><l>fe<s n="pr"/></l><r>chez<s n="pr"/></r></p></e>
@@ -521,7 +521,7 @@
 <e r="RL"><p><l>em<s n="ij"/></l><r>heu<s n="ij"/></r></p></e>
 <!-- question tag: "…, hein ?" → "…, kam?" (unverified: the tag use of kam is attested only in the Globasa P&C, a sibling translation, not in Xwexi) -->
 <e r="RL"><p><l>kam<s n="cnjcoo"/></l><r>hein<s n="ij"/></r></p></e>
-<!-- tout le village → moy deha: predeterminer tout (the rtx drops the article; ported from spa-glb todo el N) -->
+<!-- tout le village → moy deha: predeterminer tout (the rtx drops the article; ported from spa-qgb todo el N) -->
 <e r="RL"><p><l>moy<s n="det"/></l><r>tout<s n="predet"/></r></p></e>
 <!-- si jeune, si contente → daydenmo juni (word-list daydenmo: adv "so") -->
 <e r="RL"><p><l>daydenmo<s n="adv"/></l><r>si<s n="preadv"/></r></p></e>

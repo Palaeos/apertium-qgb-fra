@@ -1,6 +1,6 @@
-"""French plugin of the shared glb-neural.py (parse stage), executed in its namespace (helpers:
+"""French plugin of the shared qgb-neural.py (parse stage), executed in its namespace (helpers:
 SLASH, TOKEN, feats, reading_info, bidix, noun_class, load_anaphor, trace). Run by the mode
-`glb-neural.py fra parse`, after fra-glb-neural.py gender/coref and before the tagger.
+`qgb-neural.py fra parse`, after fra-qgb-neural.py gender/coref and before the tagger.
 
   se     The clitic se/s' keeps, drops or turns into a passive by the parse (stanza fr UD):
            <clrfx>   true reflexive, the clitic stays as Globasa object se:
@@ -58,7 +58,7 @@ if _dot is not None:
         text, spans, words = _text, _spans, result["words"]
         lu_at = lu_of_words(spans, words)
     except Exception as e:
-        print(f"glb-neural-fra: (fallback: re-analysis without the deformatter's final '.' failed: {e};"
+        print(f"qgb-neural-fra: (fallback: re-analysis without the deformatter's final '.' failed: {e};"
               f" parse of the text with it)", file=sys.stderr)
 
 
@@ -275,7 +275,7 @@ def fra_vous(ctx):
 # ── yes/no questions: French-specific checks ─────────────────────────────
 # The shared stage marks [KAM]/[NOKAM] at the first LU of each sentence. Two French cases:
 #   est-ce que + statement: its que is not the wh-word que (shared WH list) -> [KAM]
-#     (the bidix already gives est-ce que -> kam; glb-kam.py adds no second kam);
+#     (the bidix already gives est-ce que -> kam; qgb-kam.py adds no second kam);
 #   an interrupted sentence (Potion de... ??!!) -> [NOKAM];
 #   tag questions (..., non ? / ..., hein ? / ..., n'est-ce pas ? / ..., oui ?): the statement
 #     is asserted, the tag asks -> [NOKAM]: Te sen denloka, no? (not Kam te sen ..., no?).

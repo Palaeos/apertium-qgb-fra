@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Train the imparfait sense classifier and export it for fra-glb-imparfait.py.
+"""Train the imparfait sense classifier and export it for fra-qgb-imparfait.py.
 
 Usage (inside dev/imparfait/.venv, from the repo root):
-  dev/imparfait/.venv/bin/python -I dev/imparfait/train.py dev/imparfait/data/dataset.jsonl fra-glb.imparfait.json
+  dev/imparfait/.venv/bin/python -I dev/imparfait/train.py dev/imparfait/data/dataset.jsonl fra-qgb.imparfait.json
 
 Splits 90/10 (stratified, fixed seed), tunes the confidence threshold on a validation slice of the
 training part, then reports the held-out test set against the always-"stat" baseline. The model is

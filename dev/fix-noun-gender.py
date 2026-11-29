@@ -7,7 +7,7 @@ __n_ut → ut, __n_nt → nt, __n_m → m, __n_f → f, __n → GD.
 
 The gender also drives te/to choice for anaphoric pronouns (nt → to, otherwise te).
 
-Usage: dev/fix-noun-gender.py BIDIX GLB_MONODIX   (rewrites BIDIX in place, reports changes)
+Usage: dev/fix-noun-gender.py BIDIX QGB_MONODIX   (rewrites BIDIX in place, reports changes)
 """
 import re
 import sys

@@ -1,10 +1,10 @@
 {
-    "glb-fra": {
-        "input": "glb-fra-input.txt",
-        "mode": "glb-fra"
+    "qgb-fra": {
+        "input": "qgb-fra-input.txt",
+        "mode": "qgb-fra"
     },
-    "fra-glb": {
-        "input": "fra-glb-input.txt",
-        "mode": "fra-glb"
+    "fra-qgb": {
+        "input": "fra-qgb-input.txt",
+        "mode": "fra-qgb"
     }
 }

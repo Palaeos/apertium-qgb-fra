@@ -1,7 +1,7 @@
-"""After generation (fra→glb): every sentence starts with a capital (a line that
-fra-glb-sentcase.py marked [NOCAP] keeps its first letter), and there is no space before
-punctuation (French writes "Quoi ?"; Globasa writes "Keto?"). Adapted from apertium-glb-spa's
-spa-glb-postformat.py without its ¿/¡ handling and its kam insertion: French yes/no questions
+"""After generation (fra→qgb): every sentence starts with a capital (a line that
+fra-qgb-sentcase.py marked [NOCAP] keeps its first letter), and there is no space before
+punctuation (French writes "Quoi ?"; Globasa writes "Keto?"). Adapted from apertium-qgb-spa's
+spa-qgb-postformat.py without its ¿/¡ handling and its kam insertion: French yes/no questions
 are marked in the source (est-ce que, inversion), and a bare "?" fragment ("... mais ?") must
 not get kam. Reads and writes the Apertium stream after the post-generator."""
 import re

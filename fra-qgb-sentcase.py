@@ -1,6 +1,6 @@
 """Lowercase the first lemma of each sentence (unless it is a proper noun), so that a
 sentence-initial capital does not travel with a word the transfer moves (clitics,
-deleted articles, inversion, optative que, wh-in-situ). Copied from apertium-glb-spa. The post-format step capitalises sentence starts
+deleted articles, inversion, optative que, wh-in-situ). Copied from apertium-qgb-spa. The post-format step capitalises sentence starts
 again; a line that starts in lowercase (a fragment such as "gato limpio") is marked
 [NOCAP] at its very start (the only blank position rtx never reorders).
 Reads and writes the Apertium stream after apertium-pretransfer."""
