@@ -5,7 +5,12 @@
 number = (ND sg) sg pl sp ND;
 gender = (GD m) m f mf GD;
 det_type = def ind dem itg;
-tense = pres past fut ifi pri fti;
+tense = pres past fut ifi pri fti inf pp;
+person = p1 p2 p3;
+prn_type = tn pro itg;
+witg = keloka kewatu keseba kemaner kepul;
+qgen = ut nt;
+atype = itg;
 
 !!!!!!!!!!!!!!!
 !! OUTPUT PATTERNS
@@ -17,6 +22,21 @@ det_default: _.det_type;
 det_def: _.det_type.number;
 
 NP: _.number;
+
+vblex: _.tense.person.gender.number;
+vbser: _.tense.person.number;
+vbmod: _.tense.person.number;
+vbhaver: _.tense.person.number;
+prn: _.prn_type.person.gender.number;
+S: _;
+cnjcoo: _.prn_type.gender.number;
+cnjadv: _;
+adv: _.atype;
+cnjsub: _;
+rel: _;
+KU: _;
+KI: _;
+WADV: _;
 
 !!!!!!!!!!!!!!!
 !! TAG-REWRITE RULES
@@ -36,6 +56,54 @@ det: (if (1.det_type = def or 1.det_type = ind)
 !!!!!!!!!!!!!!!
 !! REDUCTION RULES
 !!!!!!!!!!!!!!!
+
+
+!---------------------------------------------------------------------------------------------
+! Yes/no questions, kam + clause [xw 01]: est-ce que (the bidix translation of kam) + statement
+! order, the verb agreeing with the subject: Kam yu aham mi? -> Est-ce que tu me comprends?;
+! Kam yu le yam? -> Est-ce que tu as mangé? (passé composé; être for the être verbs);
+! Kam yu xa idi? -> Est-ce que tu iras?; Kam yu abil na idi? -> Est-ce que tu peux aller?
+! A pronoun object becomes the clitic before the verb (me te nous vous les).
+!---------------------------------------------------------------------------------------------
+S -> kam@cnjcoo prpers@prn vblex { est-ce\ que@prn.itg.mf.sg _ 2 _ 3[tense=pri, person=2.person, number=2.number, gender=""] }|
+     kam@cnjcoo prpers@prn vblex prpers@prn { est-ce\ que@prn.itg.mf.sg _ 2 _ (if (4.person = p1 and 4.number = sg) [me@prn.pro.p1.mf.sg] elif (4.person = p2 and 4.number = sg) [te@prn.pro.p2.mf.sg] elif (4.person = p1) [nous@prn.pro.p1.mf.pl] elif (4.person = p2) [vous@prn.pro.p2.mf.pl] else [le@prn.pro.p3.mf.pl]) _ 3[tense=pri, person=2.person, number=2.number, gender=""] }|
+     kam@cnjcoo prpers@prn u@vbpr.pres vblex { est-ce\ que@prn.itg.mf.sg _ 2 _ 4[tense=pri, person=2.person, number=2.number, gender=""] }|
+     kam@cnjcoo prpers@prn u@vbpr.pres vblex prpers@prn { est-ce\ que@prn.itg.mf.sg _ 2 _ (if (5.person = p1 and 5.number = sg) [me@prn.pro.p1.mf.sg] elif (5.person = p2 and 5.number = sg) [te@prn.pro.p2.mf.sg] elif (5.person = p1) [nous@prn.pro.p1.mf.pl] elif (5.person = p2) [vous@prn.pro.p2.mf.pl] else [le@prn.pro.p3.mf.pl]) _ 4[tense=pri, person=2.person, number=2.number, gender=""] }|
+     kam@cnjcoo prpers@prn u@vbpr.past vblex { est-ce\ que@prn.itg.mf.sg _ 2 _ (if (4.lem = "aller" or 4.lem = "venir" or 4.lem = "partir" or 4.lem = "arriver" or 4.lem = "entrer" or 4.lem = "sortir" or 4.lem = "naître" or 4.lem = "mourir" or 4.lem = "rester" or 4.lem = "tomber" or 4.lem = "devenir" or 4.lem = "revenir" or 4.lem = "monter" or 4.lem = "descendre" or 4.lem = "retourner") [(if (2.person = p1 and 2.number = sg) [être@vbser.pri.p1.sg] elif (2.person = p2 and 2.number = sg) [être@vbser.pri.p2.sg] elif (2.person = p3 and 2.number = sg) [être@vbser.pri.p3.sg] elif (2.person = p1 and 2.number = pl) [être@vbser.pri.p1.pl] elif (2.person = p2 and 2.number = pl) [être@vbser.pri.p2.pl] else [être@vbser.pri.p3.pl]) _ 4[tense=pp, person="", gender=m, number=2.number]] else [(if (2.person = p1 and 2.number = sg) [avoir@vbhaver.pri.p1.sg] elif (2.person = p2 and 2.number = sg) [avoir@vbhaver.pri.p2.sg] elif (2.person = p3 and 2.number = sg) [avoir@vbhaver.pri.p3.sg] elif (2.person = p1 and 2.number = pl) [avoir@vbhaver.pri.p1.pl] elif (2.person = p2 and 2.number = pl) [avoir@vbhaver.pri.p2.pl] else [avoir@vbhaver.pri.p3.pl]) _ 4[tense=pp, person="", gender=m, number=sg]]) }|
+     kam@cnjcoo prpers@prn u@vbpr.past vblex prpers@prn { est-ce\ que@prn.itg.mf.sg _ 2 _ (if (5.person = p1 and 5.number = sg) [me@prn.pro.p1.mf.sg] elif (5.person = p2 and 5.number = sg) [te@prn.pro.p2.mf.sg] elif (5.person = p1) [nous@prn.pro.p1.mf.pl] elif (5.person = p2) [vous@prn.pro.p2.mf.pl] else [le@prn.pro.p3.mf.pl]) _ (if (4.lem = "aller" or 4.lem = "venir" or 4.lem = "partir" or 4.lem = "arriver" or 4.lem = "entrer" or 4.lem = "sortir" or 4.lem = "naître" or 4.lem = "mourir" or 4.lem = "rester" or 4.lem = "tomber" or 4.lem = "devenir" or 4.lem = "revenir" or 4.lem = "monter" or 4.lem = "descendre" or 4.lem = "retourner") [(if (2.person = p1 and 2.number = sg) [être@vbser.pri.p1.sg] elif (2.person = p2 and 2.number = sg) [être@vbser.pri.p2.sg] elif (2.person = p3 and 2.number = sg) [être@vbser.pri.p3.sg] elif (2.person = p1 and 2.number = pl) [être@vbser.pri.p1.pl] elif (2.person = p2 and 2.number = pl) [être@vbser.pri.p2.pl] else [être@vbser.pri.p3.pl]) _ 4[tense=pp, person="", gender=m, number=2.number]] else [(if (2.person = p1 and 2.number = sg) [avoir@vbhaver.pri.p1.sg] elif (2.person = p2 and 2.number = sg) [avoir@vbhaver.pri.p2.sg] elif (2.person = p3 and 2.number = sg) [avoir@vbhaver.pri.p3.sg] elif (2.person = p1 and 2.number = pl) [avoir@vbhaver.pri.p1.pl] elif (2.person = p2 and 2.number = pl) [avoir@vbhaver.pri.p2.pl] else [avoir@vbhaver.pri.p3.pl]) _ 4[tense=pp, person="", gender=m, number=sg]]) }|
+     kam@cnjcoo prpers@prn u@vbpr.fut vblex { est-ce\ que@prn.itg.mf.sg _ 2 _ 4[tense=fti, person=2.person, number=2.number, gender=""] }|
+     kam@cnjcoo prpers@prn u@vbpr.fut vblex prpers@prn { est-ce\ que@prn.itg.mf.sg _ 2 _ (if (5.person = p1 and 5.number = sg) [me@prn.pro.p1.mf.sg] elif (5.person = p2 and 5.number = sg) [te@prn.pro.p2.mf.sg] elif (5.person = p1) [nous@prn.pro.p1.mf.pl] elif (5.person = p2) [vous@prn.pro.p2.mf.pl] else [le@prn.pro.p3.mf.pl]) _ 4[tense=fti, person=2.person, number=2.number, gender=""] }|
+     kam@cnjcoo prpers@prn vbmod u@vbpr.inf vblex { est-ce\ que@prn.itg.mf.sg _ 2 _ 3[tense=pri, person=2.person, number=2.number, gender=""] _ 5[tense=inf, person="", gender="", number=""] }|
+     kam@cnjcoo prpers@prn vbmod u@vbpr.inf vblex prpers@prn { est-ce\ que@prn.itg.mf.sg _ 2 _ 3[tense=pri, person=2.person, number=2.number, gender=""] _ (if (6.person = p1 and 6.number = sg) [me@prn.pro.p1.mf.sg] elif (6.person = p2 and 6.number = sg) [te@prn.pro.p2.mf.sg] elif (6.person = p1) [nous@prn.pro.p1.mf.pl] elif (6.person = p2) [vous@prn.pro.p2.mf.pl] else [le@prn.pro.p3.mf.pl]) _ 5[tense=inf, person="", gender="", number=""] }|
+     kam@cnjcoo prpers@prn vbser { est-ce\ que@prn.itg.mf.sg _ 2 _ 3[tense=pri, person=2.person, number=2.number] }|
+     ! kama (whether) after a verb is an indirect question: si (Mi no jixi kama yu yam -> Je ne sais pas si tu manges)
+     vblex kama@cnjsub prpers@prn vblex { 1 _ si@cnjadv _ 3 _ 4[tense=pri, person=3.person, number=3.number, gender=""] }|
+     vblex kama@cnjsub prpers@prn vblex prpers@prn { 1 _ si@cnjadv _ 3 _ (if (5.person = p1 and 5.number = sg) [me@prn.pro.p1.mf.sg] elif (5.person = p2 and 5.number = sg) [te@prn.pro.p2.mf.sg] elif (5.person = p1) [nous@prn.pro.p1.mf.pl] elif (5.person = p2) [vous@prn.pro.p2.mf.pl] else [le@prn.pro.p3.mf.pl]) _ 4[tense=pri, person=3.person, number=3.number, gender=""] }|
+     vblex kama@cnjsub prpers@prn u@vbpr.fut vblex { 1 _ si@cnjadv _ 3 _ 5[tense=fti, person=3.person, number=3.number, gender=""] };
+
+
+!---------------------------------------------------------------------------------------------
+! ki (que) and ku (+ interrogative clause) [xw 09, 05 tabellexi], statement order, the verb agreeing:
+! Mi jixi ki yu lubi mi -> Je sais que tu m'aimes; Mi jixi ku kete lubi yu -> ... qui t'aime;
+! Mi jixi ku yu lubi kete -> ... qui tu aimes; Mi jixi ku yu vole keto -> ... ce que tu veux;
+! Mi jixi ku keto okur -> ... ce qui arrive; Te le no loga ku keseba -> ... pourquoi.
+!---------------------------------------------------------------------------------------------
+KI -> 10: ki@cnjsub prpers@prn vblex { 1 _ 2 _ 3[tense=pri, person=2.person, number=2.number, gender=""] }
+    | 25: ki@cnjsub prpers@prn vblex prpers@prn { 1 _ 2 _ (if (4.person = p1 and 4.number = sg) [me@prn.pro.p1.mf.sg] elif (4.person = p2 and 4.number = sg) [te@prn.pro.p2.mf.sg] elif (4.person = p1) [nous@prn.pro.p1.mf.pl] elif (4.person = p2) [vous@prn.pro.p2.mf.pl] else [le@prn.pro.p3.mf.pl]) _ 3[tense=pri, person=2.person, number=2.number, gender=""] }
+    | 10: ki@cnjsub prpers@prn u@vbpr.past vblex { 1 _ 2 _ (if (4.lem = "aller" or 4.lem = "venir" or 4.lem = "partir" or 4.lem = "arriver" or 4.lem = "entrer" or 4.lem = "sortir" or 4.lem = "naître" or 4.lem = "mourir" or 4.lem = "rester" or 4.lem = "tomber" or 4.lem = "devenir" or 4.lem = "revenir" or 4.lem = "monter" or 4.lem = "descendre" or 4.lem = "retourner") [(if (2.person = p1 and 2.number = sg) [être@vbser.pri.p1.sg] elif (2.person = p2 and 2.number = sg) [être@vbser.pri.p2.sg] elif (2.person = p3 and 2.number = sg) [être@vbser.pri.p3.sg] elif (2.person = p1 and 2.number = pl) [être@vbser.pri.p1.pl] elif (2.person = p2 and 2.number = pl) [être@vbser.pri.p2.pl] else [être@vbser.pri.p3.pl]) _ 4[tense=pp, person="", gender=m, number=2.number]] else [(if (2.person = p1 and 2.number = sg) [avoir@vbhaver.pri.p1.sg] elif (2.person = p2 and 2.number = sg) [avoir@vbhaver.pri.p2.sg] elif (2.person = p3 and 2.number = sg) [avoir@vbhaver.pri.p3.sg] elif (2.person = p1 and 2.number = pl) [avoir@vbhaver.pri.p1.pl] elif (2.person = p2 and 2.number = pl) [avoir@vbhaver.pri.p2.pl] else [avoir@vbhaver.pri.p3.pl]) _ 4[tense=pp, person="", gender=m, number=sg]]) }
+    | 25: ki@cnjsub prpers@prn u@vbpr.past vblex prpers@prn { 1 _ 2 _ (if (5.person = p1 and 5.number = sg) [me@prn.pro.p1.mf.sg] elif (5.person = p2 and 5.number = sg) [te@prn.pro.p2.mf.sg] elif (5.person = p1) [nous@prn.pro.p1.mf.pl] elif (5.person = p2) [vous@prn.pro.p2.mf.pl] else [le@prn.pro.p3.mf.pl]) _ (if (4.lem = "aller" or 4.lem = "venir" or 4.lem = "partir" or 4.lem = "arriver" or 4.lem = "entrer" or 4.lem = "sortir" or 4.lem = "naître" or 4.lem = "mourir" or 4.lem = "rester" or 4.lem = "tomber" or 4.lem = "devenir" or 4.lem = "revenir" or 4.lem = "monter" or 4.lem = "descendre" or 4.lem = "retourner") [(if (2.person = p1 and 2.number = sg) [être@vbser.pri.p1.sg] elif (2.person = p2 and 2.number = sg) [être@vbser.pri.p2.sg] elif (2.person = p3 and 2.number = sg) [être@vbser.pri.p3.sg] elif (2.person = p1 and 2.number = pl) [être@vbser.pri.p1.pl] elif (2.person = p2 and 2.number = pl) [être@vbser.pri.p2.pl] else [être@vbser.pri.p3.pl]) _ 4[tense=pp, person="", gender=m, number=2.number]] else [(if (2.person = p1 and 2.number = sg) [avoir@vbhaver.pri.p1.sg] elif (2.person = p2 and 2.number = sg) [avoir@vbhaver.pri.p2.sg] elif (2.person = p3 and 2.number = sg) [avoir@vbhaver.pri.p3.sg] elif (2.person = p1 and 2.number = pl) [avoir@vbhaver.pri.p1.pl] elif (2.person = p2 and 2.number = pl) [avoir@vbhaver.pri.p2.pl] else [avoir@vbhaver.pri.p3.pl]) _ 4[tense=pp, person="", gender=m, number=sg]]) }
+    ;
+KU -> 10: ku@cnjsub ke@prn vblex { (if (2.qgen/sl = ut) [qui@prn.itg.mf.sg] else [celui\ qui@rel.nt]) _ 3[tense=pri, person=p3, number=sg, gender=""] }
+    | 25: ku@cnjsub ke@prn vblex prpers@prn { (if (2.qgen/sl = ut) [qui@prn.itg.mf.sg] else [celui\ qui@rel.nt]) _ (if (4.person = p1 and 4.number = sg) [me@prn.pro.p1.mf.sg] elif (4.person = p2 and 4.number = sg) [te@prn.pro.p2.mf.sg] elif (4.person = p1) [nous@prn.pro.p1.mf.pl] elif (4.person = p2) [vous@prn.pro.p2.mf.pl] else [le@prn.pro.p3.mf.pl]) _ 3[tense=pri, person=p3, number=sg, gender=""] }
+    | 10: ku@cnjsub prpers@prn vblex ke@prn { (if (4.qgen/sl = ut) [qui@prn.itg.mf.sg] else [celui\ que@rel.nt]) _ 2 _ 3[tense=pri, person=2.person, number=2.number, gender=""] }
+    | 10: ku@cnjsub prpers@prn vbmod ke@prn { (if (4.qgen/sl = ut) [qui@prn.itg.mf.sg] else [celui\ que@rel.nt]) _ 2 _ 3[tense=pri, person=2.person, number=2.number, gender=""] }
+    | 10: ku@cnjsub prpers@prn vblex [witg]@adv { 4[atype=itg] _ 2 _ 3[tense=pri, person=2.person, number=2.number, gender=""] }
+    | 10: ku@cnjsub [witg]@adv { 2[atype=itg] }
+    | 10: ku@cnjsub ke@prn { (if (2.qgen/sl = ut) [qui@prn.itg.mf.sg] else [celui\ qui@rel.nt]) }
+    | 0.1: ku@cnjsub prpers@prn { 2 }
+    ;
+! a wh-adverb (keseba, keloka, ...) needs <itg> for the generator, which some bidix entries leave out
+WADV -> [witg]@adv { 1[atype=itg] };
 
 ! Example rule:
 ! Input:  ^ראש<n><m><sg>/hovud<n><nt><sg>$ ^גדול<adj><m><sg>/stor<adj><m><sg>$
